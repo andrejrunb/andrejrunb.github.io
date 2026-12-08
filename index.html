@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Áquila Pro v2.2.0 — IA Educacional Soberana, Edge-First e Conforme à CNE/CP nº 1/2026</title>
+  <meta name="description" content="Ecossistema escolar Edge-First e Offline-First com 6 portais integrados, correção OMR Human-in-the-Loop, orquestração multiagente com revisão contrastiva e conformidade nativa à Resolução CNE/CP nº 1/2026 e LGPD Art. 14." />
+  <link rel="canonical" href="https://andrejrunb.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Áquila Pro v2.2.0 — IA Educacional Soberana, Edge-First e Conforme à CNE/CP nº 1/2026" />
+  <meta property="og:description" content="Ecossistema escolar Edge-First e Offline-First com 6 portais integrados, correção OMR Human-in-the-Loop, revisão contrastiva e conformidade nativa à CNE/CP nº 1/2026 e LGPD Art. 14." />
+  <meta property="og:url" content="https://andrejrunb.github.io/" />
+  <style>
+    :root {
+      --bg-navy: #09111e;
+      --bg-card: #0f1c30;
+      --bg-light: #f8fafc;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --sky: #38bdf8;
+      --sky-deep: #0284c7;
+      --amber: #f59e0b;
+      --emerald: #10b981;
+      --border-dark: rgba(148, 163, 184, 0.25);
+      --border-light: #cbd5e1;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--text-main);
+      background: #ffffff;
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+    .container { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+    header.topbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(9, 17, 30, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-dark);
+      color: #f8fafc;
+    }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; min-height: 68px; flex-wrap: wrap; padding: 8px 0;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; color: #ffffff; text-decoration: none; }
+    .brand-badge {
+      background: linear-gradient(135deg, var(--sky-deep), var(--sky));
+      color: #ffffff; padding: 4px 10px; border-radius: 999px; font-size: 0.72rem; font-weight: 800;
+    }
+    nav.links { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+    nav.links a { color: #cbd5e1; text-decoration: none; font-size: 0.92rem; font-weight: 600; }
+    nav.links a:hover { color: var(--sky); }
+    .btn-cta {
+      background: var(--amber); color: #09111e; font-weight: 800; font-size: 0.9rem;
+      padding: 9px 18px; border-radius: 999px; text-decoration: none; display: inline-block;
+    }
+    .hero {
+      background: radial-gradient(circle at 85% 15%, rgba(56, 189, 248, 0.2), transparent 46%),
+                  linear-gradient(150deg, #09111e 0%, #0f172a 65%, #16263f 100%);
+      color: #f8fafc; padding: 68px 0 64px 0;
+    }
+    .pill {
+      display: inline-block; background: rgba(56, 189, 248, 0.14); color: var(--sky);
+      border: 1px solid rgba(56, 189, 248, 0.4); border-radius: 999px;
+      padding: 6px 14px; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.04em; margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4.2vw, 3.2rem); line-height: 1.12; font-weight: 800;
+      letter-spacing: -0.025em; max-width: 860px; margin-bottom: 18px;
+    }
+    .hero p.lead {
+      font-size: clamp(1.02rem, 1.8vw, 1.24rem); color: #cbd5e1; max-width: 780px; margin-bottom: 30px;
+    }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 40px; }
+    .btn-outline {
+      border: 1.5px solid rgba(148, 163, 184, 0.45); color: #f8fafc; font-weight: 700;
+      padding: 10px 20px; border-radius: 999px; text-decoration: none; font-size: 0.92rem;
+    }
+    .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .kpi-card {
+      background: rgba(255, 255, 255, 0.06); border: 1px solid var(--border-dark);
+      border-radius: 14px; padding: 18px 20px;
+    }
+    .kpi-val { font-size: 1.7rem; font-weight: 800; color: var(--sky); line-height: 1.15; }
+    .kpi-lbl { font-size: 0.85rem; color: #cbd5e1; margin-top: 6px; }
+    section.band { padding: 64px 0; }
+    section.band-alt { background: var(--bg-light); border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; }
+    .sec-tag {
+      font-size: 0.78rem; font-weight: 800; letter-spacing: 0.07em; color: var(--sky-deep);
+      text-transform: uppercase; margin-bottom: 8px;
+    }
+    h2.sec-title { font-size: clamp(1.6rem, 3vw, 2.25rem); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 10px; }
+    p.sec-sub { color: var(--text-muted); max-width: 740px; margin-bottom: 32px; font-size: 1.02rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .card {
+      background: #ffffff; border: 1.5px solid var(--border-light); border-radius: 14px;
+      padding: 22px 24px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+    .card h3 { font-size: 1.12rem; font-weight: 800; margin-bottom: 8px; color: var(--text-main); }
+    .card p, .card li { font-size: 0.94rem; color: var(--text-muted); }
+    .card-top-sky { border-top: 4px solid var(--sky-deep); }
+    .card-top-amber { border-top: 4px solid var(--amber); }
+    .card-top-emerald { border-top: 4px solid var(--emerald); }
+    ul.clean { list-style: none; display: flex; flex-direction: column; gap: 9px; margin-top: 8px; }
+    ul.clean li::before { content: "▸ "; color: var(--sky-deep); font-weight: 900; }
+    code {
+      background: #f1f5f9; border: 1px solid #e2e8f0; padding: 1px 6px; border-radius: 5px;
+      font-family: Consolas, ui-monospace, monospace; font-size: 0.86em; color: #0f172a;
+    }
+    .compliance-box {
+      background: #fffbeb; border: 1.5px solid #fcd34d; border-radius: 14px; padding: 20px 24px; margin-top: 24px;
+    }
+    .compliance-box strong { color: #92400e; }
+    footer.site-foot {
+      background: #09111e; color: #cbd5e1; padding: 44px 0; border-top: 1px solid var(--border-dark);
+    }
+    .foot-grid { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; flex-wrap: wrap; }
+    .foot-title { color: #ffffff; font-weight: 800; font-size: 1.05rem; margin-bottom: 8px; }
+    .foot-note { font-size: 0.86rem; color: #94a3b8; max-width: 560px; }
+    @media (max-width: 960px) {
+      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      .hero { padding: 44px 0 42px 0; }
+      section.band { padding: 44px 0; }
+      .kpi-grid, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+      nav.links { gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav-inner">
+      <a href="#topo" class="brand">
+        <span>ÁQUILA PRO</span>
+        <span class="brand-badge">v2.2.0 • EDGE-FIRST</span>
+      </a>
+      <nav class="links" aria-label="Navegação principal">
+        <a href="#portais">6 Portais</a>
+        <a href="#arquitetura">Arquitetura IA</a>
+        <a href="#conformidade">CNE 2026 &amp; LGPD</a>
+        <a href="#piloto">Piloto 30 Dias</a>
+        <a href="#contato" class="btn-cta">Contato &amp; Piloto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="topo">
+    <section class="hero">
+      <div class="container">
+        <span class="pill">ECOSSISTEMA ESCOLAR • EDGE-FIRST • OFFLINE-FIRST • CONFORME À CNE/CP Nº 1/2026</span>
+        <h1>Inteligência Artificial Escolar Soberana, Sem Internet Instável e Sem Expor Dados de Alunos</h1>
+        <p class="lead">
+          O <strong>Áquila Pro v2.2.0</strong> integra 6 portais escolares em ciclo fechado com banco local SQLite WAL dentro da própria escola, correção OMR Human-in-the-Loop e orquestração multiagente por revisão contrastiva — desenhado para a realidade das escolas brasileiras.
+        </p>
+        <div class="hero-actions">
+          <a href="#piloto" class="btn-cta">Conhecer o Piloto de 30 Dias</a>
+          <a href="#arquitetura" class="btn-outline">Ver Arquitetura Técnica</a>
+        </div>
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-val">6,4 ms</div>
+            <div class="kpi-lbl">Tempo de resposta medido no SQLite WAL local (Edge)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">&lt; 500 ms</div>
+            <div class="kpi-lbl">Snapshot cifrado AES-256-GCM + SHA-256</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">6 Portais</div>
+            <div class="kpi-lbl">Secretaria, Coordenação, Professor, Pais, Aluno e Direção</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">Zero PII</div>
+            <div class="kpi-lbl">Dados reais de estudantes protegidos localmente (LGPD Art. 14)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portais" class="band">
+      <div class="container">
+        <div class="sec-tag">Operação Escolar Integrada</div>
+        <h2 class="sec-title">6 Portais em Ciclo Fechado</h2>
+        <p class="sec-sub">Da matrícula na secretaria ao estudo guiado do estudante — cada perfil enxerga apenas o que lhe compete, com trilha de auditoria imutável.</p>
+        <div class="grid-3">
+          <article class="card card-top-sky">
+            <h3>1. Secretaria Digital</h3>
+            <p>Matrícula auditada em 3 etapas (<code>Rascunho → Validação → Confirmação</code>), grade horária anti-conflito com fixação, declarações SHA-256 e controle de metas LDB (200 dias / ≥75%).</p>
+          </article>
+          <article class="card card-top-sky">
+            <h3>2. Coordenação Pedagógica</h3>
+            <p>Triagem entre <em>Nota Interna Reservada</em> e <em>Resumo para Família</em>, aprovação de atestados em PDF e alerta precoce de infrequência aos <strong>20%</strong> (ante 30% legal — Lei nº 15.231/2025).</p>
+          </article>
+          <article class="card card-top-amber">
+            <h3>3. Portal do Professor</h3>
+            <p>Chamada offline em <strong>&lt;10s</strong> (regra dos 3 cliques com idempotência), notas em 3 estados explícitos, fábrica de provas A4 + gabarito OMR e trilhas didáticas progressivas.</p>
+          </article>
+          <article class="card card-top-emerald">
+            <h3>4. Pais &amp; Família</h3>
+            <p>Acesso multi-filho privado com ocultamento estrito de anotações reservadas e separação jurídica explícita entre ciência de comunicado e autorização de atividades.</p>
+          </article>
+          <article class="card card-top-emerald">
+            <h3>5. Portal do Aluno</h3>
+            <p>4 abas focadas, <strong>Pausa Protetiva</strong> após 3 erros consecutivos, selo <em>Treino Sem Nota</em> e tutoria socrática anti-cola (<em>Lousa Viva + Turma IA</em>) sem entregar respostas prontas.</p>
+          </article>
+          <article class="card card-top-amber">
+            <h3>6. Direção Executiva</h3>
+            <p>Painel read-only de leitura estratégica em &lt;5s com indicadores consolidados de frequência, risco pedagógico e conformidade via <code>zero_bypass_audits</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="arquitetura" class="band band-alt">
+      <div class="container">
+        <div class="sec-tag">Inovação DeepTech (TRL 5–6)</div>
+        <h2 class="sec-title">Arquitetura Soberana Edge-First + Revisão Contrastiva</h2>
+        <p class="sec-sub">Construída em monorepo modular (<code>Electron + SQLite WAL + Next.js + Capacitor + Workers Python GPU</code>) para continuar funcionando em sala mesmo desconectada da internet.</p>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Núcleo Local Resiliente &amp; Segurança LAN</h3>
+            <ul class="clean">
+              <li>Banco local <code>aquila.db</code> em modo WAL com resposta medida em <strong>6,4 ms</strong>.</li>
+              <li>WebSocket LAN (porta <code>9000</code>) com assinatura <strong>HMAC-SHA256</strong> (<code>timingSafeEqual</code>) e rate-limiting multicamadas por papel.</li>
+              <li>Recuperação de desastres (<code>SQLiteDisasterRecoveryService</code>) via <code>VACUUM INTO</code> + GZIP + cifra <strong>AES-256-GCM</strong> + rotação GFS em &lt;500 ms.</li>
+              <li>Proteção térmica (<code>SovereignResilienceService</code>) com redução automática de carga visual acima de 75°C.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Orquestração Multiagente com Revisão Contrastiva</h3>
+            <ul class="clean">
+              <li><strong>Estágio 1 — Gate Determinístico (0 Tokens):</strong> checagem de esquema, bloqueio anti-PII e injeção obrigatória do selo CNE/CP nº 1/2026.</li>
+              <li><strong>Estágio 2 — Revisor IA Contrastivo:</strong> auditoria científica e didática feita por modelo distinto do produtor antes da revisão humana docente.</li>
+              <li><strong>Correção OMR Human-in-the-Loop (HITL):</strong> limiar físico de ambiguidade <code>Δfill &lt; 25%</code> bloqueia correção automática e envia para arbitragem docente em 1 clique.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="conformidade" class="band">
+      <div class="container">
+        <div class="sec-tag">Governança &amp; Marco Legal Brasileiro</div>
+        <h2 class="sec-title">Conformidade Nativa por Arquitetura</h2>
+        <p class="sec-sub">Mais do que recursos técnicos, o Áquila Pro incorpora diretamente as exigências regulatórias de 2025–2026 para instituições de ensino.</p>
+        <div class="grid-3">
+          <div class="card card-top-amber">
+            <h3>Resolução CNE/CP nº 1/2026</h3>
+            <p>Todo conteúdo gerado por IA nasce rotulado como <em>“Rascunho IA — Aguardando Validação Docente”</em>, preservando a autoridade pedagógica do professor em avaliações e pareceres.</p>
+          </div>
+          <div class="card card-top-sky">
+            <h3>LGPD Art. 14 &amp; ECA Digital</h3>
+            <p>Arquitetura desenhada para que nenhum CPF, nome real, foto ou registro escolar identificável de crianças e adolescentes trafegue para nuvens externas de IA.</p>
+          </div>
+          <div class="card card-top-emerald">
+            <h3>Enunciado CD/ANPD nº 01/2023</h3>
+            <p>Implantação em campo com <strong>zero coleta biométrica</strong> no piloto escolar, priorizando fluxo administrativo e pedagógico idempotente e auditável.</p>
+          </div>
+        </div>
+        <div class="compliance-box">
+          <strong>Estágio Atual Verificado:</strong> MVP funcional em estágio <strong>TRL 5–6</strong>, validado internamente em suíte E2E nos 6 portais com base sintética e pronto para implantação piloto controlada de 30 dias em escolas parceiras.
+        </div>
+      </div>
+    </section>
+
+    <section id="piloto" class="band band-alt">
+      <div class="container">
+        <div class="sec-tag">Implantação Sem Atrito</div>
+        <h2 class="sec-title">Playbook de Piloto Escolar de 30 Dias</h2>
+        <p class="sec-sub">Roda em equipamentos que a escola já possui (Windows 10/11 com 8 GB RAM, impressora A4 padrão e câmera para leitura OMR), sem custo de infraestrutura adicional.</p>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Rito de Entrada &amp; Suporte</h3>
+            <ul class="clean">
+              <li>Reunião executiva de alinhamento com a direção (20 minutos).</li>
+              <li>Treinamento docente objetivo na “Regra dos 3 cliques” (15 minutos).</li>
+              <li>SLA de engenharia para incidentes críticos P0 em menos de 15 minutos.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Critérios Objetivos de Sucesso (Dia 30)</h3>
+            <ul class="clean">
+              <li>Adesão docente igual ou superior a <strong>90%</strong> das aulas no cockpit.</li>
+              <li><strong>100%</strong> de integridade dos diários locais em SQLite WAL e reconciliação.</li>
+              <li>Índice de satisfação (NPS) docente igual ou superior a <strong>8,5 / 10</strong>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato" class="site-foot">
+    <div class="container foot-grid">
+      <div>
+        <div class="foot-title">Áquila Pro v2.2.0 — IA Educacional Soberana</div>
+        <p class="foot-note">
+          Proponente &amp; Liderança: <strong>André Ricardo Pinheiro da Silva Junior</strong><br />
+          Base Operacional: <strong>Formosa — Goiás</strong> • Candidatura ao Ecossistema Goiano de IA &amp; Inovação Educacional
+        </p>
+      </div>
+      <div>
+        <div class="foot-title">Contato Institucional</div>
+        <p class="foot-note">
+          E-mail: <a href="mailto:andrejrciencias@gmail.com" style="color:#38bdf8;text-decoration:none;">andrejrciencias@gmail.com</a><br />
+          Governança: CNE/CP nº 1/2026 • LGPD Art. 14 • Lei nº 15.231/2025
+        </p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
