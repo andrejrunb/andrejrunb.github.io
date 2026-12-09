@@ -3,294 +3,1134 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Áquila Pro v2.2.0 — IA Educacional Soberana, Edge-First e Conforme à CNE/CP nº 1/2026</title>
-  <meta name="description" content="Ecossistema escolar Edge-First e Offline-First com 6 portais integrados, correção OMR Human-in-the-Loop, orquestração multiagente com revisão contrastiva e conformidade nativa à Resolução CNE/CP nº 1/2026 e LGPD Art. 14." />
+  <title>Áquila Pro v2.2.0 — Gestão Escolar Offline-First, OMR HITL e Conformidade CNE/CP nº 1/2026</title>
+  <meta name="description" content="Plataforma escolar soberana Edge-First com 6 portais integrados, SQLite WAL local (6,4 ms), correção OMR Human-in-the-Loop, quarentena biométrica E0 (LGPD Art. 14) e conformidade nativa à Resolução CNE/CP nº 1/2026." />
   <link rel="canonical" href="https://andrejrunb.github.io/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Áquila Pro v2.2.0 — IA Educacional Soberana, Edge-First e Conforme à CNE/CP nº 1/2026" />
-  <meta property="og:description" content="Ecossistema escolar Edge-First e Offline-First com 6 portais integrados, correção OMR Human-in-the-Loop, revisão contrastiva e conformidade nativa à CNE/CP nº 1/2026 e LGPD Art. 14." />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Áquila Pro v2.2.0 — IA Educacional Soberana e Offline-First para Escolas" />
+  <meta property="og:description" content="6 portais escolares em ciclo fechado com banco SQLite WAL local (6,4 ms), OMR HITL, revisão contrastiva em 2 estágios e zero coleta biométrica no piloto." />
   <meta property="og:url" content="https://andrejrunb.github.io/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Áquila Pro v2.2.0 — IA Educacional Soberana e Offline-First" />
+  <meta name="twitter:description" content="Chamada offline em menos de 10s, OMR Human-in-the-Loop e conformidade CNE/CP nº 1/2026 + LGPD Art. 14." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1324'/%3E%3Cpath d='M16 6L6 11l10 5 10-5-10-5zM6 21l10 5 10-5M6 16l10 5 10-5' stroke='%2338bdf8' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Áquila Pro","applicationCategory":"EducationalApplication","operatingSystem":"Windows 10, Windows 11, Linux, macOS, Android, iOS","softwareVersion":"2.2.0","inLanguage":"pt-BR","url":"https://andrejrunb.github.io/","description":"Ecossistema escolar Edge-First e Offline-First com 6 portais em ciclo fechado, SQLite WAL local (6,4 ms), correção OMR Human-in-the-Loop, revisão contrastiva em 2 estágios e conformidade nativa à Resolução CNE/CP nº 1/2026 e LGPD Art. 14.","creator":{"@type":"Person","name":"André Ricardo Pinheiro da Silva Junior","email":"andrejrciencias@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Formosa","addressRegion":"GO","addressCountry":"BR"}},"offers":{"@type":"Offer","name":"Piloto Escolar Controlado de 30 Dias","price":"0","priceCurrency":"BRL","description":"Implantação piloto controlada de 30 dias em escolas parceiras com infraestrutura existente (Windows 10/11, 8 GB RAM)."}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O Áquila Pro funciona sem internet durante as aulas?","acceptedAnswer":{"@type":"Answer","text":"Sim. O Áquila Pro opera em arquitetura Edge-First e Offline-First com banco SQLite local em modo WAL (tempo de resposta medido em 6,4 ms). Chamadas em 3 cliques, lançamentos de notas e geração de provas funcionam dentro da escola mesmo sem internet, sincronizando de forma idempotente quando a conexão retorna."}},{"@type":"Question","name":"O sistema utiliza reconhecimento facial ou coleta biométrica de alunos no piloto?","acceptedAnswer":{"@type":"Answer","text":"Não. Em estrita observância ao Enunciado CD/ANPD nº 01/2023 e à LGPD Art. 14, o piloto escolar opera em Quarentena Biométrica E0, com zero coleta biométrica ou reconhecimento facial ativo. O registro padrão ocorre por Chamada Nominal em 3 cliques ou Crachá QR."}},{"@type":"Question","name":"A inteligência artificial do Áquila Pro atribui notas ou reprova estudantes automaticamente?","acceptedAnswer":{"@type":"Answer","text":"Não. Conforme a Resolução CNE/CP nº 1/2026, nenhuma nota, parecer ou decisão pedagógica é atribuída sem validação humana. Todo material ou sugestão de IA nasce rotulado como 'Rascunho IA — Aguardando Validação Docente' e exige aprovação explícita do professor."}},{"@type":"Question","name":"Como funciona a correção OMR Human-in-the-Loop para gabaritos impressos?","acceptedAnswer":{"@type":"Answer","text":"Provas impressas em papel A4 comum recebem leitura óptica via câmera 720p ou app Áquila Scanner. Quando a diferença de preenchimento entre alternativas fica abaixo do limiar de ambiguidade (Δfill < 25%), o cartão não é corrigido automaticamente e entra em PENDING_TEACHER_REVIEW para arbitragem docente em um clique."}},{"@type":"Question","name":"Quais equipamentos a escola precisa comprar para rodar o piloto de 30 dias?","acceptedAnswer":{"@type":"Answer","text":"Nenhum equipamento novo é exigido para iniciar. O núcleo roda em computadores Windows 10 ou 11 (64-bit) com 8 GB de RAM e 2 GB livres em SSD, usando impressora A4 padrão (300 DPI) e câmera de notebook ou smartphone para digitalização OMR."}},{"@type":"Question","name":"Como o Áquila Pro antecipa o risco de infrequência previsto na Lei nº 15.231/2025?","acceptedAnswer":{"@type":"Answer","text":"A Coordenação Pedagógica recebe alerta precoce quando um estudante atinge 20% de faltas, dez pontos percentuais antes do teto legal de 30% previsto na LDB Art. 12, VIII, 'a' (Lei nº 15.231/2025). No Dia 0 de implantação, a regra 'Sem dados ≠ 0%' evita falsos positivos."}},{"@type":"Question","name":"Os documentos escolares usam assinatura ICP-Brasil ou diagnóstico médico automatizado?","acceptedAnswer":{"@type":"Answer","text":"Não. Boletins e declarações utilizam verificação por Token único e hash criptográfico SHA-256 com trilha imutável, sem prometer certificação ICP-Brasil. Da mesma forma, o Radar Pedagógico monitora indicadores estritamente educacionais e não realiza qualquer diagnóstico clínico."}}]}]}</script>
   <style>
     :root {
-      --bg-navy: #09111e;
-      --bg-card: #0f1c30;
-      --bg-light: #f8fafc;
-      --text-main: #0f172a;
-      --text-muted: #475569;
-      --sky: #38bdf8;
-      --sky-deep: #0284c7;
-      --amber: #f59e0b;
-      --emerald: #10b981;
-      --border-dark: rgba(148, 163, 184, 0.25);
-      --border-light: #cbd5e1;
+      --ink-primary: #0b1324;
+      --ink-secondary: #1e293b;
+      --ink-muted: #475569;
+      --surface-white: #ffffff;
+      --surface-paper: #f6f8fb;
+      --surface-tint: #eef3f9;
+      --border-hairline: #dce3ee;
+      --border-strong: #b8c5d9;
+      --accent-cerulean: #0284c7;
+      --accent-cerulean-dark: #0369a1;
+      --accent-sky-light: #38bdf8;
+      --accent-amber: #d97706;
+      --accent-amber-cta: #f59e0b;
+      --accent-emerald: #059669;
+      --accent-emerald-bright: #10b981;
+      --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", Consolas, ui-monospace, monospace;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --shadow-card: 0 1px 2px rgba(11, 19, 36, 0.04), 0 8px 24px rgba(11, 19, 36, 0.05);
+      --focus-ring: 0 0 0 3px rgba(2, 132, 199, 0.45);
     }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-      color: var(--text-main);
-      background: #ffffff;
-      line-height: 1.55;
+      font-family: var(--font-sans);
+      color: var(--ink-primary);
+      background: var(--surface-white);
+      line-height: 1.6;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
     }
-    .container { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+
+    a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
+      outline: 2px solid var(--accent-sky-light);
+      outline-offset: 2px;
+      box-shadow: var(--focus-ring);
+    }
+
+    .skip-link {
+      position: absolute; left: -9999px; top: 8px; z-index: 100;
+      background: var(--accent-amber-cta); color: var(--ink-primary);
+      padding: 10px 16px; border-radius: var(--radius-sm); font-weight: 700; text-decoration: none;
+    }
+    .skip-link:focus { left: 16px; }
+
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+    /* Topbar */
     header.topbar {
-      position: sticky; top: 0; z-index: 40;
-      background: rgba(9, 17, 30, 0.94);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border-dark);
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(11, 19, 36, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.2);
       color: #f8fafc;
     }
     .nav-inner {
       display: flex; align-items: center; justify-content: space-between;
-      gap: 16px; min-height: 68px; flex-wrap: wrap; padding: 8px 0;
+      gap: 16px; min-height: 68px; flex-wrap: wrap; padding: 10px 0;
     }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; color: #ffffff; text-decoration: none; }
-    .brand-badge {
-      background: linear-gradient(135deg, var(--sky-deep), var(--sky));
-      color: #ffffff; padding: 4px 10px; border-radius: 999px; font-size: 0.72rem; font-weight: 800;
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      text-decoration: none; color: #ffffff; font-weight: 800; font-size: 1.1rem; letter-spacing: -0.02em;
     }
-    nav.links { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
-    nav.links a { color: #cbd5e1; text-decoration: none; font-size: 0.92rem; font-weight: 600; }
-    nav.links a:hover { color: var(--sky); }
-    .btn-cta {
-      background: var(--amber); color: #09111e; font-weight: 800; font-size: 0.9rem;
-      padding: 9px 18px; border-radius: 999px; text-decoration: none; display: inline-block;
+    .brand-mark {
+      width: 30px; height: 30px; border-radius: 8px;
+      background: linear-gradient(135deg, var(--accent-cerulean), var(--accent-sky-light));
+      display: inline-flex; align-items: center; justify-content: center; color: #0b1324;
     }
+    .brand-ver {
+      font-family: var(--font-mono); font-size: 0.75rem; font-weight: 600;
+      background: rgba(56, 189, 248, 0.14); color: var(--accent-sky-light);
+      border: 1px solid rgba(56, 189, 248, 0.35); padding: 3px 9px; border-radius: 999px;
+    }
+    nav.links { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+    nav.links a {
+      color: #cbd5e1; text-decoration: none; font-size: 0.92rem; font-weight: 600;
+      transition: color 150ms ease;
+    }
+    nav.links a:hover { color: #ffffff; }
+    nav.links a.btn-primary {
+      color: #0b1324;
+    }
+    nav.links a.btn-primary:hover {
+      color: #0b1324;
+    }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      font-family: var(--font-sans); font-weight: 700; font-size: 0.94rem;
+      border-radius: 999px; padding: 11px 22px; min-height: 44px;
+      text-decoration: none; cursor: pointer; border: 1.5px solid transparent;
+      transition: transform 140ms ease, background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--accent-amber-cta); color: #0b1324;
+      box-shadow: 0 4px 14px rgba(245, 158, 11, 0.28);
+    }
+    .btn-primary:hover { background: #fbbf24; }
+    .btn-secondary-dark {
+      background: rgba(255, 255, 255, 0.07); color: #f8fafc;
+      border-color: rgba(148, 163, 184, 0.45);
+    }
+    .btn-secondary-dark:hover { background: rgba(255, 255, 255, 0.14); border-color: #cbd5e1; }
+    .btn-ghost-dark {
+      background: transparent; color: var(--accent-sky-light); padding-left: 12px; padding-right: 12px;
+    }
+    .btn-ghost-dark:hover { color: #ffffff; background: rgba(56, 189, 248, 0.1); }
+    .btn-nav { padding: 8px 18px; min-height: 40px; font-size: 0.88rem; }
+
+    /* Hero */
     .hero {
-      background: radial-gradient(circle at 85% 15%, rgba(56, 189, 248, 0.2), transparent 46%),
-                  linear-gradient(150deg, #09111e 0%, #0f172a 65%, #16263f 100%);
-      color: #f8fafc; padding: 68px 0 64px 0;
+      background:
+        radial-gradient(circle at 86% 18%, rgba(56, 189, 248, 0.16), transparent 44%),
+        radial-gradient(circle at 12% 85%, rgba(16, 185, 129, 0.1), transparent 40%),
+        linear-gradient(155deg, #09101f 0%, #0d172c 62%, #13223d 100%);
+      color: #f8fafc;
+      padding: 64px 0 60px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
     }
-    .pill {
-      display: inline-block; background: rgba(56, 189, 248, 0.14); color: var(--sky);
-      border: 1px solid rgba(56, 189, 248, 0.4); border-radius: 999px;
-      padding: 6px 14px; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.04em; margin-bottom: 18px;
+    .hero-grid {
+      display: grid; grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+      gap: 36px; align-items: start;
+    }
+    .hero-tag {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(56, 189, 248, 0.12); color: #bae6fd;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 999px; padding: 6px 14px;
+      font-size: 0.84rem; font-weight: 600; margin-bottom: 20px;
     }
     .hero h1 {
-      font-size: clamp(2rem, 4.2vw, 3.2rem); line-height: 1.12; font-weight: 800;
-      letter-spacing: -0.025em; max-width: 860px; margin-bottom: 18px;
+      font-size: clamp(2rem, 3.8vw, 3.05rem); line-height: 1.13; font-weight: 800;
+      letter-spacing: -0.025em; color: #ffffff; margin-bottom: 18px; max-width: 22ch;
     }
     .hero p.lead {
-      font-size: clamp(1.02rem, 1.8vw, 1.24rem); color: #cbd5e1; max-width: 780px; margin-bottom: 30px;
+      font-size: clamp(1.02rem, 1.55vw, 1.16rem); color: #cbd5e1;
+      max-width: 60ch; margin-bottom: 26px;
     }
-    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 40px; }
-    .btn-outline {
-      border: 1.5px solid rgba(148, 163, 184, 0.45); color: #f8fafc; font-weight: 700;
-      padding: 10px 20px; border-radius: 999px; text-decoration: none; font-size: 0.92rem;
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 30px; }
+    .kpi-strip {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px;
     }
-    .kpi-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-    .kpi-card {
-      background: rgba(255, 255, 255, 0.06); border: 1px solid var(--border-dark);
-      border-radius: 14px; padding: 18px 20px;
+    .kpi-cell {
+      background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: var(--radius-md); padding: 14px 16px;
     }
-    .kpi-val { font-size: 1.7rem; font-weight: 800; color: var(--sky); line-height: 1.15; }
-    .kpi-lbl { font-size: 0.85rem; color: #cbd5e1; margin-top: 6px; }
-    section.band { padding: 64px 0; }
-    section.band-alt { background: var(--bg-light); border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0; }
-    .sec-tag {
-      font-size: 0.78rem; font-weight: 800; letter-spacing: 0.07em; color: var(--sky-deep);
-      text-transform: uppercase; margin-bottom: 8px;
+    .kpi-val {
+      font-family: var(--font-mono); font-size: 1.32rem; font-weight: 700;
+      color: var(--accent-sky-light); line-height: 1.2; font-variant-numeric: tabular-nums;
     }
-    h2.sec-title { font-size: clamp(1.6rem, 3vw, 2.25rem); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 10px; }
-    p.sec-sub { color: var(--text-muted); max-width: 740px; margin-bottom: 32px; font-size: 1.02rem; }
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .kpi-lbl { font-size: 0.8rem; color: #cbd5e1; margin-top: 4px; line-height: 1.35; }
+
+    /* Hero Cockpit Specimen Card */
+    .cockpit-card {
+      background: #101c33; border: 1px solid rgba(148, 163, 184, 0.28);
+      border-radius: var(--radius-lg); padding: 22px;
+      box-shadow: 0 20px 45px rgba(2, 6, 23, 0.45);
+    }
+    .cockpit-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding-bottom: 14px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); margin-bottom: 16px;
+    }
+    .cockpit-school { font-weight: 700; font-size: 0.96rem; color: #ffffff; }
+    .cockpit-sub { font-family: var(--font-mono); font-size: 0.75rem; color: #94a3b8; }
+    .status-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-family: var(--font-mono); font-size: 0.74rem; font-weight: 600;
+      background: rgba(16, 185, 129, 0.16); color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 999px; padding: 4px 10px;
+      white-space: nowrap;
+    }
+    .dot-live {
+      width: 7px; height: 7px; border-radius: 50%; background: #34d399; display: inline-block;
+    }
+    .cockpit-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; }
+    .cockpit-box {
+      background: rgba(11, 19, 36, 0.65); border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: var(--radius-sm); padding: 12px;
+    }
+    .cockpit-k { font-size: 0.76rem; color: #94a3b8; margin-bottom: 4px; }
+    .cockpit-v { font-family: var(--font-mono); font-size: 0.92rem; font-weight: 700; color: #f8fafc; }
+    .cockpit-seal {
+      background: rgba(245, 158, 11, 0.12); border: 1px solid rgba(245, 158, 11, 0.38);
+      border-radius: var(--radius-sm); padding: 10px 12px; font-size: 0.82rem; color: #fde68a;
+      display: flex; align-items: flex-start; gap: 8px;
+    }
+    .cockpit-foot {
+      margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(148, 163, 184, 0.16);
+      display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+      font-family: var(--font-mono); font-size: 0.74rem; color: #94a3b8;
+    }
+
+    /* Section Commons */
+    section.band { padding: 72px 0; scroll-margin-top: 74px; }
+    section[id], .hero[id] { scroll-margin-top: 74px; }
+    section.band-paper {
+      background: var(--surface-paper);
+      border-top: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .sec-header { max-width: 72ch; margin-bottom: 34px; }
+    .sec-kicker {
+      display: inline-block; font-family: var(--font-mono); font-size: 0.82rem; font-weight: 600;
+      color: var(--accent-cerulean-dark); margin-bottom: 8px;
+    }
+    .sec-title {
+      font-size: clamp(1.65rem, 2.8vw, 2.3rem); line-height: 1.18; font-weight: 800;
+      letter-spacing: -0.02em; color: var(--ink-primary); margin-bottom: 10px;
+    }
+    .sec-desc { font-size: 1.03rem; color: var(--ink-muted); max-width: 66ch; }
+
+    /* 5-Persona Tabs */
+    .persona-shell {
+      background: var(--surface-white);
+      border: 1.5px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+    .persona-tabs {
+      display: flex; flex-wrap: wrap; gap: 8px;
+      padding: 16px 20px; background: var(--surface-tint);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .persona-tab {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--surface-white); color: var(--ink-secondary);
+      border: 1.5px solid var(--border-hairline);
+      border-radius: 999px; padding: 9px 18px; min-height: 44px;
+      font-family: var(--font-sans); font-size: 0.92rem; font-weight: 700;
+      cursor: pointer; transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+    }
+    .persona-tab:hover { border-color: var(--accent-cerulean); color: var(--accent-cerulean-dark); }
+    .persona-tab[aria-selected="true"] {
+      background: var(--ink-primary); color: #ffffff; border-color: var(--ink-primary);
+    }
+    .persona-panel {
+      padding: 28px; display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+      gap: 28px; align-items: start;
+    }
+    .persona-panel[hidden] { display: none; }
+    .persona-headline {
+      font-size: 1.38rem; font-weight: 800; line-height: 1.25; color: var(--ink-primary); margin-bottom: 10px;
+    }
+    .persona-summary { color: var(--ink-muted); margin-bottom: 18px; max-width: 62ch; }
+    .gains-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .gains-list li {
+      display: flex; align-items: flex-start; gap: 10px;
+      font-size: 0.96rem; color: var(--ink-secondary);
+    }
+    .gain-icon {
+      flex: none; width: 22px; height: 22px; margin-top: 2px;
+      border-radius: 6px; background: #e0f2fe; color: var(--accent-cerulean-dark);
+      display: inline-flex; align-items: center; justify-content: center;
+    }
+    .persona-specimen {
+      background: var(--surface-paper); border: 1.5px solid var(--border-hairline);
+      border-radius: var(--radius-md); padding: 20px;
+    }
+    .specimen-top {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--border-hairline);
+    }
+    .specimen-badge {
+      font-family: var(--font-mono); font-size: 0.74rem; font-weight: 600;
+      color: var(--accent-cerulean-dark); background: #e0f2fe; padding: 4px 10px; border-radius: 999px;
+    }
+    .specimen-demo { font-family: var(--font-mono); font-size: 0.76rem; color: var(--ink-muted); }
+    .specimen-rows { display: flex; flex-direction: column; gap: 10px; }
+    .specimen-row {
+      background: var(--surface-white); border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm); padding: 11px 13px;
+      display: flex; justify-content: space-between; align-items: center; gap: 12px;
+      font-size: 0.88rem;
+    }
+    .specimen-row strong { color: var(--ink-primary); font-family: var(--font-mono); font-size: 0.84rem; }
+    .specimen-note {
+      margin-top: 12px; font-size: 0.82rem; color: #92400e;
+      background: #fffbeb; border: 1px solid #fcd34d; border-radius: var(--radius-sm); padding: 9px 12px;
+    }
+
+    /* Interactive Isometric Architecture Machine */
+    .machine-controls {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+      margin-bottom: 18px;
+    }
+    .machine-btn-group { display: flex; flex-wrap: wrap; gap: 10px; }
+    .ctrl-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      min-height: 44px; padding: 9px 18px; border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border-strong); background: var(--surface-white);
+      color: var(--ink-primary); font-family: var(--font-sans); font-weight: 700; font-size: 0.9rem;
+      cursor: pointer; transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+    }
+    .ctrl-btn:hover { border-color: var(--accent-cerulean); background: #f0f9ff; }
+    .ctrl-btn[aria-pressed="true"] {
+      background: var(--ink-primary); color: #ffffff; border-color: var(--ink-primary);
+    }
+    .ctrl-btn.offline-active[aria-pressed="true"] {
+      background: #92400e; border-color: #92400e; color: #ffffff;
+    }
+    .machine-telemetry {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: var(--font-mono); font-size: 0.82rem; font-weight: 600;
+      padding: 8px 14px; border-radius: var(--radius-sm);
+      background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0;
+    }
+    .machine-telemetry.is-offline {
+      background: #fffbeb; color: #92400e; border-color: #fcd34d;
+    }
+    .machine-grid {
+      display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+      gap: 20px; align-items: stretch;
+    }
+    .iso-plate {
+      position: relative;
+      background: #fbfbfa;
+      border: 1.5px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 46px 18px 42px;
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+    .iso-plate-corner {
+      position: absolute; font-family: var(--font-mono); font-size: 11px;
+      color: #57575a; letter-spacing: 0.04em; pointer-events: none;
+    }
+    .iso-plate-corner.tl { top: 14px; left: 16px; font-weight: 700; color: var(--ink-primary); }
+    .iso-plate-corner.tr { top: 14px; right: 16px; }
+    .iso-plate-corner.bl { bottom: 14px; left: 16px; }
+    .iso-plate-corner.br { bottom: 14px; right: 16px; font-weight: 700; color: var(--accent-emerald); }
+    .iso-plate.is-offline .iso-plate-corner.br { color: #b45309; }
+
+    /* Anatomy Isometric Tokens & Overrides */
+    .iso {
+      --anatomy-card: #fbfbfa;
+      --anatomy-paper: #fbfbfa;
+      --anatomy-face: #ffffff;
+      --anatomy-top: #ffffff;
+      --anatomy-shade-0: #d5dce6;
+      --anatomy-shade-1: #dfe5ee;
+      --anatomy-shade-2: #e9eef5;
+      --anatomy-shade-3: #f2f5fa;
+      --anatomy-lit-top: #e0f2fe;
+      --anatomy-lit-shade: #bae6fd;
+      --anatomy-hi: #0f172a;
+      --anatomy-mid: #64748b;
+      --anatomy-lo: #94a3b8;
+      --anatomy-faint: #cbd5e1;
+      --anatomy-lit: #0284c7;
+      --anatomy-halo: #64748b;
+      --anatomy-halo-opacity: 0.24;
+      --anatomy-dot: #1e293b;
+      --anatomy-red: #dc2626;
+      --anatomy-green: #059669;
+      --anatomy-blue: #0284c7;
+      --anatomy-weight: 0.75px;
+      --anatomy-mono: var(--font-mono);
+    }
+    .iso-svg { display: block; width: 100%; height: auto; overflow: visible; }
+    .iso-svg path, .iso-svg circle { vector-effect: non-scaling-stroke; }
+    .iso-fill { fill: var(--anatomy-paper); stroke: none; }
+    .iso-shade, .iso-top { stroke: none; }
+    .iso-shade[data-shade="0"] { fill: var(--anatomy-shade-0); }
+    .iso-shade[data-shade="1"] { fill: var(--anatomy-shade-1); }
+    .iso-shade[data-shade="2"] { fill: var(--anatomy-shade-2); }
+    .iso-shade[data-shade="3"] { fill: var(--anatomy-shade-3); }
+    .iso-top { fill: var(--anatomy-top); }
+    .iso-halo { fill: var(--anatomy-halo); stroke: none; filter: blur(9px); opacity: var(--anatomy-halo-opacity); transform: translateY(3px); }
+    .iso-line { fill: none; stroke: var(--anatomy-lo); stroke-width: var(--anatomy-weight); stroke-linecap: round; stroke-linejoin: round; }
+    .iso-line[data-tone="hi"] { stroke: var(--anatomy-hi); }
+    .iso-line[data-tone="mid"] { stroke: var(--anatomy-mid); }
+    .iso-line[data-tone="lo"] { stroke: var(--anatomy-lo); }
+    .iso-line[data-tone="faint"] { stroke: var(--anatomy-faint); }
+    .iso-line[data-tone="lit"] { stroke: var(--anatomy-lit); stroke-width: 1.5px; }
+    .iso-line[data-tone="green"] { stroke: var(--anatomy-green); stroke-width: 1.4px; }
+    .iso-line[data-tone="blue"] { stroke: var(--anatomy-blue); stroke-width: 1.3px; }
+    .iso-line[data-dashed] { stroke-dasharray: 4 3; }
+    .iso-line[data-flow] { stroke-dasharray: 4 5; animation: iso-flow 1.4s linear infinite; }
+    .iso-wire-end { fill: var(--anatomy-paper); stroke: var(--anatomy-lo); stroke-width: var(--anatomy-weight); }
+    .iso-wire[data-tone="green"] .iso-wire-end { stroke: var(--anatomy-green); fill: #ecfdf5; }
+    .iso-wire[data-tone="blue"] .iso-wire-end { stroke: var(--anatomy-blue); fill: #e0f2fe; }
+    .iso-dots circle { fill: var(--anatomy-dot); stroke: none; opacity: 0.45; }
+    .iso-dots[data-tone="hi"] circle { opacity: 0.9; }
+    .iso-dots[data-tone="mid"] circle { opacity: 0.55; }
+    .iso-face-text { fill: var(--anatomy-hi); font-family: var(--anatomy-mono); font-weight: 700; letter-spacing: 0.03em; }
+    .iso-face-text[data-tone="mid"] { fill: var(--anatomy-mid); font-weight: 600; }
+
+    .iso-stage, .iso-cloud {
+      transition: transform 620ms cubic-bezier(0.22, 1, 0.36, 1), opacity 250ms ease;
+    }
+    .iso-stage:hover .iso-top { fill: #f0f9ff; }
+    .iso-stage[data-on] .iso-top { fill: var(--anatomy-lit-top); }
+    .iso-stage[data-on] .iso-shade { fill: var(--anatomy-lit-shade); }
+    .iso-stage[data-on] .iso-edge { stroke: var(--anatomy-lit); stroke-width: 1.5px; }
+    .iso-stage[data-on] .iso-face-text { fill: #0369a1; }
+
+    .iso-packet { transition: opacity 220ms ease; }
+    .local-packet { fill: #059669; stroke: #ffffff; stroke-width: 1px; }
+    .cloud-packet { fill: #0284c7; stroke: #ffffff; stroke-width: 1px; }
+
+    .iso-plate.is-offline .iso-cloud { opacity: 0.38; }
+    .iso-plate.is-offline .cloud-waves { opacity: 0.12; }
+    .iso-plate.is-offline .iso-cloud-link .iso-line {
+      stroke: #dc2626; animation-play-state: paused; stroke-dasharray: 2 5;
+    }
+    .iso-plate.is-offline .cloud-packet { opacity: 0; }
+
+    @keyframes iso-flow { to { stroke-dashoffset: -36; } }
+
+    /* Inspector Panel */
+    .inspector-card {
+      background: var(--surface-white);
+      border: 1.5px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 16px;
+    }
+    .stage-pills {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;
+    }
+    .stage-pill {
+      min-height: 38px; padding: 6px 8px; border-radius: var(--radius-sm);
+      border: 1px solid var(--border-hairline); background: var(--surface-paper);
+      font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700;
+      color: var(--ink-secondary); cursor: pointer;
+      transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+    }
+    .stage-pill:hover { border-color: var(--accent-cerulean); }
+    .stage-pill[aria-current="step"] {
+      background: var(--accent-cerulean-dark); color: #ffffff; border-color: var(--accent-cerulean-dark);
+    }
+    .inspector-kicker {
+      font-family: var(--font-mono); font-size: 0.78rem; font-weight: 700;
+      color: var(--accent-cerulean-dark); margin-bottom: 4px;
+    }
+    .inspector-title { font-size: 1.2rem; font-weight: 800; color: var(--ink-primary); margin-bottom: 8px; }
+    .inspector-desc { font-size: 0.94rem; color: var(--ink-muted); margin-bottom: 14px; }
+    .inspector-meta {
+      background: var(--surface-paper); border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm); padding: 12px; display: flex; flex-direction: column; gap: 8px;
+      font-size: 0.85rem;
+    }
+    .inspector-meta div { display: flex; justify-content: space-between; gap: 10px; }
+    .inspector-meta span { color: var(--ink-muted); }
+    .inspector-meta strong { font-family: var(--font-mono); color: var(--ink-primary); text-align: right; }
+
+    /* Grids for Portals, Governance, Pilot */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
     .card {
-      background: #ffffff; border: 1.5px solid var(--border-light); border-radius: 14px;
-      padding: 22px 24px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+      background: var(--surface-white); border: 1.5px solid var(--border-hairline);
+      border-radius: var(--radius-md); padding: 22px; box-shadow: var(--shadow-card);
     }
-    .card h3 { font-size: 1.12rem; font-weight: 800; margin-bottom: 8px; color: var(--text-main); }
-    .card p, .card li { font-size: 0.94rem; color: var(--text-muted); }
-    .card-top-sky { border-top: 4px solid var(--sky-deep); }
-    .card-top-amber { border-top: 4px solid var(--amber); }
-    .card-top-emerald { border-top: 4px solid var(--emerald); }
-    ul.clean { list-style: none; display: flex; flex-direction: column; gap: 9px; margin-top: 8px; }
-    ul.clean li::before { content: "▸ "; color: var(--sky-deep); font-weight: 900; }
+    .card-top-sky { border-top: 4px solid var(--accent-cerulean); }
+    .card-top-amber { border-top: 4px solid var(--accent-amber); }
+    .card-top-emerald { border-top: 4px solid var(--accent-emerald); }
+    .card h3 { font-size: 1.1rem; font-weight: 800; color: var(--ink-primary); margin-bottom: 8px; }
+    .card p, .card li { font-size: 0.94rem; color: var(--ink-muted); }
+    ul.clean { list-style: none; display: flex; flex-direction: column; gap: 9px; margin-top: 10px; }
+    ul.clean li { position: relative; padding-left: 16px; }
+    ul.clean li::before {
+      content: ""; position: absolute; left: 0; top: 9px;
+      width: 6px; height: 6px; border-radius: 2px; background: var(--accent-cerulean);
+    }
     code {
-      background: #f1f5f9; border: 1px solid #e2e8f0; padding: 1px 6px; border-radius: 5px;
-      font-family: Consolas, ui-monospace, monospace; font-size: 0.86em; color: #0f172a;
+      font-family: var(--font-mono); font-size: 0.84em; background: var(--surface-tint);
+      border: 1px solid var(--border-hairline); padding: 1px 6px; border-radius: 5px; color: var(--ink-primary);
     }
-    .compliance-box {
-      background: #fffbeb; border: 1.5px solid #fcd34d; border-radius: 14px; padding: 20px 24px; margin-top: 24px;
+    .trl-banner {
+      margin-top: 24px; background: #fffbeb; border: 1.5px solid #fcd34d;
+      border-radius: var(--radius-md); padding: 18px 22px; font-size: 0.95rem; color: #78350f;
     }
-    .compliance-box strong { color: #92400e; }
+
+    /* Pilot CTA Bar */
+    .cta-box {
+      margin-top: 28px; background: var(--ink-primary); color: #f8fafc;
+      border-radius: var(--radius-lg); padding: 28px 30px;
+      display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+    }
+    .cta-box h3 { font-size: 1.32rem; font-weight: 800; color: #ffffff; margin-bottom: 6px; }
+    .cta-box p { color: #cbd5e1; max-width: 54ch; font-size: 0.96rem; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    /* FAQ Accordion */
+    .faq-list { display: flex; flex-direction: column; gap: 12px; max-width: 880px; }
+    .faq-item {
+      background: var(--surface-white); border: 1.5px solid var(--border-hairline);
+      border-radius: var(--radius-md); overflow: hidden;
+    }
+    .faq-trigger {
+      width: 100%; text-align: left; background: transparent; border: none;
+      padding: 18px 22px; min-height: 56px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      font-family: var(--font-sans); font-size: 1rem; font-weight: 700; color: var(--ink-primary);
+      cursor: pointer;
+    }
+    .faq-trigger:hover { background: var(--surface-paper); }
+    .faq-chevron {
+      flex: none; width: 22px; height: 22px; color: var(--accent-cerulean-dark);
+      transition: transform 200ms ease;
+    }
+    .faq-trigger[aria-expanded="true"] .faq-chevron { transform: rotate(180deg); }
+    .faq-answer {
+      padding: 0 22px 18px; color: var(--ink-muted); font-size: 0.95rem; max-width: 72ch;
+    }
+    .faq-answer[hidden] { display: none; }
+
+    /* Footer */
     footer.site-foot {
-      background: #09111e; color: #cbd5e1; padding: 44px 0; border-top: 1px solid var(--border-dark);
+      background: var(--ink-primary); color: #cbd5e1;
+      padding: 46px 0; border-top: 1px solid rgba(148, 163, 184, 0.2);
     }
-    .foot-grid { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; flex-wrap: wrap; }
-    .foot-title { color: #ffffff; font-weight: 800; font-size: 1.05rem; margin-bottom: 8px; }
-    .foot-note { font-size: 0.86rem; color: #94a3b8; max-width: 560px; }
-    @media (max-width: 960px) {
-      .kpi-grid { grid-template-columns: repeat(2, 1fr); }
-      .grid-3 { grid-template-columns: repeat(2, 1fr); }
+    .foot-grid {
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 28px; flex-wrap: wrap;
     }
-    @media (max-width: 640px) {
-      .hero { padding: 44px 0 42px 0; }
-      section.band { padding: 44px 0; }
-      .kpi-grid, .grid-3, .grid-2 { grid-template-columns: 1fr; }
-      nav.links { gap: 12px; }
+    .foot-title { color: #ffffff; font-weight: 800; font-size: 1.04rem; margin-bottom: 8px; }
+    .foot-note { font-size: 0.88rem; color: #94a3b8; max-width: 54ch; line-height: 1.6; }
+    .foot-note a { color: var(--accent-sky-light); text-decoration: none; }
+    .foot-note a:hover { text-decoration: underline; }
+
+    @media (max-width: 1024px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .machine-grid { grid-template-columns: 1fr; }
+      .persona-panel { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 820px) {
+      .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 600px) {
+      .container { padding: 0 16px; }
+      nav.links a:not(.btn) { display: none; }
+      .nav-inner { min-height: 58px; padding: 6px 0; }
+      .btn-nav { padding: 7px 14px; min-height: 38px; font-size: 0.84rem; }
+      .hero { padding: 34px 0 38px; }
+      section.band { padding: 48px 0; }
+      .kpi-strip, .grid-3, .grid-2, .cockpit-metrics { grid-template-columns: 1fr; }
+      .persona-tabs { padding: 12px; }
+      .persona-tab { flex: 1 1 auto; justify-content: center; padding: 8px 12px; font-size: 0.85rem; }
+      .persona-panel { padding: 18px; }
+      .iso-plate { padding: 44px 10px 42px; }
+      .iso-plate-corner.tr { display: none; }
+      .cta-box { padding: 22px 18px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .iso-line[data-flow] { animation: none; }
+      .iso-stage, .iso-cloud, .faq-chevron, .btn { transition: none; }
     }
   </style>
 </head>
 <body>
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
   <header class="topbar">
     <div class="container nav-inner">
       <a href="#topo" class="brand">
-        <span>ÁQUILA PRO</span>
-        <span class="brand-badge">v2.2.0 • EDGE-FIRST</span>
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </span>
+        <span>Áquila Pro</span>
+        <span class="brand-ver">v2.2.0</span>
       </a>
       <nav class="links" aria-label="Navegação principal">
-        <a href="#portais">6 Portais</a>
-        <a href="#arquitetura">Arquitetura IA</a>
+        <a href="#personas">Perfis</a>
+        <a href="#maquina-viva">Arquitetura</a>
         <a href="#conformidade">CNE 2026 &amp; LGPD</a>
         <a href="#piloto">Piloto 30 Dias</a>
-        <a href="#contato" class="btn-cta">Contato &amp; Piloto</a>
+        <a href="#faq">FAQ</a>
+        <a href="mailto:andrejrciencias@gmail.com?subject=Demonstracao%2020%20min%20Aquila%20Pro" class="btn btn-primary btn-nav">Agendar demo 20 min</a>
       </nav>
     </div>
   </header>
 
-  <main id="topo">
-    <section class="hero">
-      <div class="container">
-        <span class="pill">ECOSSISTEMA ESCOLAR • EDGE-FIRST • OFFLINE-FIRST • CONFORME À CNE/CP Nº 1/2026</span>
-        <h1>Inteligência Artificial Escolar Soberana, Sem Internet Instável e Sem Expor Dados de Alunos</h1>
-        <p class="lead">
-          O <strong>Áquila Pro v2.2.0</strong> integra 6 portais escolares em ciclo fechado com banco local SQLite WAL dentro da própria escola, correção OMR Human-in-the-Loop e orquestração multiagente por revisão contrastiva — desenhado para a realidade das escolas brasileiras.
-        </p>
-        <div class="hero-actions">
-          <a href="#piloto" class="btn-cta">Conhecer o Piloto de 30 Dias</a>
-          <a href="#arquitetura" class="btn-outline">Ver Arquitetura Técnica</a>
+  <main id="conteudo-principal">
+    <section id="topo" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-tag">Ecossistema escolar Edge-First · Offline-First · CNE/CP nº 1/2026</span>
+          <h1>Gestão escolar soberana que opera sem internet e protege dados de alunos</h1>
+          <p class="lead">
+            O Áquila Pro v2.2.0 integra 6 portais escolares em banco local SQLite WAL dentro da própria escola, com correção OMR Human-in-the-Loop e revisão contrastiva em 2 estágios para eliminar retrabalho docente sem depender da nuvem.
+          </p>
+          <div class="hero-actions">
+            <a href="mailto:andrejrciencias@gmail.com?subject=Demonstracao%2020%20min%20Aquila%20Pro" class="btn btn-primary">Agendar demonstração de 20 min</a>
+            <a href="mailto:andrejrciencias@gmail.com?subject=Piloto%2030%20Dias%20Aquila%20Pro" class="btn btn-secondary-dark">Solicitar piloto de 30 dias</a>
+            <a href="#maquina-viva" class="btn btn-ghost-dark">Inspecionar arquitetura</a>
+          </div>
+          <div class="kpi-strip">
+            <div class="kpi-cell">
+              <div class="kpi-val">6,4 ms</div>
+              <div class="kpi-lbl">Resposta medida no SQLite WAL local</div>
+            </div>
+            <div class="kpi-cell">
+              <div class="kpi-val">&lt; 500 ms</div>
+              <div class="kpi-lbl">Snapshot cifrado AES-256-GCM + SHA-256</div>
+            </div>
+            <div class="kpi-cell">
+              <div class="kpi-val">6 portais</div>
+              <div class="kpi-lbl">Ciclo fechado auditável ponta a ponta</div>
+            </div>
+            <div class="kpi-cell">
+              <div class="kpi-val">Zero PII</div>
+              <div class="kpi-lbl">Quarentena biométrica E0 no piloto</div>
+            </div>
+          </div>
         </div>
-        <div class="kpi-grid">
-          <div class="kpi-card">
-            <div class="kpi-val">6,4 ms</div>
-            <div class="kpi-lbl">Tempo de resposta medido no SQLite WAL local (Edge)</div>
+
+        <aside class="cockpit-card" aria-label="Prévia do ambiente demonstrativo Colégio Horizonte Demo">
+          <div class="cockpit-head">
+            <div>
+              <div class="cockpit-school">Colégio Horizonte Demo</div>
+              <div class="cockpit-sub">Ambiente sintético auditado · LAN Porta 9000</div>
+            </div>
+            <span class="status-pill"><span class="dot-live" aria-hidden="true"></span>Edge local ativo</span>
           </div>
-          <div class="kpi-card">
-            <div class="kpi-val">&lt; 500 ms</div>
-            <div class="kpi-lbl">Snapshot cifrado AES-256-GCM + SHA-256</div>
+          <div class="cockpit-metrics">
+            <div class="cockpit-box">
+              <div class="cockpit-k">Chamada offline</div>
+              <div class="cockpit-v">&lt; 10s (3 cliques)</div>
+            </div>
+            <div class="cockpit-box">
+              <div class="cockpit-k">Integridade Dia 0</div>
+              <div class="cockpit-v">"Sem dados" ≠ "0%"</div>
+            </div>
+            <div class="cockpit-box">
+              <div class="cockpit-k">Ambiguidade OMR HITL</div>
+              <div class="cockpit-v">Δfill &lt; 25% retido</div>
+            </div>
+            <div class="cockpit-box">
+              <div class="cockpit-k">Modo de identificação</div>
+              <div class="cockpit-v">Nominal / Crachá QR</div>
+            </div>
           </div>
-          <div class="kpi-card">
-            <div class="kpi-val">6 Portais</div>
-            <div class="kpi-lbl">Secretaria, Coordenação, Professor, Pais, Aluno e Direção</div>
+          <div class="cockpit-seal">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="flex:none;margin-top:2px;"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span><strong>Resolução CNE/CP nº 1/2026:</strong> todo material de IA exibe o selo <em>“Rascunho IA — Aguardando Validação Docente”</em>.</span>
           </div>
-          <div class="kpi-card">
-            <div class="kpi-val">Zero PII</div>
-            <div class="kpi-lbl">Dados reais de estudantes protegidos localmente (LGPD Art. 14)</div>
+          <div class="cockpit-foot">
+            <span>Trilha: zero_bypass_audits</span>
+            <span>Biometria ativa: Nenhuma (E0)</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="personas" class="band">
+      <div class="container">
+        <div class="sec-header">
+          <span class="sec-kicker">6 portais · 5 perspectivas de uso</span>
+          <h2 class="sec-title">O que muda no dia a dia de cada perfil escolar</h2>
+          <p class="sec-desc">Selecione um perfil para inspecionar os ganhos operacionais e as travas de privacidade verificadas no ambiente demonstrativo Colégio Horizonte Demo.</p>
+        </div>
+
+        <div class="persona-shell">
+          <div class="persona-tabs" role="tablist" aria-label="Perfis do Áquila Pro">
+            <button class="persona-tab" role="tab" id="tab-direcao" aria-selected="true" aria-controls="panel-direcao" tabindex="0" data-persona="direcao">Direção</button>
+            <button class="persona-tab" role="tab" id="tab-coordenacao" aria-selected="false" aria-controls="panel-coordenacao" tabindex="-1" data-persona="coordenacao">Coordenação</button>
+            <button class="persona-tab" role="tab" id="tab-professor" aria-selected="false" aria-controls="panel-professor" tabindex="-1" data-persona="professor">Professor</button>
+            <button class="persona-tab" role="tab" id="tab-familia" aria-selected="false" aria-controls="panel-familia" tabindex="-1" data-persona="familia">Família</button>
+            <button class="persona-tab" role="tab" id="tab-aluno" aria-selected="false" aria-controls="panel-aluno" tabindex="-1" data-persona="aluno">Aluno</button>
+          </div>
+
+          <div class="persona-panel" role="tabpanel" id="panel-direcao" aria-labelledby="tab-direcao">
+            <div>
+              <h3 class="persona-headline">Leitura estratégica em menos de 5 segundos com segurança jurídica</h3>
+              <p class="persona-summary">Acompanhe frequência consolidada, risco de infrequência e conformidade LGPD em painel somente leitura sem alterar diários docentes.</p>
+              <ul class="gains-list">
+                <li>
+                  <span class="gain-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span><strong>Blindagem read-only (HTTP 403):</strong> tentativas de edição direta fora do fluxo autorizado retornam HTTP 403 e registram evento na trilha SHA-256.</span>
+                </li>
+                <li>
+                  <span class="gain-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span><strong>Regra "Sem dados" ≠ "0%" no Dia 0:</strong> turmas sem diário lançado não geram alarmes falsos de zero por cento nem distorcem metas LDB.</span>
+                </li>
+                <li>
+                  <span class="gain-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span><strong>Independência de internet (6,4 ms):</strong> a escola mantém operação e backup cifrado AES-256-GCM em hardware já existente.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="persona-specimen">
+              <div class="specimen-top">
+                <span class="specimen-badge">Painel Direção</span>
+                <span class="specimen-demo">Colégio Horizonte Demo</span>
+              </div>
+              <div class="specimen-rows">
+                <div class="specimen-row"><span>Latência local SQLite WAL</span><strong>6,4 ms</strong></div>
+                <div class="specimen-row"><span>Acesso executivo</span><strong>Read-only (HTTP 403)</strong></div>
+                <div class="specimen-row"><span>Turmas sem lançamento</span><strong>Sem dados (≠ 0%)</strong></div>
+              </div>
+              <div class="specimen-note">Trilha imutável ativa via <code>zero_bypass_audits</code> com hash SHA-256.</div>
+            </div>
+          </div>
+
+          <div class="persona-panel" role="tabpanel" id="panel-coordenacao" aria-labelledby="tab-coordenacao" hidden>
+            <div>
+              <h3 class="persona-headline">Alerta precoce aos 20% de faltas antes do teto legal</h3>
+              <p class="persona-summary">Antecipe buscas ativas e gerencie ocorrências escolares com separação estrita entre apontamentos pedagógicos internos e comunicados às famílias.</p>
+              <ul class="gains-list">
+                <li>
+                  <span class="gain-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span><strong>Limiar preventivo de 20%:</strong> dispara alerta dez pontos percentuais antes do teto legal de 30% (LDB Art. 12, VIII, 'a' — Lei nº 15.231/2025).</span>
+                </li>
+                <li>
+                  <span class="gain-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span><strong>Triagem em 2 cliques:</strong> isola <code>internal_notes</code> de acompanhamento técnico do resumo objetivo enviado aos responsáveis.</span>
+                </li>
+                <li>
+                  <span class="gain-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span><strong>Gestão LDB contínua:</strong> controle de carga horária (200 dias / 800h EF / 1.000h EM) e validação ágil de atestados em PDF.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="persona-specimen">
+              <div class="specimen-top">
+                <span class="specimen-badge">Radar Pedagógico</span>
+                <span class="specimen-demo">Colégio Horizonte Demo</span>
+              </div>
+              <div class="specimen-rows">
+                <div class="specimen-row"><span>Pré-alerta infrequência</span><strong>20% (vs. 30% lei)</strong></div>
+                <div class="specimen-row"><span>Sigilo de triagem</span><strong>Nota Interna ≠ Família</strong></div>
+                <div class="specimen-row"><span>Escopo do radar</span><strong>Estritamente pedagógico</strong></div>
+              </div>
+              <div class="specimen-note">Indicadores apoiam busca ativa escolar e não emitem diagnóstico clínico.</div>
+            </div>
+          </div>
+
+          <div class="persona-panel" role="tabpanel" id="panel-professor" aria-labelledby="tab-professor" hidden>
+            <div>
+              <h3 class="persona-headline">Chamada offline em menos de 10 segundos e provas OMR sem ambiguidade</h3>
+              <p class="persona-summary">Menos burocracia em sala de aula com idempotência contra duplo clique e total soberania docente sobre notas e conteúdos gerados com IA.</p>
+              <ul class="gains-list">
+                <li>
+                  <span class="gain-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span><strong>Regra dos 3 cliques (&lt; 10s):</strong> lista inicia marcada como presente; o professor aponta apenas ausências com proteção contra envios duplicados.</span>
+                </li>
+                <li>
+                  <span class="gain-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span><strong>Fábrica A4 + OMR HITL:</strong> cartões com diferença de preenchimento <code>Δfill &lt; 25%</code> entram em <code>PENDING_TEACHER_REVIEW</code> para decisão em 1 clique.</span>
+                </li>
+                <li>
+                  <span class="gain-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span><strong>Notas em 3 estados e selo CNE 2026:</strong> distinção clara entre Pendente, Avaliado (0–10) e Dispensado, mais validação humana em toda sugestão de IA.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="persona-specimen">
+              <div class="specimen-top">
+                <span class="specimen-badge">Cockpit Docente</span>
+                <span class="specimen-demo">Colégio Horizonte Demo</span>
+              </div>
+              <div class="specimen-rows">
+                <div class="specimen-row"><span>Fluxo de chamada offline</span><strong>&lt; 10s · 3 cliques</strong></div>
+                <div class="specimen-row"><span>Bloqueio de ambiguidade OMR</span><strong>Δfill &lt; 25% HITL</strong></div>
+                <div class="specimen-row"><span>Estados avaliativos</span><strong>Pendente · 0–10 · Disp.</strong></div>
+              </div>
+              <div class="specimen-note">Selo obrigatório ativo: <strong>Rascunho IA — Aguardando Validação Docente</strong>.</div>
+            </div>
+          </div>
+
+          <div class="persona-panel" role="tabpanel" id="panel-familia" aria-labelledby="tab-familia" hidden>
+            <div>
+              <h3 class="persona-headline">Acompanhamento multi-filho privado e zero exposição biométrica</h3>
+              <p class="persona-summary">Responsáveis acompanham presença, boletins verificáveis por SHA-256 e comunicados escolares com clareza jurídica e proteção ao menor.</p>
+              <ul class="gains-list">
+                <li>
+                  <span class="gain-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span><strong>Quarentena biométrica E0:</strong> piloto roda com zero biometria facial ativa (Enunciado CD/ANPD nº 01/2023), usando Chamada Nominal ou Crachá QR.</span>
+                </li>
+                <li>
+                  <span class="gain-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span><strong>Privacidade multi-filho:</strong> cada responsável visualiza apenas seus vínculos e nunca acessa anotações internas reservadas da coordenação.</span>
+                </li>
+                <li>
+                  <span class="gain-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span><strong>Ciência separada de autorização:</strong> confirmação de leitura de aviso é distinta da assinatura de autorização formal de atividades e passeios.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="persona-specimen">
+              <div class="specimen-top">
+                <span class="specimen-badge">Portal da Família</span>
+                <span class="specimen-demo">Colégio Horizonte Demo</span>
+              </div>
+              <div class="specimen-rows">
+                <div class="specimen-row"><span>Biometria facial em campo</span><strong>Desativada (Nível E0)</strong></div>
+                <div class="specimen-row"><span>Autenticação de boletins</span><strong>Token + SHA-256</strong></div>
+                <div class="specimen-row"><span>Fluxo jurídico de avisos</span><strong>Ciência ≠ Autorização</strong></div>
+              </div>
+              <div class="specimen-note">Conformidade LGPD Art. 14 e ECA Digital sem saída de PII para nuvens externas.</div>
+            </div>
+          </div>
+
+          <div class="persona-panel" role="tabpanel" id="panel-aluno" aria-labelledby="tab-aluno" hidden>
+            <div>
+              <h3 class="persona-headline">Estudo guiado em 4 abas com Pausa Protetiva e método socrático</h3>
+              <p class="persona-summary">Interface livre de distrações que protege a autoconfiança do estudante durante exercícios e estimula raciocínio sem entregar respostas prontas.</p>
+              <ul class="gains-list">
+                <li>
+                  <span class="gain-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span><strong>Workspace em 4 abas focadas:</strong> Meu Dia, Tarefas &amp; Agenda, Notas &amp; Frequência e Trilhas de Domínio.</span>
+                </li>
+                <li>
+                  <span class="gain-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span><strong>Pausa Protetiva automática:</strong> após 3 erros consecutivos, o sistema propõe revisão guiada sem afetar a nota oficial.</span>
+                </li>
+                <li>
+                  <span class="gain-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12"/></svg></span>
+                  <span><strong>Selo "Treino Sem Nota" e anti-cola:</strong> Lousa Viva e Turma IA conduzem por perguntas socráticas conforme guia MEC/SEB 2026.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="persona-specimen">
+              <div class="specimen-top">
+                <span class="specimen-badge">Portal do Aluno</span>
+                <span class="specimen-demo">Colégio Horizonte Demo</span>
+              </div>
+              <div class="specimen-rows">
+                <div class="specimen-row"><span>Modo formativo</span><strong>Treino Sem Nota</strong></div>
+                <div class="specimen-row"><span>Gatilho Pausa Protetiva</span><strong>3 erros consecutivos</strong></div>
+                <div class="specimen-row"><span>Tutoria Lousa Viva</span><strong>Socrática anti-cola</strong></div>
+              </div>
+              <div class="specimen-note">Exercícios formativos nunca lançam nota automática (CNE/CP nº 1/2026).</div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="portais" class="band">
+    <section id="maquina-viva" class="band band-paper">
       <div class="container">
-        <div class="sec-tag">Operação Escolar Integrada</div>
-        <h2 class="sec-title">6 Portais em Ciclo Fechado</h2>
-        <p class="sec-sub">Da matrícula na secretaria ao estudo guiado do estudante — cada perfil enxerga apenas o que lhe compete, com trilha de auditoria imutável.</p>
-        <div class="grid-3">
-          <article class="card card-top-sky">
-            <h3>1. Secretaria Digital</h3>
-            <p>Matrícula auditada em 3 etapas (<code>Rascunho → Validação → Confirmação</code>), grade horária anti-conflito com fixação, declarações SHA-256 e controle de metas LDB (200 dias / ≥75%).</p>
-          </article>
-          <article class="card card-top-sky">
-            <h3>2. Coordenação Pedagógica</h3>
-            <p>Triagem entre <em>Nota Interna Reservada</em> e <em>Resumo para Família</em>, aprovação de atestados em PDF e alerta precoce de infrequência aos <strong>20%</strong> (ante 30% legal — Lei nº 15.231/2025).</p>
-          </article>
-          <article class="card card-top-amber">
-            <h3>3. Portal do Professor</h3>
-            <p>Chamada offline em <strong>&lt;10s</strong> (regra dos 3 cliques com idempotência), notas em 3 estados explícitos, fábrica de provas A4 + gabarito OMR e trilhas didáticas progressivas.</p>
-          </article>
-          <article class="card card-top-emerald">
-            <h3>4. Pais &amp; Família</h3>
-            <p>Acesso multi-filho privado com ocultamento estrito de anotações reservadas e separação jurídica explícita entre ciência de comunicado e autorização de atividades.</p>
-          </article>
-          <article class="card card-top-emerald">
-            <h3>5. Portal do Aluno</h3>
-            <p>4 abas focadas, <strong>Pausa Protetiva</strong> após 3 erros consecutivos, selo <em>Treino Sem Nota</em> e tutoria socrática anti-cola (<em>Lousa Viva + Turma IA</em>) sem entregar respostas prontas.</p>
-          </article>
-          <article class="card card-top-amber">
-            <h3>6. Direção Executiva</h3>
-            <p>Painel read-only de leitura estratégica em &lt;5s com indicadores consolidados de frequência, risco pedagógico e conformidade via <code>zero_bypass_audits</code>.</p>
-          </article>
+        <div class="sec-header">
+          <span class="sec-kicker">Engenharia interativa · Edge-First</span>
+          <h2 class="sec-title">Máquina Viva da Arquitetura Áquila</h2>
+          <p class="sec-desc">Clique em qualquer bloco isométrico para inspecionar o fluxo fechado dentro da escola, separe as camadas mecânicas ou simule uma queda total de internet em tempo real.</p>
         </div>
-      </div>
-    </section>
 
-    <section id="arquitetura" class="band band-alt">
-      <div class="container">
-        <div class="sec-tag">Inovação DeepTech (TRL 5–6)</div>
-        <h2 class="sec-title">Arquitetura Soberana Edge-First + Revisão Contrastiva</h2>
-        <p class="sec-sub">Construída em monorepo modular (<code>Electron + SQLite WAL + Next.js + Capacitor + Workers Python GPU</code>) para continuar funcionando em sala mesmo desconectada da internet.</p>
-        <div class="grid-2">
-          <div class="card">
-            <h3>Núcleo Local Resiliente &amp; Segurança LAN</h3>
-            <ul class="clean">
-              <li>Banco local <code>aquila.db</code> em modo WAL com resposta medida em <strong>6,4 ms</strong>.</li>
-              <li>WebSocket LAN (porta <code>9000</code>) com assinatura <strong>HMAC-SHA256</strong> (<code>timingSafeEqual</code>) e rate-limiting multicamadas por papel.</li>
-              <li>Recuperação de desastres (<code>SQLiteDisasterRecoveryService</code>) via <code>VACUUM INTO</code> + GZIP + cifra <strong>AES-256-GCM</strong> + rotação GFS em &lt;500 ms.</li>
-              <li>Proteção térmica (<code>SovereignResilienceService</code>) com redução automática de carga visual acima de 75°C.</li>
-            </ul>
+        <div class="machine-controls">
+          <div class="machine-btn-group">
+            <button type="button" id="btn-explode" class="ctrl-btn" aria-pressed="false">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              <span>Explodir Camadas</span>
+            </button>
+            <button type="button" id="btn-offline" class="ctrl-btn offline-active" aria-pressed="false">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="1" y1="1" x2="23" y2="23"/><path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"/><path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"/><path d="M10.71 5.05A16 16 0 0 1 22.58 9"/><path d="M1.42 9a15.91 15.91 0 0 1 4.7-2.88"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+              <span>Simular Queda de Internet</span>
+            </button>
           </div>
-          <div class="card">
-            <h3>Orquestração Multiagente com Revisão Contrastiva</h3>
-            <ul class="clean">
-              <li><strong>Estágio 1 — Gate Determinístico (0 Tokens):</strong> checagem de esquema, bloqueio anti-PII e injeção obrigatória do selo CNE/CP nº 1/2026.</li>
-              <li><strong>Estágio 2 — Revisor IA Contrastivo:</strong> auditoria científica e didática feita por modelo distinto do produtor antes da revisão humana docente.</li>
-              <li><strong>Correção OMR Human-in-the-Loop (HITL):</strong> limiar físico de ambiguidade <code>Δfill &lt; 25%</code> bloqueia correção automática e envia para arbitragem docente em 1 clique.</li>
-            </ul>
+          <div id="machine-telemetry" class="machine-telemetry" aria-live="polite">
+            <span class="dot-live" aria-hidden="true"></span>
+            <span id="telemetry-text">Fluxo Local 6,4 ms · Link Nuvem em espera</span>
           </div>
+        </div>
+
+        <div class="machine-grid">
+          <div id="iso-plate" class="iso-plate iso" data-theme="light">
+            <span class="iso-plate-corner tl">FIG. 01 · MÁQUINA VIVA ÁQUILA</span>
+            <span class="iso-plate-corner tr">PROJEÇÃO ISOMÉTRICA 42° / 31°</span>
+            <span class="iso-plate-corner bl" id="plate-hint">CLIQUE NUM MÓDULO (01–06) OU EXPLODA AS CAMADAS</span>
+            <span class="iso-plate-corner br" id="plate-readout">SQLITE WAL · 6,4 MS · MONTADO</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="iso-svg" viewBox="0 0 760 450" role="img" aria-label="Máquina Viva da Arquitetura Áquila Pro com 6 módulos locais interativos e enlace externo opcional de nuvem"><g class="iso-chassis"><path class="iso-halo" d="M112.2 239.2L112.5 238L113.3 236.9L114.5 235.9L116 235L312 144.1L313.8 143.4L315.9 142.9L318.1 142.6L320.4 142.6L322.7 142.8L324.8 143.2L326.8 143.8L328.5 144.6L618.6 310.5L620 311.5L621 312.5L621.5 313.7L621.6 314.9L621.6 326.9L621.3 328.1L620.5 329.2L619.3 330.2L617.8 331.1L421.8 422L420 422.7L417.9 423.2L415.7 423.4L413.4 423.5L411.1 423.3L408.9 422.9L407 422.3L405.3 421.5L115.2 255.6L113.8 254.6L112.8 253.5L112.3 252.4L112.2 251.2Z"/><g class="iso-solid"><path class="iso-fill" d="M308.5 165.4L309.6 163.6L311.9 162.1L315 161.1L318.6 160.7L322.2 161L325.4 161.9L327.9 163.3L329.2 165L329.4 166.9L329.4 169.9L328.2 171.7L326 173.2L322.9 174.2L319.3 174.6L315.7 174.3L312.4 173.5L310 172.1L308.6 170.3L308.5 168.4Z"/><path class="iso-shade" data-shade="0" d="M326 173.2L322.9 174.2L322.9 171.2L326 170.2ZM329.4 169.9L328.2 171.7L328.2 168.7L329.4 166.9ZM328.2 171.7L326 173.2L326 170.2L328.2 168.7Z"/><path class="iso-shade" data-shade="1" d="M322.9 174.2L319.3 174.6L319.3 171.6L322.9 171.2Z"/><path class="iso-shade" data-shade="2" d="M319.3 174.6L315.7 174.3L315.7 171.3L319.3 171.6ZM315.7 174.3L312.4 173.5L312.4 170.5L315.7 171.3Z"/><path class="iso-shade" data-shade="3" d="M312.4 173.5L310 172.1L310 169L312.4 170.5ZM310 172.1L308.6 170.3L308.6 167.3L310 169ZM308.6 170.3L308.5 168.4L308.5 165.4L308.6 167.3Z"/><path class="iso-top" d="M326 170.2L322.9 171.2L319.3 171.6L315.7 171.3L312.4 170.5L310 169L308.6 167.3L308.5 165.4L309.6 163.6L311.9 162.1L315 161.1L318.6 160.7L322.2 161L325.4 161.9L327.9 163.3L329.2 165L329.4 166.9L328.2 168.7Z"/><path class="iso-line iso-edge" data-tone="lo" d="M308.5 165.4L309.6 163.6L311.9 162.1L315 161.1L318.6 160.7L322.2 161L325.4 161.9L327.9 163.3L329.2 165L329.4 166.9M329.4 169.9L328.2 171.7L326 173.2L322.9 174.2L319.3 174.6L315.7 174.3L312.4 173.5L310 172.1L308.6 170.3L308.5 168.4M308.5 165.4L308.5 168.4M329.4 166.9L329.4 169.9"/></g><g class="iso-solid"><path class="iso-fill" d="M311.4 160.6L312.2 159.3L313.8 158.2L316.1 157.5L318.7 157.2L321.3 157.4L323.6 158.1L325.4 159.1L326.4 160.3L326.5 161.7L326.5 166.7L325.7 168L324 169.1L321.8 169.8L319.2 170.1L316.6 169.9L314.2 169.3L312.5 168.2L311.5 167L311.4 165.6Z"/><path class="iso-shade" data-shade="0" d="M324 169.1L321.8 169.8L321.8 164.8L324 164.1ZM326.5 166.7L325.7 168L325.7 163L326.5 161.7ZM325.7 168L324 169.1L324 164.1L325.7 163Z"/><path class="iso-shade" data-shade="1" d="M321.8 169.8L319.2 170.1L319.2 165.1L321.8 164.8Z"/><path class="iso-shade" data-shade="2" d="M319.2 170.1L316.6 169.9L316.6 164.9L319.2 165.1ZM316.6 169.9L314.2 169.3L314.2 164.2L316.6 164.9Z"/><path class="iso-shade" data-shade="3" d="M314.2 169.3L312.5 168.2L312.5 163.2L314.2 164.2ZM312.5 168.2L311.5 167L311.5 162L312.5 163.2ZM311.5 167L311.4 165.6L311.4 160.6L311.5 162Z"/><path class="iso-top" d="M324 164.1L321.8 164.8L319.2 165.1L316.6 164.9L314.2 164.2L312.5 163.2L311.5 162L311.4 160.6L312.2 159.3L313.8 158.2L316.1 157.5L318.7 157.2L321.3 157.4L323.6 158.1L325.4 159.1L326.4 160.3L326.5 161.7L325.7 163Z"/><path class="iso-line iso-crease" data-tone="lo" d="M326.5 161.7L325.7 163L324 164.1L321.8 164.8L319.2 165.1L316.6 164.9L314.2 164.2L312.5 163.2L311.5 162L311.4 160.6"/><path class="iso-line iso-edge" data-tone="mid" d="M311.4 160.6L312.2 159.3L313.8 158.2L316.1 157.5L318.7 157.2L321.3 157.4L323.6 158.1L325.4 159.1L326.4 160.3L326.5 161.7M326.5 166.7L325.7 168L324 169.1L321.8 169.8L319.2 170.1L316.6 169.9L314.2 169.3L312.5 168.2L311.5 167L311.4 165.6M311.4 160.6L311.4 165.6M326.5 161.7L326.5 166.7"/></g><g class="iso-solid"><path class="iso-fill" d="M130 248.2L131.1 246.4L133.4 244.9L136.5 243.9L140 243.5L143.7 243.8L146.9 244.7L149.4 246.1L150.7 247.8L150.9 249.7L150.9 252.7L149.7 254.5L147.5 256L144.4 257L140.8 257.4L137.2 257.1L133.9 256.3L131.5 254.9L130.1 253.1L130 251.2Z"/><path class="iso-shade" data-shade="0" d="M147.5 256L144.4 257L144.4 254L147.5 253ZM150.9 252.7L149.7 254.5L149.7 251.5L150.9 249.7ZM149.7 254.5L147.5 256L147.5 253L149.7 251.5Z"/><path class="iso-shade" data-shade="1" d="M144.4 257L140.8 257.4L140.8 254.4L144.4 254Z"/><path class="iso-shade" data-shade="2" d="M140.8 257.4L137.2 257.1L137.2 254.1L140.8 254.4ZM137.2 257.1L133.9 256.3L133.9 253.2L137.2 254.1Z"/><path class="iso-shade" data-shade="3" d="M133.9 256.3L131.5 254.9L131.5 251.8L133.9 253.2ZM131.5 254.9L130.1 253.1L130.1 250.1L131.5 251.8ZM130.1 253.1L130 251.2L130 248.2L130.1 250.1Z"/><path class="iso-top" d="M147.5 253L144.4 254L140.8 254.4L137.2 254.1L133.9 253.2L131.5 251.8L130.1 250.1L130 248.2L131.1 246.4L133.4 244.9L136.5 243.9L140 243.5L143.7 243.8L146.9 244.7L149.4 246.1L150.7 247.8L150.9 249.7L149.7 251.5Z"/><path class="iso-line iso-edge" data-tone="lo" d="M130 248.2L131.1 246.4L133.4 244.9L136.5 243.9L140 243.5L143.7 243.8L146.9 244.7L149.4 246.1L150.7 247.8L150.9 249.7M150.9 252.7L149.7 254.5L147.5 256L144.4 257L140.8 257.4L137.2 257.1L133.9 256.3L131.5 254.9L130.1 253.1L130 251.2M130 248.2L130 251.2M150.9 249.7L150.9 252.7"/></g><g class="iso-solid"><path class="iso-fill" d="M132.9 243.4L133.7 242.1L135.3 241L137.6 240.3L140.1 240L142.8 240.2L145.1 240.8L146.9 241.9L147.9 243.1L148 244.5L148 249.5L147.1 250.8L145.5 251.9L143.3 252.6L140.7 252.9L138.1 252.7L135.7 252L134 251L133 249.8L132.9 248.4Z"/><path class="iso-shade" data-shade="0" d="M145.5 251.9L143.3 252.6L143.3 247.6L145.5 246.9ZM148 249.5L147.1 250.8L147.1 245.8L148 244.5ZM147.1 250.8L145.5 251.9L145.5 246.9L147.1 245.8Z"/><path class="iso-shade" data-shade="1" d="M143.3 252.6L140.7 252.9L140.7 247.9L143.3 247.6Z"/><path class="iso-shade" data-shade="2" d="M140.7 252.9L138.1 252.7L138.1 247.7L140.7 247.9ZM138.1 252.7L135.7 252L135.7 247L138.1 247.7Z"/><path class="iso-shade" data-shade="3" d="M135.7 252L134 251L134 246L135.7 247ZM134 251L133 249.8L133 244.8L134 246ZM133 249.8L132.9 248.4L132.9 243.4L133 244.8Z"/><path class="iso-top" d="M145.5 246.9L143.3 247.6L140.7 247.9L138.1 247.7L135.7 247L134 246L133 244.8L132.9 243.4L133.7 242.1L135.3 241L137.6 240.3L140.1 240L142.8 240.2L145.1 240.8L146.9 241.9L147.9 243.1L148 244.5L147.1 245.8Z"/><path class="iso-line iso-crease" data-tone="lo" d="M148 244.5L147.1 245.8L145.5 246.9L143.3 247.6L140.7 247.9L138.1 247.7L135.7 247L134 246L133 244.8L132.9 243.4"/><path class="iso-line iso-edge" data-tone="mid" d="M132.9 243.4L133.7 242.1L135.3 241L137.6 240.3L140.1 240L142.8 240.2L145.1 240.8L146.9 241.9L147.9 243.1L148 244.5M148 249.5L147.1 250.8L145.5 251.9L143.3 252.6L140.7 252.9L138.1 252.7L135.7 252L134 251L133 249.8L132.9 248.4M132.9 243.4L132.9 248.4M148 244.5L148 249.5"/></g><g class="iso-solid"><path class="iso-fill" d="M582.9 322.4L584.1 320.6L586.3 319.1L589.4 318.1L593 317.7L596.6 318L599.9 318.9L602.3 320.3L603.7 322L603.8 323.9L603.8 326.9L602.7 328.7L600.4 330.2L597.3 331.2L593.7 331.6L590.1 331.3L586.9 330.4L584.4 329L583.1 327.3L582.9 325.4Z"/><path class="iso-shade" data-shade="0" d="M600.4 330.2L597.3 331.2L597.3 328.2L600.4 327.2ZM603.8 326.9L602.7 328.7L602.7 325.7L603.8 323.9ZM602.7 328.7L600.4 330.2L600.4 327.2L602.7 325.7Z"/><path class="iso-shade" data-shade="1" d="M597.3 331.2L593.7 331.6L593.7 328.6L597.3 328.2Z"/><path class="iso-shade" data-shade="2" d="M593.7 331.6L590.1 331.3L590.1 328.3L593.7 328.6ZM590.1 331.3L586.9 330.4L586.9 327.4L590.1 328.3Z"/><path class="iso-shade" data-shade="3" d="M586.9 330.4L584.4 329L584.4 326L586.9 327.4ZM584.4 329L583.1 327.3L583.1 324.3L584.4 326ZM583.1 327.3L582.9 325.4L582.9 322.4L583.1 324.3Z"/><path class="iso-top" d="M600.4 327.2L597.3 328.2L593.7 328.6L590.1 328.3L586.9 327.4L584.4 326L583.1 324.3L582.9 322.4L584.1 320.6L586.3 319.1L589.4 318.1L593 317.7L596.6 318L599.9 318.9L602.3 320.3L603.7 322L603.8 323.9L602.7 325.7Z"/><path class="iso-line iso-edge" data-tone="lo" d="M582.9 322.4L584.1 320.6L586.3 319.1L589.4 318.1L593 317.7L596.6 318L599.9 318.9L602.3 320.3L603.7 322L603.8 323.9M603.8 326.9L602.7 328.7L600.4 330.2L597.3 331.2L593.7 331.6L590.1 331.3L586.9 330.4L584.4 329L583.1 327.3L582.9 325.4M582.9 322.4L582.9 325.4M603.8 323.9L603.8 326.9"/></g><g class="iso-solid"><path class="iso-fill" d="M585.8 317.6L586.6 316.3L588.3 315.2L590.5 314.5L593.1 314.2L595.7 314.4L598.1 315L599.8 316L600.8 317.3L600.9 318.7L600.9 323.7L600.1 325L598.5 326.1L596.2 326.8L593.6 327.1L591 326.9L588.7 326.2L586.9 325.2L585.9 324L585.8 322.6Z"/><path class="iso-shade" data-shade="0" d="M598.5 326.1L596.2 326.8L596.2 321.8L598.5 321ZM600.9 323.7L600.1 325L600.1 320L600.9 318.7ZM600.1 325L598.5 326.1L598.5 321L600.1 320Z"/><path class="iso-shade" data-shade="1" d="M596.2 326.8L593.6 327.1L593.6 322L596.2 321.8Z"/><path class="iso-shade" data-shade="2" d="M593.6 327.1L591 326.9L591 321.9L593.6 322ZM591 326.9L588.7 326.2L588.7 321.2L591 321.9Z"/><path class="iso-shade" data-shade="3" d="M588.7 326.2L586.9 325.2L586.9 320.2L588.7 321.2ZM586.9 325.2L585.9 324L585.9 318.9L586.9 320.2ZM585.9 324L585.8 322.6L585.8 317.6L585.9 318.9Z"/><path class="iso-top" d="M598.5 321L596.2 321.8L593.6 322L591 321.9L588.7 321.2L586.9 320.2L585.9 318.9L585.8 317.6L586.6 316.3L588.3 315.2L590.5 314.5L593.1 314.2L595.7 314.4L598.1 315L599.8 316L600.8 317.3L600.9 318.7L600.1 320Z"/><path class="iso-line iso-crease" data-tone="lo" d="M600.9 318.7L600.1 320L598.5 321L596.2 321.8L593.6 322L591 321.9L588.7 321.2L586.9 320.2L585.9 318.9L585.8 317.6"/><path class="iso-line iso-edge" data-tone="mid" d="M585.8 317.6L586.6 316.3L588.3 315.2L590.5 314.5L593.1 314.2L595.7 314.4L598.1 315L599.8 316L600.8 317.3L600.9 318.7M600.9 323.7L600.1 325L598.5 326.1L596.2 326.8L593.6 327.1L591 326.9L588.7 326.2L586.9 325.2L585.9 324L585.8 322.6M585.8 317.6L585.8 322.6M600.9 318.7L600.9 323.7"/></g><g class="iso-solid"><path class="iso-fill" d="M404.4 405.2L405.5 403.4L407.8 401.9L410.9 400.9L414.5 400.5L418.1 400.8L421.3 401.7L423.8 403.1L425.2 404.8L425.3 406.7L425.3 409.7L424.2 411.5L421.9 413L418.8 414L415.2 414.4L411.6 414.1L408.4 413.2L405.9 411.8L404.5 410.1L404.4 408.2Z"/><path class="iso-shade" data-shade="0" d="M421.9 413L418.8 414L418.8 411L421.9 410ZM425.3 409.7L424.2 411.5L424.2 408.5L425.3 406.7ZM424.2 411.5L421.9 413L421.9 410L424.2 408.5Z"/><path class="iso-shade" data-shade="1" d="M418.8 414L415.2 414.4L415.2 411.4L418.8 411Z"/><path class="iso-shade" data-shade="2" d="M415.2 414.4L411.6 414.1L411.6 411.1L415.2 411.4ZM411.6 414.1L408.4 413.2L408.4 410.2L411.6 411.1Z"/><path class="iso-shade" data-shade="3" d="M408.4 413.2L405.9 411.8L405.9 408.8L408.4 410.2ZM405.9 411.8L404.5 410.1L404.5 407.1L405.9 408.8ZM404.5 410.1L404.4 408.2L404.4 405.2L404.5 407.1Z"/><path class="iso-top" d="M421.9 410L418.8 411L415.2 411.4L411.6 411.1L408.4 410.2L405.9 408.8L404.5 407.1L404.4 405.2L405.5 403.4L407.8 401.9L410.9 400.9L414.5 400.5L418.1 400.8L421.3 401.7L423.8 403.1L425.2 404.8L425.3 406.7L424.2 408.5Z"/><path class="iso-line iso-edge" data-tone="lo" d="M404.4 405.2L405.5 403.4L407.8 401.9L410.9 400.9L414.5 400.5L418.1 400.8L421.3 401.7L423.8 403.1L425.2 404.8L425.3 406.7M425.3 409.7L424.2 411.5L421.9 413L418.8 414L415.2 414.4L411.6 414.1L408.4 413.2L405.9 411.8L404.5 410.1L404.4 408.2M404.4 405.2L404.4 408.2M425.3 406.7L425.3 409.7"/></g><g class="iso-solid"><path class="iso-fill" d="M407.3 400.4L408.1 399.1L409.8 398L412 397.3L414.6 397L417.2 397.2L419.5 397.8L421.3 398.8L422.3 400.1L422.4 401.5L422.4 406.5L421.6 407.8L419.9 408.9L417.7 409.6L415.1 409.9L412.5 409.7L410.2 409L408.4 408L407.4 406.8L407.3 405.4Z"/><path class="iso-shade" data-shade="0" d="M419.9 408.9L417.7 409.6L417.7 404.6L419.9 403.8ZM422.4 406.5L421.6 407.8L421.6 402.8L422.4 401.5ZM421.6 407.8L419.9 408.9L419.9 403.8L421.6 402.8Z"/><path class="iso-shade" data-shade="1" d="M417.7 409.6L415.1 409.9L415.1 404.8L417.7 404.6Z"/><path class="iso-shade" data-shade="2" d="M415.1 409.9L412.5 409.7L412.5 404.6L415.1 404.8ZM412.5 409.7L410.2 409L410.2 404L412.5 404.6Z"/><path class="iso-shade" data-shade="3" d="M410.2 409L408.4 408L408.4 403L410.2 404ZM408.4 408L407.4 406.8L407.4 401.7L408.4 403ZM407.4 406.8L407.3 405.4L407.3 400.4L407.4 401.7Z"/><path class="iso-top" d="M419.9 403.8L417.7 404.6L415.1 404.8L412.5 404.6L410.2 404L408.4 403L407.4 401.7L407.3 400.4L408.1 399.1L409.8 398L412 397.3L414.6 397L417.2 397.2L419.5 397.8L421.3 398.8L422.3 400.1L422.4 401.5L421.6 402.8Z"/><path class="iso-line iso-crease" data-tone="lo" d="M422.4 401.5L421.6 402.8L419.9 403.8L417.7 404.6L415.1 404.8L412.5 404.6L410.2 404L408.4 403L407.4 401.7L407.3 400.4"/><path class="iso-line iso-edge" data-tone="mid" d="M407.3 400.4L408.1 399.1L409.8 398L412 397.3L414.6 397L417.2 397.2L419.5 397.8L421.3 398.8L422.3 400.1L422.4 401.5M422.4 406.5L421.6 407.8L419.9 408.9L417.7 409.6L415.1 409.9L412.5 409.7L410.2 409L408.4 408L407.4 406.8L407.3 405.4M407.3 400.4L407.3 405.4M422.4 401.5L422.4 406.5"/></g><g class="iso-solid"><path class="iso-fill" d="M112.2 234.1L112.4 232.2L113.7 230.4L116 229L312 138.1L315 137.1L318.6 136.6L322.2 136.7L325.7 137.4L328.5 138.5L618.6 304.5L620.6 306.1L621.6 307.9L621.6 317.9L621.4 319.8L620.1 321.6L617.8 323.1L421.8 413.9L418.7 415L415.2 415.4L411.5 415.3L408.1 414.7L405.3 413.5L115.2 247.5L113.2 245.9L112.2 244.1Z"/><path class="iso-shade" data-shade="0" d="M621.6 317.9L621.4 319.8L621.4 309.8L621.6 307.9ZM621.4 319.8L620.1 321.6L620.1 311.5L621.4 309.8ZM620.1 321.6L617.8 323.1L617.8 313L620.1 311.5ZM617.8 323.1L421.8 413.9L421.8 403.9L617.8 313ZM421.8 413.9L418.7 415L418.7 404.9L421.8 403.9Z"/><path class="iso-shade" data-shade="1" d="M418.7 415L415.2 415.4L415.2 405.4L418.7 404.9Z"/><path class="iso-shade" data-shade="2" d="M415.2 415.4L411.5 415.3L411.5 405.3L415.2 405.4ZM411.5 415.3L408.1 414.7L408.1 404.6L411.5 405.3Z"/><path class="iso-shade" data-shade="3" d="M408.1 414.7L405.3 413.5L405.3 403.4L408.1 404.6ZM405.3 413.5L115.2 247.5L115.2 237.5L405.3 403.4ZM115.2 247.5L113.2 245.9L113.2 235.9L115.2 237.5ZM113.2 245.9L112.2 244.1L112.2 234.1L113.2 235.9Z"/><path class="iso-top" d="M618.6 304.5L620.6 306.1L621.6 307.9L621.4 309.8L620.1 311.5L617.8 313L421.8 403.9L418.7 404.9L415.2 405.4L411.5 405.3L408.1 404.6L405.3 403.4L115.2 237.5L113.2 235.9L112.2 234.1L112.4 232.2L113.7 230.4L116 229L312 138.1L315 137.1L318.6 136.6L322.2 136.7L325.7 137.4L328.5 138.5Z"/><path class="iso-line iso-crease" data-tone="lo" d="M621.6 307.9L621.4 309.8L620.1 311.5L617.8 313L421.8 403.9L418.7 404.9L415.2 405.4L411.5 405.3L408.1 404.6L405.3 403.4L115.2 237.5L113.2 235.9L112.2 234.1"/><path class="iso-line iso-bevel" data-tone="lo" d="M621.6 307.9L619.8 309.6L618.6 311.1L616.6 312.4L420.8 403.2L418.1 404.1L415 404.6L411.9 404.5L408.9 403.9L406.4 402.8L116.5 237L114.7 235.6L112.2 234.1"/><path class="iso-line iso-edge" data-tone="mid" d="M112.2 234.1L112.4 232.2L113.7 230.4L116 229L312 138.1L315 137.1L318.6 136.6L322.2 136.7L325.7 137.4L328.5 138.5L618.6 304.5L620.6 306.1L621.6 307.9M621.6 317.9L621.4 319.8L620.1 321.6L617.8 323.1L421.8 413.9L418.7 415L415.2 415.4L411.5 415.3L408.1 414.7L405.3 413.5L115.2 247.5L113.2 245.9L112.2 244.1M621.6 307.9L621.6 317.9M112.2 234.1L112.2 244.1"/></g><path class="iso-line" data-tone="faint" d="M612.5 307.3L613.1 307.8L613.4 308.3L613.4 308.9L613 309.4L612.3 309.9L416.3 400.7L415.4 401.1L414.3 401.2L413.3 401.2L412.2 401L411.4 400.6L121.2 234.7L120.6 234.2L120.4 233.6L120.4 233.1L120.8 232.5L121.5 232.1L317.4 141.2L318.4 140.9L319.4 140.8L320.5 140.8L321.6 141L322.4 141.4Z"/><path class="iso-line" data-tone="lo" d="M321.4 146.2L320.1 146.6L318.7 146.5L317.4 146.1L316.8 145.4L316.9 144.7L317.7 144.1L319 143.7L320.4 143.8L321.6 144.2L322.3 144.8L322.2 145.6Z"/><path class="iso-line" data-tone="lo" d="M606.8 309.5L605.5 309.8L604.1 309.8L602.9 309.4L602.2 308.7L602.3 307.9L603.1 307.3L604.4 307L605.8 307L607 307.4L607.7 308.1L607.6 308.8Z"/><path class="iso-line" data-tone="lo" d="M130.7 234.7L129.4 235L128 235L126.7 234.5L126.1 233.9L126.2 233.1L126.9 232.5L128.2 232.2L129.7 232.2L130.9 232.6L131.6 233.3L131.5 234Z"/><path class="iso-line" data-tone="lo" d="M416.1 397.9L414.8 398.3L413.4 398.2L412.2 397.8L411.5 397.1L411.6 396.4L412.4 395.8L413.7 395.4L415.1 395.5L416.3 395.9L417 396.5L416.9 397.3Z"/><g class="iso-dots" data-tone="mid"><circle cx="319.5" cy="145.1" r="0.9"/><circle cx="605" cy="308.4" r="0.9"/><circle cx="128.8" cy="233.6" r="0.9"/><circle cx="414.2" cy="396.8" r="0.9"/></g><g class="iso-solid"><path class="iso-fill" d="M142.6 242.4L143.2 241.7L147.6 239.7L148.8 239.5L150 239.8L398.6 382L399 382.6L399 384L398.5 384.7L394.1 386.7L392.8 386.9L391.6 386.6L143.1 244.4L142.6 243.8Z"/><path class="iso-shade" data-shade="0" d="M399 384L398.5 384.7L398.5 383.3L399 382.6ZM398.5 384.7L394.1 386.7L394.1 385.3L398.5 383.3Z"/><path class="iso-shade" data-shade="1" d="M394.1 386.7L392.8 386.9L392.8 385.5L394.1 385.3Z"/><path class="iso-shade" data-shade="2" d="M392.8 386.9L391.6 386.6L391.6 385.2L392.8 385.5Z"/><path class="iso-shade" data-shade="3" d="M391.6 386.6L143.1 244.4L143.1 243L391.6 385.2ZM143.1 244.4L142.6 243.8L142.6 242.4L143.1 243Z"/><path class="iso-top" d="M398.6 382L399 382.6L398.5 383.3L394.1 385.3L392.8 385.5L391.6 385.2L143.1 243L142.6 242.4L143.2 241.7L147.6 239.7L148.8 239.5L150 239.8Z"/><path class="iso-line iso-edge" data-tone="lo" d="M142.6 242.4L143.2 241.7L147.6 239.7L148.8 239.5L150 239.8L398.6 382L399 382.6M399 384L398.5 384.7L394.1 386.7L392.8 386.9L391.6 386.6L143.1 244.4L142.6 243.8M399 382.6L399 384M142.6 242.4L142.6 243.8"/></g><path class="iso-line" data-tone="lo" d="M155.8 244L153.7 245M162.1 247.6L160 248.6M168.4 251.2L166.3 252.2M174.7 254.8L172.6 255.7M187.2 262L185.1 262.9M193.5 265.5L191.4 266.5M199.7 269.1L197.7 270.1M206 272.7L203.9 273.7M218.6 279.9L216.5 280.9M224.8 283.5L222.7 284.5M231.1 287.1L229 288M237.4 290.7L235.3 291.6M249.9 297.8L247.8 298.8M256.2 301.4L254.1 302.4M262.5 305L260.4 306M268.7 308.6L266.7 309.6M281.3 315.8L279.2 316.7M287.6 319.4L285.5 320.3M293.8 323L291.7 323.9M300.1 326.5L298 327.5M312.7 333.7L310.6 334.7M318.9 337.3L316.8 338.3M325.2 340.9L323.1 341.9M331.5 344.5L329.4 345.4M344 351.7L341.9 352.6M350.3 355.2L348.2 356.2M356.6 358.8L354.5 359.8M362.8 362.4L360.7 363.4M375.4 369.6L373.3 370.6M381.7 373.2L379.6 374.2M387.9 376.8L385.8 377.7"/><path class="iso-line" data-tone="hi" d="M180.9 258.4L177.1 260.1M212.3 276.3L208.5 278.1M243.7 294.2L239.8 296M275 312.2L271.2 314M306.4 330.1L302.5 331.9M337.7 348.1L333.9 349.8M369.1 366L365.3 367.8"/><text class="iso-face-text" data-tone="mid" transform="matrix(0.784 0.449 -0.871 0.404 160.186 243.199)" font-size="6.8" text-anchor="start">AQUILA EDGE BUS // SQLITE WAL 6.4MS</text><g class="iso-solid"><path class="iso-fill" d="M299.6 190.3L300.2 189.7L303.7 188L305 187.8L306.2 188.1L511.6 305.6L512.1 306.3L512.1 308.9L511.5 309.5L508 311.1L506.7 311.4L505.5 311.1L300.1 193.5L299.6 192.9Z"/><path class="iso-shade" data-shade="0" d="M512.1 308.9L511.5 309.5L511.5 306.9L512.1 306.3ZM511.5 309.5L508 311.1L508 308.5L511.5 306.9Z"/><path class="iso-shade" data-shade="1" d="M508 311.1L506.7 311.4L506.7 308.7L508 308.5Z"/><path class="iso-shade" data-shade="2" d="M506.7 311.4L505.5 311.1L505.5 308.4L506.7 308.7Z"/><path class="iso-shade" data-shade="3" d="M505.5 311.1L300.1 193.5L300.1 190.9L505.5 308.4ZM300.1 193.5L299.6 192.9L299.6 190.3L300.1 190.9Z"/><path class="iso-top" d="M511.6 305.6L512.1 306.3L511.5 306.9L508 308.5L506.7 308.7L505.5 308.4L300.1 190.9L299.6 190.3L300.2 189.7L303.7 188L305 187.8L306.2 188.1Z"/><path class="iso-line iso-crease" data-tone="faint" d="M512.1 306.3L511.5 306.9L508 308.5L506.7 308.7L505.5 308.4L300.1 190.9L299.6 190.3"/><path class="iso-line iso-bevel" data-tone="faint" d="M512.1 306.3L511.2 306.8L507.8 308.4L506.8 308.6L505.7 308.3L300.4 190.8L299.6 190.3"/><path class="iso-line iso-edge" data-tone="lo" d="M299.6 190.3L300.2 189.7L303.7 188L305 187.8L306.2 188.1L511.6 305.6L512.1 306.3M512.1 308.9L511.5 309.5L508 311.1L506.7 311.4L505.5 311.1L300.1 193.5L299.6 192.9M512.1 306.3L512.1 308.9M299.6 190.3L299.6 192.9"/></g><g class="iso-solid"><path class="iso-fill" d="M205.6 233.9L206.2 233.3L209.7 231.7L210.9 231.4L212.1 231.7L417.6 349.2L418 349.9L418 352.5L417.4 353.1L414 354.7L412.7 355L411.5 354.7L206 237.2L205.6 236.5Z"/><path class="iso-shade" data-shade="0" d="M418 352.5L417.4 353.1L417.4 350.5L418 349.9ZM417.4 353.1L414 354.7L414 352.1L417.4 350.5Z"/><path class="iso-shade" data-shade="1" d="M414 354.7L412.7 355L412.7 352.4L414 352.1Z"/><path class="iso-shade" data-shade="2" d="M412.7 355L411.5 354.7L411.5 352.1L412.7 352.4Z"/><path class="iso-shade" data-shade="3" d="M411.5 354.7L206 237.2L206 234.5L411.5 352.1ZM206 237.2L205.6 236.5L205.6 233.9L206 234.5Z"/><path class="iso-top" d="M417.6 349.2L418 349.9L417.4 350.5L414 352.1L412.7 352.4L411.5 352.1L206 234.5L205.6 233.9L206.2 233.3L209.7 231.7L210.9 231.4L212.1 231.7Z"/><path class="iso-line iso-crease" data-tone="faint" d="M418 349.9L417.4 350.5L414 352.1L412.7 352.4L411.5 352.1L206 234.5L205.6 233.9"/><path class="iso-line iso-bevel" data-tone="faint" d="M418 349.9L417.2 350.4L413.8 352L412.7 352.2L411.7 351.9L206.3 234.5L205.6 233.9"/><path class="iso-line iso-edge" data-tone="lo" d="M205.6 233.9L206.2 233.3L209.7 231.7L210.9 231.4L212.1 231.7L417.6 349.2L418 349.9M418 352.5L417.4 353.1L414 354.7L412.7 355L411.5 354.7L206 237.2L205.6 236.5M418 349.9L418 352.5M205.6 233.9L205.6 236.5"/></g><g class="iso-solid"><path class="iso-fill" d="M214.2 238.8L214.8 238.2L312.3 193L313.6 192.7L314.8 193L318 194.8L318.4 195.5L318.4 198.1L317.8 198.7L220.3 244L219 244.2L217.8 243.9L214.7 242.1L214.2 241.4Z"/><path class="iso-shade" data-shade="0" d="M318.4 198.1L317.8 198.7L317.8 196.1L318.4 195.5ZM317.8 198.7L220.3 244L220.3 241.3L317.8 196.1Z"/><path class="iso-shade" data-shade="1" d="M220.3 244L219 244.2L219 241.6L220.3 241.3Z"/><path class="iso-shade" data-shade="2" d="M219 244.2L217.8 243.9L217.8 241.3L219 241.6Z"/><path class="iso-shade" data-shade="3" d="M217.8 243.9L214.7 242.1L214.7 239.5L217.8 241.3ZM214.7 242.1L214.2 241.4L214.2 238.8L214.7 239.5Z"/><path class="iso-top" d="M318 194.8L318.4 195.5L317.8 196.1L220.3 241.3L219 241.6L217.8 241.3L214.7 239.5L214.2 238.8L214.8 238.2L312.3 193L313.6 192.7L314.8 193Z"/><path class="iso-line iso-crease" data-tone="faint" d="M318.4 195.5L317.8 196.1L220.3 241.3L219 241.6L217.8 241.3L214.7 239.5L214.2 238.8"/><path class="iso-line iso-bevel" data-tone="faint" d="M318.4 195.5L317.5 196L220.1 241.2L219 241.4L218 241.1L215 239.4L214.2 238.8"/><path class="iso-line iso-edge" data-tone="lo" d="M214.2 238.8L214.8 238.2L312.3 193L313.6 192.7L314.8 193L318 194.8L318.4 195.5M318.4 198.1L317.8 198.7L220.3 244L219 244.2L217.8 243.9L214.7 242.1L214.2 241.4M318.4 195.5L318.4 198.1M214.2 238.8L214.2 241.4"/></g><g class="iso-solid"><path class="iso-fill" d="M399.3 344.7L399.8 344.1L497.4 298.8L498.7 298.6L499.9 298.9L503 300.7L503.5 301.3L503.5 303.9L502.9 304.6L405.3 349.8L404.1 350L402.9 349.7L399.7 347.9L399.3 347.3Z"/><path class="iso-shade" data-shade="0" d="M503.5 303.9L502.9 304.6L502.9 302L503.5 301.3ZM502.9 304.6L405.3 349.8L405.3 347.2L502.9 302Z"/><path class="iso-shade" data-shade="1" d="M405.3 349.8L404.1 350L404.1 347.4L405.3 347.2Z"/><path class="iso-shade" data-shade="2" d="M404.1 350L402.9 349.7L402.9 347.1L404.1 347.4Z"/><path class="iso-shade" data-shade="3" d="M402.9 349.7L399.7 347.9L399.7 345.3L402.9 347.1ZM399.7 347.9L399.3 347.3L399.3 344.7L399.7 345.3Z"/><path class="iso-top" d="M503 300.7L503.5 301.3L502.9 302L405.3 347.2L404.1 347.4L402.9 347.1L399.7 345.3L399.3 344.7L399.8 344.1L497.4 298.8L498.7 298.6L499.9 298.9Z"/><path class="iso-line iso-crease" data-tone="faint" d="M503.5 301.3L502.9 302L405.3 347.2L404.1 347.4L402.9 347.1L399.7 345.3L399.3 344.7"/><path class="iso-line iso-bevel" data-tone="faint" d="M503.5 301.3L502.6 301.9L405.2 347L404.1 347.2L403.1 347L400 345.2L399.3 344.7"/><path class="iso-line iso-edge" data-tone="lo" d="M399.3 344.7L399.8 344.1L497.4 298.8L498.7 298.6L499.9 298.9L503 300.7L503.5 301.3M503.5 303.9L502.9 304.6L405.3 349.8L404.1 350L402.9 349.7L399.7 347.9L399.3 347.3M503.5 301.3L503.5 303.9M399.3 344.7L399.3 347.3"/></g></g><g class="iso-stage it" data-stage="2" data-dx="-6.11" data-dy="-57.69" data-on="" tabindex="0" role="button" aria-pressed="true" aria-label="2. SQLite WAL 6,4 ms" style="cursor:pointer">
+    <g class="iso-solid"><path class="iso-fill" d="M237.6 194.3L237.9 191.5L240.9 189.1L303.6 160.1L308.5 158.8L313.9 158.9L318.5 160.5L384.4 198.1L386.8 200.7L386.8 203.7L386.6 206.5L383.6 208.8L320.9 237.9L316 239.2L310.6 239L306 237.5L240.1 199.8L237.6 197.3Z"/><path class="iso-shade" data-shade="0" d="M386.8 203.7L386.6 206.5L386.6 203.5L386.8 200.7ZM386.6 206.5L383.6 208.8L383.6 205.8L386.6 203.5ZM383.6 208.8L320.9 237.9L320.9 234.9L383.6 205.8Z"/><path class="iso-shade" data-shade="1" d="M320.9 237.9L316 239.2L316 236.2L320.9 234.9Z"/><path class="iso-shade" data-shade="2" d="M316 239.2L310.6 239L310.6 236L316 236.2Z"/><path class="iso-shade" data-shade="3" d="M310.6 239L306 237.5L306 234.5L310.6 236ZM306 237.5L240.1 199.8L240.1 196.8L306 234.5ZM240.1 199.8L237.6 197.3L237.6 194.3L240.1 196.8Z"/><path class="iso-top" d="M384.4 198.1L386.8 200.7L386.6 203.5L383.6 205.8L320.9 234.9L316 236.2L310.6 236L306 234.5L240.1 196.8L237.6 194.3L237.9 191.5L240.9 189.1L303.6 160.1L308.5 158.8L313.9 158.9L318.5 160.5Z"/><path class="iso-line iso-crease" data-tone="faint" d="M386.8 200.7L386.6 203.5L383.6 205.8L320.9 234.9L316 236.2L310.6 236L306 234.5L240.1 196.8L237.6 194.3"/><path class="iso-line iso-bevel" data-tone="faint" d="M386.8 200.7L386.2 203.4L383.3 205.7L320.7 234.7L315.9 236L310.7 235.9L306.2 234.4L240.4 196.7L237.6 194.3"/><path class="iso-line iso-edge" data-tone="lo" d="M237.6 194.3L237.9 191.5L240.9 189.1L303.6 160.1L308.5 158.8L313.9 158.9L318.5 160.5L384.4 198.1L386.8 200.7M386.8 203.7L386.6 206.5L383.6 208.8L320.9 237.9L316 239.2L310.6 239L306 237.5L240.1 199.8L237.6 197.3M386.8 200.7L386.8 203.7M237.6 194.3L237.6 197.3"/></g><g class="iso-solid"><path class="iso-fill" d="M240.9 143.8L241.6 142.4L243.3 141.3L306 112.2L308.3 111.5L311 111.3L313.7 111.6L315.9 112.5L381.8 150.1L383.2 151.4L383.6 152.8L383.6 202L382.9 203.3L381.2 204.5L318.5 233.5L316.2 234.3L313.5 234.5L310.8 234.1L308.6 233.3L242.7 195.6L241.3 194.4L240.9 193Z"/><path class="iso-shade" data-shade="0" d="M383.6 202L382.9 203.3L382.9 154.1L383.6 152.8ZM382.9 203.3L381.2 204.5L381.2 155.3L382.9 154.1ZM381.2 204.5L318.5 233.5L318.5 184.3L381.2 155.3ZM318.5 233.5L316.2 234.3L316.2 185.1L318.5 184.3Z"/><path class="iso-shade" data-shade="1" d="M316.2 234.3L313.5 234.5L313.5 185.3L316.2 185.1Z"/><path class="iso-shade" data-shade="2" d="M313.5 234.5L310.8 234.1L310.8 184.9L313.5 185.3Z"/><path class="iso-shade" data-shade="3" d="M310.8 234.1L308.6 233.3L308.6 184.1L310.8 184.9ZM308.6 233.3L242.7 195.6L242.7 146.4L308.6 184.1ZM242.7 195.6L241.3 194.4L241.3 145.2L242.7 146.4ZM241.3 194.4L240.9 193L240.9 143.8L241.3 145.2Z"/><path class="iso-top" d="M381.8 150.1L383.2 151.4L383.6 152.8L382.9 154.1L381.2 155.3L318.5 184.3L316.2 185.1L313.5 185.3L310.8 184.9L308.6 184.1L242.7 146.4L241.3 145.2L240.9 143.8L241.6 142.4L243.3 141.3L306 112.2L308.3 111.5L311 111.3L313.7 111.6L315.9 112.5Z"/><path class="iso-line iso-crease" data-tone="lo" d="M383.6 152.8L382.9 154.1L381.2 155.3L318.5 184.3L316.2 185.1L313.5 185.3L310.8 184.9L308.6 184.1L242.7 146.4L241.3 145.2L240.9 143.8"/><path class="iso-line iso-bevel" data-tone="lo" d="M383.6 152.8L381.8 153.9L380.4 154.8L317.8 183.8L315.8 184.5L313.5 184.7L311.3 184.4L309.4 183.6L243.7 146L242.4 145L240.9 143.8"/><path class="iso-line" data-tone="faint" d="M383.6 178.9L382.9 180.2L381.2 181.4L318.5 210.4L316.2 211.2L313.5 211.4L310.8 211L308.6 210.2L242.7 172.5L241.3 171.3L240.9 169.9"/><path class="iso-line iso-edge" data-tone="hi" d="M240.9 143.8L241.6 142.4L243.3 141.3L306 112.2L308.3 111.5L311 111.3L313.7 111.6L315.9 112.5L381.8 150.1L383.2 151.4L383.6 152.8M383.6 202L382.9 203.3L381.2 204.5L318.5 233.5L316.2 234.3L313.5 234.5L310.8 234.1L308.6 233.3L242.7 195.6L241.3 194.4L240.9 193M383.6 152.8L383.6 202M240.9 143.8L240.9 193"/></g><g class="iso-solid"><path class="iso-fill" d="M290.9 129L291.9 126.9L293.9 124.9L296.6 123.3L300.1 122L304.1 121.2L308.3 121L312.5 121.2L316.5 122L320 123.2L322.8 124.8L324.8 126.7L325.8 128.9L325.9 131L325.9 138.1L324.9 140.2L323 142.1L320.2 143.8L316.7 145L312.8 145.8L308.6 146.1L304.3 145.9L300.4 145.1L296.9 143.9L294 142.3L292 140.3L291 138.2L290.9 136Z"/><path class="iso-shade" data-shade="0" d="M320.2 143.8L316.7 145L316.7 138L320.2 136.7ZM325.9 138.1L324.9 140.2L324.9 133.2L325.9 131ZM324.9 140.2L323 142.1L323 135.1L324.9 133.2ZM323 142.1L320.2 143.8L320.2 136.7L323 135.1Z"/><path class="iso-shade" data-shade="1" d="M316.7 145L312.8 145.8L312.8 138.8L316.7 138ZM312.8 145.8L308.6 146.1L308.6 139.1L312.8 138.8Z"/><path class="iso-shade" data-shade="2" d="M308.6 146.1L304.3 145.9L304.3 138.8L308.6 139.1ZM304.3 145.9L300.4 145.1L300.4 138.1L304.3 138.8Z"/><path class="iso-shade" data-shade="3" d="M300.4 145.1L296.9 143.9L296.9 136.8L300.4 138.1ZM296.9 143.9L294 142.3L294 135.2L296.9 136.8ZM294 142.3L292 140.3L292 133.3L294 135.2ZM292 140.3L291 138.2L291 131.2L292 133.3ZM291 138.2L290.9 136L290.9 129L291 131.2Z"/><path class="iso-top" d="M320.2 136.7L316.7 138L312.8 138.8L308.6 139.1L304.3 138.8L300.4 138.1L296.9 136.8L294 135.2L292 133.3L291 131.2L290.9 129L291.9 126.9L293.9 124.9L296.6 123.3L300.1 122L304.1 121.2L308.3 121L312.5 121.2L316.5 122L320 123.2L322.8 124.8L324.8 126.7L325.8 128.9L325.9 131L324.9 133.2L323 135.1Z"/><path class="iso-line iso-crease" data-tone="lo" d="M325.9 131L324.9 133.2L323 135.1L320.2 136.7L316.7 138L312.8 138.8L308.6 139.1L304.3 138.8L300.4 138.1L296.9 136.8L294 135.2L292 133.3L291 131.2L290.9 129"/><path class="iso-line iso-bevel" data-tone="lo" d="M325.9 131L324.2 133L322.4 134.9L319.7 136.5L316.4 137.7L312.6 138.4L308.5 138.7L304.5 138.5L300.7 137.7L297.3 136.6L294.6 135L292.7 133.2L291.7 131.1L290.9 129"/><path class="iso-line iso-edge" data-tone="hi" d="M290.9 129L291.9 126.9L293.9 124.9L296.6 123.3L300.1 122L304.1 121.2L308.3 121L312.5 121.2L316.5 122L320 123.2L322.8 124.8L324.8 126.7L325.8 128.9L325.9 131M325.9 138.1L324.9 140.2L323 142.1L320.2 143.8L316.7 145L312.8 145.8L308.6 146.1L304.3 145.9L300.4 145.1L296.9 143.9L294 142.3L292 140.3L291 138.2L290.9 136M290.9 129L290.9 136M325.9 131L325.9 138.1"/></g><path class="iso-line" data-tone="mid" d="M314.7 133.5L311.9 134.4L308.7 134.7L305.5 134.5L302.6 133.7L300.5 132.5L299.2 130.9L299.1 129.2L300.1 127.7L302.1 126.3L304.9 125.4L308.1 125.1L311.3 125.3L314.2 126.1L316.4 127.4L317.6 128.9L317.7 130.6L316.7 132.2Z"/><g class="iso-solid"><path class="iso-fill" d="M318.4 146.4L318.8 144.5L320.3 142.8L322.6 141.3L325.7 140.3L329.2 139.7L332.8 139.7L336.4 140.2L339.5 141.2L341.9 142.6L343.5 144.3L344.1 146.1L344.1 157.2L343.7 159.1L342.2 160.8L339.9 162.3L336.8 163.3L333.3 163.9L329.6 163.9L326.1 163.4L323 162.4L320.5 161L318.9 159.3L318.4 157.4Z"/><path class="iso-shade" data-shade="0" d="M339.9 162.3L336.8 163.3L336.8 152.3L339.9 151.2ZM344.1 157.2L343.7 159.1L343.7 148L344.1 146.1ZM343.7 159.1L342.2 160.8L342.2 149.8L343.7 148ZM342.2 160.8L339.9 162.3L339.9 151.2L342.2 149.8Z"/><path class="iso-shade" data-shade="1" d="M336.8 163.3L333.3 163.9L333.3 152.8L336.8 152.3ZM333.3 163.9L329.6 163.9L329.6 152.9L333.3 152.8Z"/><path class="iso-shade" data-shade="2" d="M329.6 163.9L326.1 163.4L326.1 152.4L329.6 152.9Z"/><path class="iso-shade" data-shade="3" d="M326.1 163.4L323 162.4L323 151.4L326.1 152.4ZM323 162.4L320.5 161L320.5 150L323 151.4ZM320.5 161L318.9 159.3L318.9 148.3L320.5 150ZM318.9 159.3L318.4 157.4L318.4 146.4L318.9 148.3Z"/><path class="iso-top" d="M339.9 151.2L336.8 152.3L333.3 152.8L329.6 152.9L326.1 152.4L323 151.4L320.5 150L318.9 148.3L318.4 146.4L318.8 144.5L320.3 142.8L322.6 141.3L325.7 140.3L329.2 139.7L332.8 139.7L336.4 140.2L339.5 141.2L341.9 142.6L343.5 144.3L344.1 146.1L343.7 148L342.2 149.8Z"/><path class="iso-line iso-crease" data-tone="lo" d="M344.1 146.1L343.7 148L342.2 149.8L339.9 151.2L336.8 152.3L333.3 152.8L329.6 152.9L326.1 152.4L323 151.4L320.5 150L318.9 148.3L318.4 146.4"/><path class="iso-line iso-bevel" data-tone="lo" d="M344.1 146.1L343.1 147.9L341.7 149.6L339.5 151L336.6 152L333.2 152.5L329.7 152.6L326.3 152.1L323.4 151.1L321 149.8L319.5 148.2L318.4 146.4"/><path class="iso-line iso-edge" data-tone="hi" d="M318.4 146.4L318.8 144.5L320.3 142.8L322.6 141.3L325.7 140.3L329.2 139.7L332.8 139.7L336.4 140.2L339.5 141.2L341.9 142.6L343.5 144.3L344.1 146.1M344.1 157.2L343.7 159.1L342.2 160.8L339.9 162.3L336.8 163.3L333.3 163.9L329.6 163.9L326.1 163.4L323 162.4L320.5 161L318.9 159.3L318.4 157.4M318.4 146.4L318.4 157.4M344.1 146.1L344.1 157.2"/></g><path class="iso-line" data-tone="faint" d="M344.1 151.8L343.8 153.3L342.9 154.7L341.3 155.9L339.3 157L336.8 157.8L334.1 158.3L331.2 158.4L328.4 158.3L325.6 157.8L323.2 157L321.2 155.9L319.6 154.7L318.7 153.3L318.3 151.8"/><text class="iso-face-text" data-tone="hi" transform="matrix(0.784 0.449 -0.871 0.404 248.662 144.863)" font-size="6.8" text-anchor="start">02 WAL 6,4ms</text><g class="iso-dots" data-tone="mid"><circle cx="310.7" cy="114.7" r="0.9"/><circle cx="376.5" cy="152.4" r="0.9"/></g>
+    <circle cx="312.2" cy="174.4" r="42" fill="transparent" class="iso-hit" />
+  </g><g class="iso-local-link" data-link="1">
+        <g class="iso-solid"><path class="iso-fill" d="M248.9 211L249.8 210.2L251.3 209.9L253 210L254.2 210.7L254.4 211.6L254.4 223L253.5 223.8L251.9 224.2L250.2 224L249.1 223.3L248.9 222.4Z"/><path class="iso-shade" data-shade="0" d="M254.4 223L253.5 223.8L253.5 212.4L254.4 211.6Z"/><path class="iso-shade" data-shade="1" d="M253.5 223.8L251.9 224.2L251.9 212.7L253.5 212.4Z"/><path class="iso-shade" data-shade="2" d="M251.9 224.2L250.2 224L250.2 212.5L251.9 212.7Z"/><path class="iso-shade" data-shade="3" d="M250.2 224L249.1 223.3L249.1 211.9L250.2 212.5ZM249.1 223.3L248.9 222.4L248.9 211L249.1 211.9Z"/><path class="iso-top" d="M253.5 212.4L251.9 212.7L250.2 212.5L249.1 211.9L248.9 211L249.8 210.2L251.3 209.9L253 210L254.2 210.7L254.4 211.6Z"/><path class="iso-line iso-edge" data-tone="lo" d="M248.9 211L249.8 210.2L251.3 209.9L253 210L254.2 210.7L254.4 211.6M254.4 223L253.5 223.8L251.9 224.2L250.2 224L249.1 223.3L248.9 222.4M248.9 211L248.9 222.4M254.4 211.6L254.4 223"/></g><g class="iso-solid"><path class="iso-fill" d="M268 202.1L268.9 201.3L270.5 201L272.2 201.2L273.4 201.8L273.5 202.7L273.5 214.2L272.7 214.9L271.1 215.3L269.4 215.1L268.2 214.4L268 213.6Z"/><path class="iso-shade" data-shade="0" d="M273.5 214.2L272.7 214.9L272.7 203.5L273.5 202.7Z"/><path class="iso-shade" data-shade="1" d="M272.7 214.9L271.1 215.3L271.1 203.8L272.7 203.5Z"/><path class="iso-shade" data-shade="2" d="M271.1 215.3L269.4 215.1L269.4 203.7L271.1 203.8Z"/><path class="iso-shade" data-shade="3" d="M269.4 215.1L268.2 214.4L268.2 203L269.4 203.7ZM268.2 214.4L268 213.6L268 202.1L268.2 203Z"/><path class="iso-top" d="M272.7 203.5L271.1 203.8L269.4 203.7L268.2 203L268 202.1L268.9 201.3L270.5 201L272.2 201.2L273.4 201.8L273.5 202.7Z"/><path class="iso-line iso-edge" data-tone="lo" d="M268 202.1L268.9 201.3L270.5 201L272.2 201.2L273.4 201.8L273.5 202.7M273.5 214.2L272.7 214.9L271.1 215.3L269.4 215.1L268.2 214.4L268 213.6M268 202.1L268 213.6M273.5 202.7L273.5 214.2"/></g>
+        <g class="iso-wire" data-tone="green"><path class="iso-line" data-tone="green" data-flow="" d="M251.6 211.3L270.8 202.4"/><circle class="iso-wire-end" cx="251.6" cy="211.3" r="2.4"/><circle class="iso-wire-end" cx="270.8" cy="202.4" r="2.4"/></g>
+        <circle r="3.8" class="iso-packet local-packet" data-path="M251.6 211.3L270.8 202.4" cx="251.6" cy="211.3" />
+      </g><g class="iso-local-link" data-link="2">
+        <g class="iso-solid"><path class="iso-fill" d="M350.4 205.7L351.3 205L352.9 204.6L354.6 204.8L355.8 205.5L355.9 206.3L355.9 219.8L355.1 220.6L353.5 220.9L351.8 220.8L350.6 220.1L350.4 219.2Z"/><path class="iso-shade" data-shade="0" d="M355.9 219.8L355.1 220.6L355.1 207.1L355.9 206.3Z"/><path class="iso-shade" data-shade="1" d="M355.1 220.6L353.5 220.9L353.5 207.5L355.1 207.1Z"/><path class="iso-shade" data-shade="2" d="M353.5 220.9L351.8 220.8L351.8 207.3L353.5 207.5Z"/><path class="iso-shade" data-shade="3" d="M351.8 220.8L350.6 220.1L350.6 206.6L351.8 207.3ZM350.6 220.1L350.4 219.2L350.4 205.7L350.6 206.6Z"/><path class="iso-top" d="M355.1 207.1L353.5 207.5L351.8 207.3L350.6 206.6L350.4 205.7L351.3 205L352.9 204.6L354.6 204.8L355.8 205.5L355.9 206.3Z"/><path class="iso-line iso-edge" data-tone="lo" d="M350.4 205.7L351.3 205L352.9 204.6L354.6 204.8L355.8 205.5L355.9 206.3M355.9 219.8L355.1 220.6L353.5 220.9L351.8 220.8L350.6 220.1L350.4 219.2M350.4 205.7L350.4 219.2M355.9 206.3L355.9 219.8"/></g><g class="iso-solid"><path class="iso-fill" d="M369.3 216.5L370.1 215.7L371.7 215.4L373.4 215.6L374.6 216.2L374.8 217.1L374.8 230.6L373.9 231.3L372.3 231.7L370.6 231.5L369.4 230.9L369.3 230Z"/><path class="iso-shade" data-shade="0" d="M374.8 230.6L373.9 231.3L373.9 217.9L374.8 217.1Z"/><path class="iso-shade" data-shade="1" d="M373.9 231.3L372.3 231.7L372.3 218.2L373.9 217.9Z"/><path class="iso-shade" data-shade="2" d="M372.3 231.7L370.6 231.5L370.6 218.1L372.3 218.2Z"/><path class="iso-shade" data-shade="3" d="M370.6 231.5L369.4 230.9L369.4 217.4L370.6 218.1ZM369.4 230.9L369.3 230L369.3 216.5L369.4 217.4Z"/><path class="iso-top" d="M373.9 217.9L372.3 218.2L370.6 218.1L369.4 217.4L369.3 216.5L370.1 215.7L371.7 215.4L373.4 215.6L374.6 216.2L374.8 217.1Z"/><path class="iso-line iso-edge" data-tone="lo" d="M369.3 216.5L370.1 215.7L371.7 215.4L373.4 215.6L374.6 216.2L374.8 217.1M374.8 230.6L373.9 231.3L372.3 231.7L370.6 231.5L369.4 230.9L369.3 230M369.3 216.5L369.3 230M374.8 217.1L374.8 230.6"/></g>
+        <g class="iso-wire" data-tone="green"><path class="iso-line" data-tone="green" data-flow="" d="M353.2 206L372 216.8"/><circle class="iso-wire-end" cx="353.2" cy="206" r="2.4"/><circle class="iso-wire-end" cx="372" cy="216.8" r="2.4"/></g>
+        <circle r="3.8" class="iso-packet local-packet" data-path="M353.2 206.0L372.0 216.8" cx="353.2" cy="206.0" />
+      </g><g class="iso-stage it" data-stage="1" data-dx="-39.72" data-dy="-23.17" tabindex="0" role="button" aria-pressed="false" aria-label="1. Sala Offline 3 Cliques" style="cursor:pointer">
+    <g class="iso-solid"><path class="iso-fill" d="M150.1 234.5L150.3 232L153 229.9L208.7 204.1L213 203L217.9 203.1L221.9 204.4L283.1 239.4L285.3 241.7L285.3 244.7L285 247.2L282.4 249.3L226.7 275.1L222.3 276.2L217.5 276.1L213.4 274.8L152.3 239.8L150.1 237.5Z"/><path class="iso-shade" data-shade="0" d="M285.3 244.7L285 247.2L285 244.2L285.3 241.7ZM285 247.2L282.4 249.3L282.4 246.2L285 244.2ZM282.4 249.3L226.7 275.1L226.7 272.1L282.4 246.2Z"/><path class="iso-shade" data-shade="1" d="M226.7 275.1L222.3 276.2L222.3 273.2L226.7 272.1Z"/><path class="iso-shade" data-shade="2" d="M222.3 276.2L217.5 276.1L217.5 273.1L222.3 273.2Z"/><path class="iso-shade" data-shade="3" d="M217.5 276.1L213.4 274.8L213.4 271.7L217.5 273.1ZM213.4 274.8L152.3 239.8L152.3 236.8L213.4 271.7ZM152.3 239.8L150.1 237.5L150.1 234.5L152.3 236.8Z"/><path class="iso-top" d="M283.1 239.4L285.3 241.7L285 244.2L282.4 246.2L226.7 272.1L222.3 273.2L217.5 273.1L213.4 271.7L152.3 236.8L150.1 234.5L150.3 232L153 229.9L208.7 204.1L213 203L217.9 203.1L221.9 204.4Z"/><path class="iso-line iso-crease" data-tone="faint" d="M285.3 241.7L285 244.2L282.4 246.2L226.7 272.1L222.3 273.2L217.5 273.1L213.4 271.7L152.3 236.8L150.1 234.5"/><path class="iso-line iso-bevel" data-tone="faint" d="M285.3 241.7L284.7 244.1L282.1 246.1L226.5 271.9L222.3 273.1L217.6 272.9L213.6 271.6L152.5 236.7L150.1 234.5"/><path class="iso-line iso-edge" data-tone="lo" d="M150.1 234.5L150.3 232L153 229.9L208.7 204.1L213 203L217.9 203.1L221.9 204.4L283.1 239.4L285.3 241.7M285.3 244.7L285 247.2L282.4 249.3L226.7 275.1L222.3 276.2L217.5 276.1L213.4 274.8L152.3 239.8L150.1 237.5M285.3 241.7L285.3 244.7M150.1 234.5L150.1 237.5"/></g><g class="iso-solid"><path class="iso-fill" d="M153.4 202.2L153.9 201.1L155.3 200.1L211 174.3L213 173.7L215.3 173.5L217.5 173.8L219.3 174.5L280.5 209.5L281.6 210.5L282 211.7L282 242.8L281.4 244L280 244.9L224.3 270.7L222.3 271.4L220.1 271.5L217.9 271.2L216 270.5L154.9 235.5L153.7 234.5L153.4 233.4Z"/><path class="iso-shade" data-shade="0" d="M282 242.8L281.4 244L281.4 212.8L282 211.7ZM281.4 244L280 244.9L280 213.8L281.4 212.8ZM280 244.9L224.3 270.7L224.3 239.6L280 213.8ZM224.3 270.7L222.3 271.4L222.3 240.2L224.3 239.6Z"/><path class="iso-shade" data-shade="1" d="M222.3 271.4L220.1 271.5L220.1 240.4L222.3 240.2Z"/><path class="iso-shade" data-shade="2" d="M220.1 271.5L217.9 271.2L217.9 240.1L220.1 240.4Z"/><path class="iso-shade" data-shade="3" d="M217.9 271.2L216 270.5L216 239.4L217.9 240.1ZM216 270.5L154.9 235.5L154.9 204.4L216 239.4ZM154.9 235.5L153.7 234.5L153.7 203.4L154.9 204.4ZM153.7 234.5L153.4 233.4L153.4 202.2L153.7 203.4Z"/><path class="iso-top" d="M280.5 209.5L281.6 210.5L282 211.7L281.4 212.8L280 213.8L224.3 239.6L222.3 240.2L220.1 240.4L217.9 240.1L216 239.4L154.9 204.4L153.7 203.4L153.4 202.2L153.9 201.1L155.3 200.1L211 174.3L213 173.7L215.3 173.5L217.5 173.8L219.3 174.5Z"/><path class="iso-line iso-crease" data-tone="lo" d="M282 211.7L281.4 212.8L280 213.8L224.3 239.6L222.3 240.2L220.1 240.4L217.9 240.1L216 239.4L154.9 204.4L153.7 203.4L153.4 202.2"/><path class="iso-line iso-bevel" data-tone="lo" d="M282 211.7L280.4 212.6L279.2 213.4L223.6 239.1L222 239.6L220.1 239.8L218.4 239.5L216.8 238.9L155.8 204L154.8 203.2L153.4 202.2"/><path class="iso-line" data-tone="faint" d="M282 228.8L281.4 229.9L280 230.8L224.3 256.7L222.3 257.3L220.1 257.5L217.9 257.2L216 256.5L154.9 221.5L153.7 220.5L153.4 219.3"/><path class="iso-line iso-edge" data-tone="hi" d="M153.4 202.2L153.9 201.1L155.3 200.1L211 174.3L213 173.7L215.3 173.5L217.5 173.8L219.3 174.5L280.5 209.5L281.6 210.5L282 211.7M282 242.8L281.4 244L280 244.9L224.3 270.7L222.3 271.4L220.1 271.5L217.9 271.2L216 270.5L154.9 235.5L153.7 234.5L153.4 233.4M282 211.7L282 242.8M153.4 202.2L153.4 233.4"/></g><g class="iso-solid"><path class="iso-fill" d="M199.2 189L200 188.2L208.7 184.2L210.4 183.9L212 184.3L219.8 188.7L220.4 189.6L220.4 194.6L219.7 195.5L211 199.5L209.3 199.8L207.7 199.4L199.8 194.9L199.2 194.1Z"/><path class="iso-shade" data-shade="0" d="M220.4 194.6L219.7 195.5L219.7 190.4L220.4 189.6ZM219.7 195.5L211 199.5L211 194.5L219.7 190.4Z"/><path class="iso-shade" data-shade="1" d="M211 199.5L209.3 199.8L209.3 194.8L211 194.5Z"/><path class="iso-shade" data-shade="2" d="M209.3 199.8L207.7 199.4L207.7 194.4L209.3 194.8Z"/><path class="iso-shade" data-shade="3" d="M207.7 199.4L199.8 194.9L199.8 189.9L207.7 194.4ZM199.8 194.9L199.2 194.1L199.2 189L199.8 189.9Z"/><path class="iso-top" d="M219.8 188.7L220.4 189.6L219.7 190.4L211 194.5L209.3 194.8L207.7 194.4L199.8 189.9L199.2 189L200 188.2L208.7 184.2L210.4 183.9L212 184.3Z"/><path class="iso-line iso-crease" data-tone="lo" d="M220.4 189.6L219.7 190.4L211 194.5L209.3 194.8L207.7 194.4L199.8 189.9L199.2 189"/><path class="iso-line iso-bevel" data-tone="lo" d="M220.4 189.6L219.3 190.3L210.7 194.3L209.3 194.6L207.9 194.2L200.2 189.8L199.2 189"/><path class="iso-line iso-edge" data-tone="hi" d="M199.2 189L200 188.2L208.7 184.2L210.4 183.9L212 184.3L219.8 188.7L220.4 189.6M220.4 194.6L219.7 195.5L211 199.5L209.3 199.8L207.7 199.4L199.8 194.9L199.2 194.1M220.4 189.6L220.4 194.6M199.2 189L199.2 194.1"/></g><g class="iso-dots" data-tone="hi"><circle cx="209.8" cy="189.1" r="1.7"/></g><g class="iso-solid"><path class="iso-fill" d="M214.9 198L215.7 197.2L224.4 193.1L226.1 192.8L227.7 193.2L235.5 197.7L236.1 198.6L236.1 203.6L235.4 204.4L226.6 208.5L225 208.8L223.3 208.4L215.5 203.9L214.9 203Z"/><path class="iso-shade" data-shade="0" d="M236.1 203.6L235.4 204.4L235.4 199.4L236.1 198.6ZM235.4 204.4L226.6 208.5L226.6 203.5L235.4 199.4Z"/><path class="iso-shade" data-shade="1" d="M226.6 208.5L225 208.8L225 203.8L226.6 203.5Z"/><path class="iso-shade" data-shade="2" d="M225 208.8L223.3 208.4L223.3 203.4L225 203.8Z"/><path class="iso-shade" data-shade="3" d="M223.3 208.4L215.5 203.9L215.5 198.9L223.3 203.4ZM215.5 203.9L214.9 203L214.9 198L215.5 198.9Z"/><path class="iso-top" d="M235.5 197.7L236.1 198.6L235.4 199.4L226.6 203.5L225 203.8L223.3 203.4L215.5 198.9L214.9 198L215.7 197.2L224.4 193.1L226.1 192.8L227.7 193.2Z"/><path class="iso-line iso-crease" data-tone="lo" d="M236.1 198.6L235.4 199.4L226.6 203.5L225 203.8L223.3 203.4L215.5 198.9L214.9 198"/><path class="iso-line iso-bevel" data-tone="lo" d="M236.1 198.6L235 199.3L226.4 203.2L225 203.5L223.6 203.2L215.9 198.8L214.9 198"/><path class="iso-line iso-edge" data-tone="hi" d="M214.9 198L215.7 197.2L224.4 193.1L226.1 192.8L227.7 193.2L235.5 197.7L236.1 198.6M236.1 203.6L235.4 204.4L226.6 208.5L225 208.8L223.3 208.4L215.5 203.9L214.9 203M236.1 198.6L236.1 203.6M214.9 198L214.9 203"/></g><g class="iso-dots" data-tone="hi"><circle cx="225.5" cy="198.1" r="1.7"/></g><g class="iso-solid"><path class="iso-fill" d="M230.6 207L231.3 206.1L240.1 202.1L241.7 201.8L243.4 202.2L251.2 206.7L251.8 207.6L251.8 212.6L251 213.4L242.3 217.4L240.6 217.8L239 217.4L231.2 212.9L230.6 212Z"/><path class="iso-shade" data-shade="0" d="M251.8 212.6L251 213.4L251 208.4L251.8 207.6ZM251 213.4L242.3 217.4L242.3 212.4L251 208.4Z"/><path class="iso-shade" data-shade="1" d="M242.3 217.4L240.6 217.8L240.6 212.7L242.3 212.4Z"/><path class="iso-shade" data-shade="2" d="M240.6 217.8L239 217.4L239 212.3L240.6 212.7Z"/><path class="iso-shade" data-shade="3" d="M239 217.4L231.2 212.9L231.2 207.9L239 212.3ZM231.2 212.9L230.6 212L230.6 207L231.2 207.9Z"/><path class="iso-top" d="M251.2 206.7L251.8 207.6L251 208.4L242.3 212.4L240.6 212.7L239 212.3L231.2 207.9L230.6 207L231.3 206.1L240.1 202.1L241.7 201.8L243.4 202.2Z"/><path class="iso-line iso-crease" data-tone="lo" d="M251.8 207.6L251 208.4L242.3 212.4L240.6 212.7L239 212.3L231.2 207.9L230.6 207"/><path class="iso-line iso-bevel" data-tone="lo" d="M251.8 207.6L250.7 208.2L242.1 212.2L240.7 212.5L239.3 212.1L231.6 207.7L230.6 207"/><path class="iso-line iso-edge" data-tone="hi" d="M230.6 207L231.3 206.1L240.1 202.1L241.7 201.8L243.4 202.2L251.2 206.7L251.8 207.6M251.8 212.6L251 213.4L242.3 217.4L240.6 217.8L239 217.4L231.2 212.9L230.6 212M251.8 207.6L251.8 212.6M230.6 207L230.6 212"/></g><g class="iso-dots" data-tone="hi"><circle cx="241.2" cy="207.1" r="1.7" data-pulse="" style="--pulse-at:0ms"/></g><text class="iso-face-text" data-tone="hi" transform="matrix(0.784 0.449 -0.871 0.404 161.577 203.328)" font-size="6.8" text-anchor="start">01 3 CLIQUES</text><g class="iso-dots" data-tone="mid"><circle cx="214.9" cy="177.2" r="0.9"/><circle cx="274.5" cy="211.3" r="0.9"/></g>
+    <circle cx="217.7" cy="224.0" r="42" fill="transparent" class="iso-hit" />
+  </g><g class="iso-stage it" data-stage="3" data-dx="24.38" data-dy="-57.51" tabindex="0" role="button" aria-pressed="false" aria-label="3. Quarentena Zero-PII/E0" style="cursor:pointer">
+    <g class="iso-solid"><path class="iso-fill" d="M341.3 246.5L341.6 244L344.2 241.9L403.5 214.5L407.8 213.3L412.6 213.5L416.7 214.8L474.7 248L476.9 250.2L476.9 253.3L476.7 255.8L474 257.9L414.8 285.3L410.5 286.4L405.6 286.3L401.6 285L343.5 251.8L341.3 249.5Z"/><path class="iso-shade" data-shade="0" d="M476.9 253.3L476.7 255.8L476.7 252.7L476.9 250.2ZM476.7 255.8L474 257.9L474 254.8L476.7 252.7ZM474 257.9L414.8 285.3L414.8 282.3L474 254.8Z"/><path class="iso-shade" data-shade="1" d="M414.8 285.3L410.5 286.4L410.5 283.4L414.8 282.3Z"/><path class="iso-shade" data-shade="2" d="M410.5 286.4L405.6 286.3L405.6 283.3L410.5 283.4Z"/><path class="iso-shade" data-shade="3" d="M405.6 286.3L401.6 285L401.6 281.9L405.6 283.3ZM401.6 285L343.5 251.8L343.5 248.8L401.6 281.9ZM343.5 251.8L341.3 249.5L341.3 246.5L343.5 248.8Z"/><path class="iso-top" d="M474.7 248L476.9 250.2L476.7 252.7L474 254.8L414.8 282.3L410.5 283.4L405.6 283.3L401.6 281.9L343.5 248.8L341.3 246.5L341.6 244L344.2 241.9L403.5 214.5L407.8 213.3L412.6 213.5L416.7 214.8Z"/><path class="iso-line iso-crease" data-tone="faint" d="M476.9 250.2L476.7 252.7L474 254.8L414.8 282.3L410.5 283.4L405.6 283.3L401.6 281.9L343.5 248.8L341.3 246.5"/><path class="iso-line iso-bevel" data-tone="faint" d="M476.9 250.2L476.3 252.7L473.8 254.7L414.6 282.2L410.4 283.3L405.7 283.1L401.8 281.8L343.8 248.7L341.3 246.5"/><path class="iso-line iso-edge" data-tone="lo" d="M341.3 246.5L341.6 244L344.2 241.9L403.5 214.5L407.8 213.3L412.6 213.5L416.7 214.8L474.7 248L476.9 250.2M476.9 253.3L476.7 255.8L474 257.9L414.8 285.3L410.5 286.4L405.6 286.3L401.6 285L343.5 251.8L341.3 249.5M476.9 250.2L476.9 253.3M341.3 246.5L341.3 249.5"/></g><g class="iso-solid"><path class="iso-fill" d="M344.7 204.2L345.2 203L346.6 202.1L405.8 174.6L407.8 174L410 173.9L412.2 174.2L414.1 174.9L472.1 208.1L473.3 209.1L473.6 210.2L473.6 251.4L473 252.6L471.7 253.5L412.5 281L410.5 281.6L408.2 281.7L406 281.4L404.2 280.7L346.2 247.5L345 246.5L344.7 245.4Z"/><path class="iso-shade" data-shade="0" d="M473.6 251.4L473 252.6L473 211.4L473.6 210.2ZM473 252.6L471.7 253.5L471.7 212.3L473 211.4ZM471.7 253.5L412.5 281L412.5 239.8L471.7 212.3ZM412.5 281L410.5 281.6L410.5 240.4L412.5 239.8Z"/><path class="iso-shade" data-shade="1" d="M410.5 281.6L408.2 281.7L408.2 240.5L410.5 240.4Z"/><path class="iso-shade" data-shade="2" d="M408.2 281.7L406 281.4L406 240.3L408.2 240.5Z"/><path class="iso-shade" data-shade="3" d="M406 281.4L404.2 280.7L404.2 239.6L406 240.3ZM404.2 280.7L346.2 247.5L346.2 206.4L404.2 239.6ZM346.2 247.5L345 246.5L345 205.3L346.2 206.4ZM345 246.5L344.7 245.4L344.7 204.2L345 205.3Z"/><path class="iso-top" d="M472.1 208.1L473.3 209.1L473.6 210.2L473 211.4L471.7 212.3L412.5 239.8L410.5 240.4L408.2 240.5L406 240.3L404.2 239.6L346.2 206.4L345 205.3L344.7 204.2L345.2 203L346.6 202.1L405.8 174.6L407.8 174L410 173.9L412.2 174.2L414.1 174.9Z"/><path class="iso-line iso-crease" data-tone="lo" d="M473.6 210.2L473 211.4L471.7 212.3L412.5 239.8L410.5 240.4L408.2 240.5L406 240.3L404.2 239.6L346.2 206.4L345 205.3L344.7 204.2"/><path class="iso-line iso-bevel" data-tone="lo" d="M473.6 210.2L472 211.1L470.8 211.9L411.8 239.3L410.1 239.8L408.3 239.9L406.5 239.7L405 239.1L347.1 206L346.1 205.1L344.7 204.2"/><path class="iso-line" data-tone="faint" d="M473.6 232.3L473 233.5L471.7 234.4L412.5 261.9L410.5 262.5L408.2 262.6L406 262.4L404.2 261.6L346.2 228.5L345 227.4L344.7 226.3"/><path class="iso-line iso-edge" data-tone="hi" d="M344.7 204.2L345.2 203L346.6 202.1L405.8 174.6L407.8 174L410 173.9L412.2 174.2L414.1 174.9L472.1 208.1L473.3 209.1L473.6 210.2M473.6 251.4L473 252.6L471.7 253.5L412.5 281L410.5 281.6L408.2 281.7L406 281.4L404.2 280.7L346.2 247.5L345 246.5L344.7 245.4M473.6 210.2L473.6 251.4M344.7 204.2L344.7 245.4"/></g><g class="iso-solid"><path class="iso-fill" d="M404.6 179.3L405.2 178.6L407.8 177.4L409.1 177.2L410.3 177.5L455 203.1L455.4 203.7L455.4 209.7L454.9 210.4L452.2 211.6L451 211.8L449.8 211.5L405.1 185.9L404.6 185.3Z"/><path class="iso-shade" data-shade="0" d="M455.4 209.7L454.9 210.4L454.9 204.3L455.4 203.7ZM454.9 210.4L452.2 211.6L452.2 205.5L454.9 204.3Z"/><path class="iso-shade" data-shade="1" d="M452.2 211.6L451 211.8L451 205.8L452.2 205.5Z"/><path class="iso-shade" data-shade="2" d="M451 211.8L449.8 211.5L449.8 205.5L451 205.8Z"/><path class="iso-shade" data-shade="3" d="M449.8 211.5L405.1 185.9L405.1 179.9L449.8 205.5ZM405.1 185.9L404.6 185.3L404.6 179.3L405.1 179.9Z"/><path class="iso-top" d="M455 203.1L455.4 203.7L454.9 204.3L452.2 205.5L451 205.8L449.8 205.5L405.1 179.9L404.6 179.3L405.2 178.6L407.8 177.4L409.1 177.2L410.3 177.5Z"/><path class="iso-line iso-crease" data-tone="lo" d="M455.4 203.7L454.9 204.3L452.2 205.5L451 205.8L449.8 205.5L405.1 179.9L404.6 179.3"/><path class="iso-line iso-edge" data-tone="mid" d="M404.6 179.3L405.2 178.6L407.8 177.4L409.1 177.2L410.3 177.5L455 203.1L455.4 203.7M455.4 209.7L454.9 210.4L452.2 211.6L451 211.8L449.8 211.5L405.1 185.9L404.6 185.3M455.4 203.7L455.4 209.7M404.6 179.3L404.6 185.3"/></g><g class="iso-solid"><path class="iso-fill" d="M392.4 184.9L393 184.3L395.6 183.1L396.9 182.8L398.1 183.1L442.8 208.7L443.2 209.4L443.2 215.4L442.7 216L440.1 217.2L438.8 217.5L437.6 217.2L392.9 191.6L392.4 190.9Z"/><path class="iso-shade" data-shade="0" d="M443.2 215.4L442.7 216L442.7 210L443.2 209.4ZM442.7 216L440.1 217.2L440.1 211.2L442.7 210Z"/><path class="iso-shade" data-shade="1" d="M440.1 217.2L438.8 217.5L438.8 211.4L440.1 211.2Z"/><path class="iso-shade" data-shade="2" d="M438.8 217.5L437.6 217.2L437.6 211.1L438.8 211.4Z"/><path class="iso-shade" data-shade="3" d="M437.6 217.2L392.9 191.6L392.9 185.6L437.6 211.1ZM392.9 191.6L392.4 190.9L392.4 184.9L392.9 185.6Z"/><path class="iso-top" d="M442.8 208.7L443.2 209.4L442.7 210L440.1 211.2L438.8 211.4L437.6 211.1L392.9 185.6L392.4 184.9L393 184.3L395.6 183.1L396.9 182.8L398.1 183.1Z"/><path class="iso-line iso-crease" data-tone="lo" d="M443.2 209.4L442.7 210L440.1 211.2L438.8 211.4L437.6 211.1L392.9 185.6L392.4 184.9"/><path class="iso-line iso-edge" data-tone="mid" d="M392.4 184.9L393 184.3L395.6 183.1L396.9 182.8L398.1 183.1L442.8 208.7L443.2 209.4M443.2 215.4L442.7 216L440.1 217.2L438.8 217.5L437.6 217.2L392.9 191.6L392.4 190.9M443.2 209.4L443.2 215.4M392.4 184.9L392.4 190.9"/></g><g class="iso-solid"><path class="iso-fill" d="M380.2 190.6L380.8 189.9L383.4 188.7L384.7 188.5L385.9 188.8L430.6 214.4L431.1 215L431.1 221L430.5 221.7L427.9 222.9L426.6 223.1L425.4 222.8L380.7 197.2L380.2 196.6Z"/><path class="iso-shade" data-shade="0" d="M431.1 221L430.5 221.7L430.5 215.6L431.1 215ZM430.5 221.7L427.9 222.9L427.9 216.9L430.5 215.6Z"/><path class="iso-shade" data-shade="1" d="M427.9 222.9L426.6 223.1L426.6 217.1L427.9 216.9Z"/><path class="iso-shade" data-shade="2" d="M426.6 223.1L425.4 222.8L425.4 216.8L426.6 217.1Z"/><path class="iso-shade" data-shade="3" d="M425.4 222.8L380.7 197.2L380.7 191.2L425.4 216.8ZM380.7 197.2L380.2 196.6L380.2 190.6L380.7 191.2Z"/><path class="iso-top" d="M430.6 214.4L431.1 215L430.5 215.6L427.9 216.9L426.6 217.1L425.4 216.8L380.7 191.2L380.2 190.6L380.8 189.9L383.4 188.7L384.7 188.5L385.9 188.8Z"/><path class="iso-line iso-crease" data-tone="lo" d="M431.1 215L430.5 215.6L427.9 216.9L426.6 217.1L425.4 216.8L380.7 191.2L380.2 190.6"/><path class="iso-line iso-edge" data-tone="mid" d="M380.2 190.6L380.8 189.9L383.4 188.7L384.7 188.5L385.9 188.8L430.6 214.4L431.1 215M431.1 221L430.5 221.7L427.9 222.9L426.6 223.1L425.4 222.8L380.7 197.2L380.2 196.6M431.1 215L431.1 221M380.2 190.6L380.2 196.6"/></g><g class="iso-solid"><path class="iso-fill" d="M406.2 192.2L407.3 190.5L409.4 189.1L412.4 188.2L415.7 187.8L419.2 188L422.2 188.9L424.5 190.2L425.8 191.9L426 193.6L426 198.7L424.9 200.4L422.8 201.8L419.8 202.7L416.4 203.1L413 202.8L410 202L407.6 200.7L406.4 199L406.2 197.2Z"/><path class="iso-shade" data-shade="0" d="M422.8 201.8L419.8 202.7L419.8 197.7L422.8 196.7ZM426 198.7L424.9 200.4L424.9 195.3L426 193.6ZM424.9 200.4L422.8 201.8L422.8 196.7L424.9 195.3Z"/><path class="iso-shade" data-shade="1" d="M419.8 202.7L416.4 203.1L416.4 198.1L419.8 197.7Z"/><path class="iso-shade" data-shade="2" d="M416.4 203.1L413 202.8L413 197.8L416.4 198.1ZM413 202.8L410 202L410 197L413 197.8Z"/><path class="iso-shade" data-shade="3" d="M410 202L407.6 200.7L407.6 195.6L410 197ZM407.6 200.7L406.4 199L406.4 194L407.6 195.6ZM406.4 199L406.2 197.2L406.2 192.2L406.4 194Z"/><path class="iso-top" d="M422.8 196.7L419.8 197.7L416.4 198.1L413 197.8L410 197L407.6 195.6L406.4 194L406.2 192.2L407.3 190.5L409.4 189.1L412.4 188.2L415.7 187.8L419.2 188L422.2 188.9L424.5 190.2L425.8 191.9L426 193.6L424.9 195.3Z"/><path class="iso-line iso-crease" data-tone="lo" d="M426 193.6L424.9 195.3L422.8 196.7L419.8 197.7L416.4 198.1L413 197.8L410 197L407.6 195.6L406.4 194L406.2 192.2"/><path class="iso-line iso-bevel" data-tone="lo" d="M426 193.6L424.5 195.2L422.4 196.6L419.6 197.5L416.4 197.8L413.2 197.6L410.2 196.8L408 195.5L406.8 193.9L406.2 192.2"/><path class="iso-line iso-edge" data-tone="hi" d="M406.2 192.2L407.3 190.5L409.4 189.1L412.4 188.2L415.7 187.8L419.2 188L422.2 188.9L424.5 190.2L425.8 191.9L426 193.6M426 198.7L424.9 200.4L422.8 201.8L419.8 202.7L416.4 203.1L413 202.8L410 202L407.6 200.7L406.4 199L406.2 197.2M406.2 192.2L406.2 197.2M426 193.6L426 198.7"/></g><text class="iso-face-text" data-tone="hi" transform="matrix(0.784 0.449 -0.871 0.404 352.858 205.284)" font-size="6.8" text-anchor="start">03 ZERO-PII E0</text><g class="iso-dots" data-tone="mid"><circle cx="409.6" cy="177.5" r="0.9"/><circle cx="466.1" cy="209.8" r="0.9"/></g>
+    <circle cx="409.1" cy="229.3" r="42" fill="transparent" class="iso-hit" />
+  </g><g class="iso-local-link" data-link="6">
+        <g class="iso-solid"><path class="iso-fill" d="M277 261.3L277.8 260.5L279.4 260.2L281.1 260.4L282.3 261L282.5 261.9L282.5 273.4L281.6 274.2L280 274.5L278.3 274.3L277.1 273.7L277 272.8Z"/><path class="iso-shade" data-shade="0" d="M282.5 273.4L281.6 274.2L281.6 262.7L282.5 261.9Z"/><path class="iso-shade" data-shade="1" d="M281.6 274.2L280 274.5L280 263.1L281.6 262.7Z"/><path class="iso-shade" data-shade="2" d="M280 274.5L278.3 274.3L278.3 262.9L280 263.1Z"/><path class="iso-shade" data-shade="3" d="M278.3 274.3L277.1 273.7L277.1 262.2L278.3 262.9ZM277.1 273.7L277 272.8L277 261.3L277.1 262.2Z"/><path class="iso-top" d="M281.6 262.7L280 263.1L278.3 262.9L277.1 262.2L277 261.3L277.8 260.5L279.4 260.2L281.1 260.4L282.3 261L282.5 261.9Z"/><path class="iso-line iso-edge" data-tone="lo" d="M277 261.3L277.8 260.5L279.4 260.2L281.1 260.4L282.3 261L282.5 261.9M282.5 273.4L281.6 274.2L280 274.5L278.3 274.3L277.1 273.7L277 272.8M277 261.3L277 272.8M282.5 261.9L282.5 273.4"/></g><g class="iso-solid"><path class="iso-fill" d="M251.9 247L252.7 246.2L254.3 245.8L256 246L257.2 246.7L257.4 247.6L257.4 259L256.5 259.8L254.9 260.2L253.2 260L252 259.3L251.9 258.4Z"/><path class="iso-shade" data-shade="0" d="M257.4 259L256.5 259.8L256.5 248.3L257.4 247.6Z"/><path class="iso-shade" data-shade="1" d="M256.5 259.8L254.9 260.2L254.9 248.7L256.5 248.3Z"/><path class="iso-shade" data-shade="2" d="M254.9 260.2L253.2 260L253.2 248.5L254.9 248.7Z"/><path class="iso-shade" data-shade="3" d="M253.2 260L252 259.3L252 247.9L253.2 248.5ZM252 259.3L251.9 258.4L251.9 247L252 247.9Z"/><path class="iso-top" d="M256.5 248.3L254.9 248.7L253.2 248.5L252 247.9L251.9 247L252.7 246.2L254.3 245.8L256 246L257.2 246.7L257.4 247.6Z"/><path class="iso-line iso-edge" data-tone="lo" d="M251.9 247L252.7 246.2L254.3 245.8L256 246L257.2 246.7L257.4 247.6M257.4 259L256.5 259.8L254.9 260.2L253.2 260L252 259.3L251.9 258.4M251.9 247L251.9 258.4M257.4 247.6L257.4 259"/></g>
+        <g class="iso-wire" data-tone="green"><path class="iso-line" data-tone="green" data-flow="" d="M279.7 261.6L254.6 247.3"/><circle class="iso-wire-end" cx="279.7" cy="261.6" r="2.4"/><circle class="iso-wire-end" cx="254.6" cy="247.3" r="2.4"/></g>
+        <circle r="3.8" class="iso-packet local-packet" data-path="M279.7 261.6L254.6 247.3" cx="279.7" cy="261.6" />
+      </g><g class="iso-local-link" data-link="3">
+        <g class="iso-solid"><path class="iso-fill" d="M438.3 256L439.1 255.2L440.7 254.8L442.4 255L443.6 255.7L443.8 256.6L443.8 270L442.9 270.8L441.3 271.2L439.6 271L438.4 270.3L438.3 269.4Z"/><path class="iso-shade" data-shade="0" d="M443.8 270L442.9 270.8L442.9 257.4L443.8 256.6Z"/><path class="iso-shade" data-shade="1" d="M442.9 270.8L441.3 271.2L441.3 257.7L442.9 257.4Z"/><path class="iso-shade" data-shade="2" d="M441.3 271.2L439.6 271L439.6 257.5L441.3 257.7Z"/><path class="iso-shade" data-shade="3" d="M439.6 271L438.4 270.3L438.4 256.9L439.6 257.5ZM438.4 270.3L438.3 269.4L438.3 256L438.4 256.9Z"/><path class="iso-top" d="M442.9 257.4L441.3 257.7L439.6 257.5L438.4 256.9L438.3 256L439.1 255.2L440.7 254.8L442.4 255L443.6 255.7L443.8 256.6Z"/><path class="iso-line iso-edge" data-tone="lo" d="M438.3 256L439.1 255.2L440.7 254.8L442.4 255L443.6 255.7L443.8 256.6M443.8 270L442.9 270.8L441.3 271.2L439.6 271L438.4 270.3L438.3 269.4M438.3 256L438.3 269.4M443.8 256.6L443.8 270"/></g><g class="iso-solid"><path class="iso-fill" d="M455.5 265.8L456.4 265.1L458 264.7L459.7 264.9L460.8 265.6L461 266.4L461 279.9L460.1 280.7L458.6 281L456.9 280.9L455.7 280.2L455.5 279.3Z"/><path class="iso-shade" data-shade="0" d="M461 279.9L460.1 280.7L460.1 267.2L461 266.4Z"/><path class="iso-shade" data-shade="1" d="M460.1 280.7L458.6 281L458.6 267.6L460.1 267.2Z"/><path class="iso-shade" data-shade="2" d="M458.6 281L456.9 280.9L456.9 267.4L458.6 267.6Z"/><path class="iso-shade" data-shade="3" d="M456.9 280.9L455.7 280.2L455.7 266.7L456.9 267.4ZM455.7 280.2L455.5 279.3L455.5 265.8L455.7 266.7Z"/><path class="iso-top" d="M460.1 267.2L458.6 267.6L456.9 267.4L455.7 266.7L455.5 265.8L456.4 265.1L458 264.7L459.7 264.9L460.8 265.6L461 266.4Z"/><path class="iso-line iso-edge" data-tone="lo" d="M455.5 265.8L456.4 265.1L458 264.7L459.7 264.9L460.8 265.6L461 266.4M461 279.9L460.1 280.7L458.6 281L456.9 280.9L455.7 280.2L455.5 279.3M455.5 265.8L455.5 279.3M461 266.4L461 279.9"/></g>
+        <g class="iso-wire" data-tone="green"><path class="iso-line" data-tone="green" data-flow="" d="M441 256.3L458.3 266.1"/><circle class="iso-wire-end" cx="441" cy="256.3" r="2.4"/><circle class="iso-wire-end" cx="458.3" cy="266.1" r="2.4"/></g>
+        <circle r="3.8" class="iso-packet local-packet" data-path="M441.0 256.3L458.3 266.1" cx="441.0" cy="256.3" />
+      </g><g class="iso-stage it" data-stage="6" data-dx="-24.38" data-dy="-36.91" tabindex="0" role="button" aria-pressed="false" aria-label="6. Validação Docente CNE 2026" style="cursor:pointer">
+    <g class="iso-solid"><path class="iso-fill" d="M247.3 290.1L247.5 287.6L250.2 285.6L305.9 259.7L310.2 258.6L315.1 258.7L319.2 260.1L380.3 295L382.5 297.3L382.5 300.3L382.3 302.8L379.6 304.9L323.9 330.7L319.6 331.9L314.7 331.7L310.6 330.4L249.5 295.4L247.3 293.2Z"/><path class="iso-shade" data-shade="0" d="M382.5 300.3L382.3 302.8L382.3 299.8L382.5 297.3ZM382.3 302.8L379.6 304.9L379.6 301.9L382.3 299.8ZM379.6 304.9L323.9 330.7L323.9 327.7L379.6 301.9Z"/><path class="iso-shade" data-shade="1" d="M323.9 330.7L319.6 331.9L319.6 328.8L323.9 327.7Z"/><path class="iso-shade" data-shade="2" d="M319.6 331.9L314.7 331.7L314.7 328.7L319.6 328.8Z"/><path class="iso-shade" data-shade="3" d="M314.7 331.7L310.6 330.4L310.6 327.4L314.7 328.7ZM310.6 330.4L249.5 295.4L249.5 292.4L310.6 327.4ZM249.5 295.4L247.3 293.2L247.3 290.1L249.5 292.4Z"/><path class="iso-top" d="M380.3 295L382.5 297.3L382.3 299.8L379.6 301.9L323.9 327.7L319.6 328.8L314.7 328.7L310.6 327.4L249.5 292.4L247.3 290.1L247.5 287.6L250.2 285.6L305.9 259.7L310.2 258.6L315.1 258.7L319.2 260.1Z"/><path class="iso-line iso-crease" data-tone="faint" d="M382.5 297.3L382.3 299.8L379.6 301.9L323.9 327.7L319.6 328.8L314.7 328.7L310.6 327.4L249.5 292.4L247.3 290.1"/><path class="iso-line iso-bevel" data-tone="faint" d="M382.5 297.3L381.9 299.7L379.4 301.7L323.7 327.6L319.5 328.7L314.8 328.5L310.9 327.2L249.8 292.3L247.3 290.1"/><path class="iso-line iso-edge" data-tone="lo" d="M247.3 290.1L247.5 287.6L250.2 285.6L305.9 259.7L310.2 258.6L315.1 258.7L319.2 260.1L380.3 295L382.5 297.3M382.5 300.3L382.3 302.8L379.6 304.9L323.9 330.7L319.6 331.9L314.7 331.7L310.6 330.4L249.5 295.4L247.3 293.2M382.5 297.3L382.5 300.3M247.3 290.1L247.3 293.2"/></g><g class="iso-solid"><path class="iso-fill" d="M250.6 243.8L251.2 242.6L252.5 241.7L308.3 215.8L310.2 215.2L312.5 215.1L314.7 215.4L316.5 216.1L377.7 251.1L378.9 252.1L379.2 253.2L379.2 298.4L378.6 299.6L377.3 300.5L321.5 326.4L319.6 327L317.3 327.1L315.1 326.8L313.3 326.1L252.1 291.2L250.9 290.1L250.6 289Z"/><path class="iso-shade" data-shade="0" d="M379.2 298.4L378.6 299.6L378.6 254.4L379.2 253.2ZM378.6 299.6L377.3 300.5L377.3 255.3L378.6 254.4ZM377.3 300.5L321.5 326.4L321.5 281.2L377.3 255.3ZM321.5 326.4L319.6 327L319.6 281.8L321.5 281.2Z"/><path class="iso-shade" data-shade="1" d="M319.6 327L317.3 327.1L317.3 281.9L319.6 281.8Z"/><path class="iso-shade" data-shade="2" d="M317.3 327.1L315.1 326.8L315.1 281.6L317.3 281.9Z"/><path class="iso-shade" data-shade="3" d="M315.1 326.8L313.3 326.1L313.3 280.9L315.1 281.6ZM313.3 326.1L252.1 291.2L252.1 246L313.3 280.9ZM252.1 291.2L250.9 290.1L250.9 244.9L252.1 246ZM250.9 290.1L250.6 289L250.6 243.8L250.9 244.9Z"/><path class="iso-top" d="M377.7 251.1L378.9 252.1L379.2 253.2L378.6 254.4L377.3 255.3L321.5 281.2L319.6 281.8L317.3 281.9L315.1 281.6L313.3 280.9L252.1 246L250.9 244.9L250.6 243.8L251.2 242.6L252.5 241.7L308.3 215.8L310.2 215.2L312.5 215.1L314.7 215.4L316.5 216.1Z"/><path class="iso-line iso-crease" data-tone="lo" d="M379.2 253.2L378.6 254.4L377.3 255.3L321.5 281.2L319.6 281.8L317.3 281.9L315.1 281.6L313.3 280.9L252.1 246L250.9 244.9L250.6 243.8"/><path class="iso-line iso-bevel" data-tone="lo" d="M379.2 253.2L377.6 254.1L376.4 254.9L320.8 280.7L319.2 281.2L317.4 281.3L315.6 281.1L314.1 280.5L253 245.6L252 244.7L250.6 243.8"/><path class="iso-line" data-tone="faint" d="M379.2 277.3L378.6 278.5L377.3 279.4L321.5 305.3L319.6 305.9L317.3 306L315.1 305.8L313.3 305L252.1 270.1L250.9 269.1L250.6 267.9"/><path class="iso-line iso-edge" data-tone="hi" d="M250.6 243.8L251.2 242.6L252.5 241.7L308.3 215.8L310.2 215.2L312.5 215.1L314.7 215.4L316.5 216.1L377.7 251.1L378.9 252.1L379.2 253.2M379.2 298.4L378.6 299.6L377.3 300.5L321.5 326.4L319.6 327L317.3 327.1L315.1 326.8L313.3 326.1L252.1 291.2L250.9 290.1L250.6 289M379.2 253.2L379.2 298.4M250.6 243.8L250.6 289"/></g><g class="iso-solid"><path class="iso-fill" d="M299.9 229.8L300.8 227.9L302.5 226.2L304.9 224.8L307.9 223.7L311.3 223L314.9 222.8L318.6 223L322 223.7L325.1 224.7L327.5 226.1L329.3 227.8L330.2 229.6L330.2 231.5L330.2 239.6L329.4 241.4L327.7 243.1L325.3 244.5L322.3 245.6L318.8 246.3L315.2 246.5L311.5 246.3L308.1 245.7L305.1 244.6L302.6 243.2L300.9 241.5L300 239.7L299.9 237.8Z"/><path class="iso-shade" data-shade="0" d="M325.3 244.5L322.3 245.6L322.3 237.6L325.3 236.5ZM330.2 239.6L329.4 241.4L329.4 233.4L330.2 231.5ZM329.4 241.4L327.7 243.1L327.7 235.1L329.4 233.4ZM327.7 243.1L325.3 244.5L325.3 236.5L327.7 235.1Z"/><path class="iso-shade" data-shade="1" d="M322.3 245.6L318.8 246.3L318.8 238.2L322.3 237.6ZM318.8 246.3L315.2 246.5L315.2 238.5L318.8 238.2Z"/><path class="iso-shade" data-shade="2" d="M315.2 246.5L311.5 246.3L311.5 238.3L315.2 238.5ZM311.5 246.3L308.1 245.7L308.1 237.6L311.5 238.3Z"/><path class="iso-shade" data-shade="3" d="M308.1 245.7L305.1 244.6L305.1 236.6L308.1 237.6ZM305.1 244.6L302.6 243.2L302.6 235.2L305.1 236.6ZM302.6 243.2L300.9 241.5L300.9 233.5L302.6 235.2ZM300.9 241.5L300 239.7L300 231.7L300.9 233.5ZM300 239.7L299.9 237.8L299.9 229.8L300 231.7Z"/><path class="iso-top" d="M325.3 236.5L322.3 237.6L318.8 238.2L315.2 238.5L311.5 238.3L308.1 237.6L305.1 236.6L302.6 235.2L300.9 233.5L300 231.7L299.9 229.8L300.8 227.9L302.5 226.2L304.9 224.8L307.9 223.7L311.3 223L314.9 222.8L318.6 223L322 223.7L325.1 224.7L327.5 226.1L329.3 227.8L330.2 229.6L330.2 231.5L329.4 233.4L327.7 235.1Z"/><path class="iso-line iso-crease" data-tone="lo" d="M330.2 231.5L329.4 233.4L327.7 235.1L325.3 236.5L322.3 237.6L318.8 238.2L315.2 238.5L311.5 238.3L308.1 237.6L305.1 236.6L302.6 235.2L300.9 233.5L300 231.7L299.9 229.8"/><path class="iso-line iso-bevel" data-tone="lo" d="M330.2 231.5L328.7 233.2L327.1 234.8L324.8 236.2L321.9 237.2L318.7 237.9L315.2 238.1L311.7 237.9L308.4 237.3L305.5 236.3L303.2 234.9L301.5 233.4L300.7 231.6L299.9 229.8"/><path class="iso-line iso-edge" data-tone="hi" d="M299.9 229.8L300.8 227.9L302.5 226.2L304.9 224.8L307.9 223.7L311.3 223L314.9 222.8L318.6 223L322 223.7L325.1 224.7L327.5 226.1L329.3 227.8L330.2 229.6L330.2 231.5M330.2 239.6L329.4 241.4L327.7 243.1L325.3 244.5L322.3 245.6L318.8 246.3L315.2 246.5L311.5 246.3L308.1 245.7L305.1 244.6L302.6 243.2L300.9 241.5L300 239.7L299.9 237.8M299.9 229.8L299.9 237.8M330.2 231.5L330.2 239.6"/></g><path class="iso-line" data-tone="lo" d="M324.9 228.3L326.3 228M325.8 230L327.3 229.9M325.6 231.7L327.1 231.9M322.3 234.7L323.3 235.3M319.5 235.6L320.1 236.3M316.2 236.1L316.4 236.8M309.7 235.4L308.9 236M307.1 234.3L305.9 234.8M305.2 232.8L303.8 233.1M304.5 229.4L303 229.2M305.7 227.8L304.4 227.4M307.9 226.4L306.8 225.8M313.9 225L313.8 224.2M317.3 225.1L317.6 224.3M320.5 225.7L321.2 225.1"/><path class="iso-line" data-tone="hi" d="M322 227.3L324.2 226.3M323.2 233L325.7 233.7M313.1 235.3L312.5 236.7M305.7 231.1L302.8 231.2M311.3 226.1L310.1 224.8"/><path class="iso-line" data-tone="lit" d="M315.1 230.3L325.8 231.1"/><g class="iso-solid"><path class="iso-fill" d="M328.8 248.4L329.7 246.9L331.6 245.7L334.2 244.9L337.2 244.5L340.2 244.8L342.9 245.5L344.9 246.7L346.1 248.1L346.2 249.7L346.2 255.7L345.2 257.2L343.3 258.5L340.8 259.3L337.8 259.6L334.7 259.4L332.1 258.7L330 257.5L328.9 256L328.8 254.5Z"/><path class="iso-shade" data-shade="0" d="M343.3 258.5L340.8 259.3L340.8 253.3L343.3 252.4ZM346.2 255.7L345.2 257.2L345.2 251.2L346.2 249.7ZM345.2 257.2L343.3 258.5L343.3 252.4L345.2 251.2Z"/><path class="iso-shade" data-shade="1" d="M340.8 259.3L337.8 259.6L337.8 253.6L340.8 253.3Z"/><path class="iso-shade" data-shade="2" d="M337.8 259.6L334.7 259.4L334.7 253.4L337.8 253.6ZM334.7 259.4L332.1 258.7L332.1 252.6L334.7 253.4Z"/><path class="iso-shade" data-shade="3" d="M332.1 258.7L330 257.5L330 251.5L332.1 252.6ZM330 257.5L328.9 256L328.9 250L330 251.5ZM328.9 256L328.8 254.5L328.8 248.4L328.9 250Z"/><path class="iso-top" d="M343.3 252.4L340.8 253.3L337.8 253.6L334.7 253.4L332.1 252.6L330 251.5L328.9 250L328.8 248.4L329.7 246.9L331.6 245.7L334.2 244.9L337.2 244.5L340.2 244.8L342.9 245.5L344.9 246.7L346.1 248.1L346.2 249.7L345.2 251.2Z"/><path class="iso-line iso-crease" data-tone="lo" d="M346.2 249.7L345.2 251.2L343.3 252.4L340.8 253.3L337.8 253.6L334.7 253.4L332.1 252.6L330 251.5L328.9 250L328.8 248.4"/><path class="iso-line iso-edge" data-tone="hi" d="M328.8 248.4L329.7 246.9L331.6 245.7L334.2 244.9L337.2 244.5L340.2 244.8L342.9 245.5L344.9 246.7L346.1 248.1L346.2 249.7M346.2 255.7L345.2 257.2L343.3 258.5L340.8 259.3L337.8 259.6L334.7 259.4L332.1 258.7L330 257.5L328.9 256L328.8 254.5M328.8 248.4L328.8 254.5M346.2 249.7L346.2 255.7"/></g><text class="iso-face-text" data-tone="hi" transform="matrix(0.784 0.449 -0.871 0.404 258.807 244.882)" font-size="6.8" text-anchor="start">06 CNE 2026</text><g class="iso-dots" data-tone="mid"><circle cx="312.1" cy="218.7" r="0.9"/><circle cx="371.7" cy="252.8" r="0.9"/></g>
+    <circle cx="314.9" cy="272.6" r="42" fill="transparent" class="iso-hit" />
+  </g><g class="iso-cloud-link">
+      <g class="iso-solid"><path class="iso-fill" d="M555.7 282.1L556.5 281.4L558 281L559.6 281.2L560.6 281.8L560.8 282.6L560.8 300.1L560 300.8L558.5 301.1L557 301L555.9 300.4L555.7 299.5Z"/><path class="iso-shade" data-shade="0" d="M560.8 300.1L560 300.8L560 283.3L560.8 282.6Z"/><path class="iso-shade" data-shade="1" d="M560 300.8L558.5 301.1L558.5 283.7L560 283.3Z"/><path class="iso-shade" data-shade="2" d="M558.5 301.1L557 301L557 283.5L558.5 283.7Z"/><path class="iso-shade" data-shade="3" d="M557 301L555.9 300.4L555.9 282.9L557 283.5ZM555.9 300.4L555.7 299.5L555.7 282.1L555.9 282.9Z"/><path class="iso-top" d="M560 283.3L558.5 283.7L557 283.5L555.9 282.9L555.7 282.1L556.5 281.4L558 281L559.6 281.2L560.6 281.8L560.8 282.6Z"/><path class="iso-line iso-edge" data-tone="lo" d="M555.7 282.1L556.5 281.4L558 281L559.6 281.2L560.6 281.8L560.8 282.6M560.8 300.1L560 300.8L558.5 301.1L557 301L555.9 300.4L555.7 299.5M555.7 282.1L555.7 299.5M560.8 282.6L560.8 300.1"/></g><g class="iso-solid"><path class="iso-fill" d="M582.9 284.1L583.7 283.4L585.2 283L586.7 283.2L587.8 283.8L588 284.6L588 302.1L587.2 302.8L585.7 303.2L584.2 303L583.1 302.4L582.9 301.6Z"/><path class="iso-shade" data-shade="0" d="M588 302.1L587.2 302.8L587.2 285.3L588 284.6Z"/><path class="iso-shade" data-shade="1" d="M587.2 302.8L585.7 303.2L585.7 285.7L587.2 285.3Z"/><path class="iso-shade" data-shade="2" d="M585.7 303.2L584.2 303L584.2 285.5L585.7 285.7Z"/><path class="iso-shade" data-shade="3" d="M584.2 303L583.1 302.4L583.1 284.9L584.2 285.5ZM583.1 302.4L582.9 301.6L582.9 284.1L583.1 284.9Z"/><path class="iso-top" d="M587.2 285.3L585.7 285.7L584.2 285.5L583.1 284.9L582.9 284.1L583.7 283.4L585.2 283L586.7 283.2L587.8 283.8L588 284.6Z"/><path class="iso-line iso-edge" data-tone="lo" d="M582.9 284.1L583.7 283.4L585.2 283L586.7 283.2L587.8 283.8L588 284.6M588 302.1L587.2 302.8L585.7 303.2L584.2 303L583.1 302.4L582.9 301.6M582.9 284.1L582.9 301.6M588 284.6L588 302.1"/></g>
+      <g class="iso-wire" data-tone="blue"><path class="iso-line" data-tone="blue" data-dashed="" data-flow="" d="M558.3 282.3L585.4 284.4"/><circle class="iso-wire-end" cx="558.3" cy="282.3" r="2.4"/><circle class="iso-wire-end" cx="585.4" cy="284.4" r="2.4"/></g>
+      <circle r="3.5" class="iso-packet cloud-packet" data-path="M558.3 282.3L585.4 284.4" cx="558.3" cy="282.3" />
+    </g><g class="iso-stage it" data-stage="4" data-dx="39.37" data-dy="-51.77" tabindex="0" role="button" aria-pressed="false" aria-label="4. Revisão Contrastiva 2 Estágios" style="cursor:pointer">
+    <g class="iso-solid"><path class="iso-fill" d="M422.4 298.3L422.6 295.8L425.3 293.7L488 264.6L492.3 263.5L497.1 263.6L501.2 265L565.5 301.8L567.7 304L567.7 307L567.4 309.5L564.8 311.6L502.1 340.7L497.8 341.8L492.9 341.7L488.9 340.3L424.6 303.5L422.4 301.3Z"/><path class="iso-shade" data-shade="0" d="M567.7 307L567.4 309.5L567.4 306.5L567.7 304ZM567.4 309.5L564.8 311.6L564.8 308.6L567.4 306.5ZM564.8 311.6L502.1 340.7L502.1 337.6L564.8 308.6Z"/><path class="iso-shade" data-shade="1" d="M502.1 340.7L497.8 341.8L497.8 338.8L502.1 337.6Z"/><path class="iso-shade" data-shade="2" d="M497.8 341.8L492.9 341.7L492.9 338.7L497.8 338.8Z"/><path class="iso-shade" data-shade="3" d="M492.9 341.7L488.9 340.3L488.9 337.3L492.9 338.7ZM488.9 340.3L424.6 303.5L424.6 300.5L488.9 337.3ZM424.6 303.5L422.4 301.3L422.4 298.3L424.6 300.5Z"/><path class="iso-top" d="M565.5 301.8L567.7 304L567.4 306.5L564.8 308.6L502.1 337.6L497.8 338.8L492.9 338.7L488.9 337.3L424.6 300.5L422.4 298.3L422.6 295.8L425.3 293.7L488 264.6L492.3 263.5L497.1 263.6L501.2 265Z"/><path class="iso-line iso-crease" data-tone="faint" d="M567.7 304L567.4 306.5L564.8 308.6L502.1 337.6L497.8 338.8L492.9 338.7L488.9 337.3L424.6 300.5L422.4 298.3"/><path class="iso-line iso-bevel" data-tone="faint" d="M567.7 304L567.1 306.4L564.5 308.5L501.9 337.5L497.7 338.6L493 338.5L489.1 337.2L424.9 300.4L422.4 298.3"/><path class="iso-line iso-edge" data-tone="lo" d="M422.4 298.3L422.6 295.8L425.3 293.7L488 264.6L492.3 263.5L497.1 263.6L501.2 265L565.5 301.8L567.7 304M567.7 307L567.4 309.5L564.8 311.6L502.1 340.7L497.8 341.8L492.9 341.7L488.9 340.3L424.6 303.5L422.4 301.3M567.7 304L567.7 307M422.4 298.3L422.4 301.3"/></g><g class="iso-solid"><path class="iso-fill" d="M425.7 243.9L426.2 242.7L427.6 241.8L490.3 212.7L492.3 212.1L494.5 212L496.8 212.2L498.6 213L562.9 249.7L564.1 250.7L564.4 251.9L564.4 305.1L563.8 306.3L562.5 307.2L499.8 336.3L497.8 336.9L495.5 337.1L493.3 336.8L491.5 336.1L427.2 299.3L426 298.3L425.7 297.1Z"/><path class="iso-shade" data-shade="0" d="M564.4 305.1L563.8 306.3L563.8 253L564.4 251.9ZM563.8 306.3L562.5 307.2L562.5 254L563.8 253ZM562.5 307.2L499.8 336.3L499.8 283.1L562.5 254ZM499.8 336.3L497.8 336.9L497.8 283.7L499.8 283.1Z"/><path class="iso-shade" data-shade="1" d="M497.8 336.9L495.5 337.1L495.5 283.8L497.8 283.7Z"/><path class="iso-shade" data-shade="2" d="M495.5 337.1L493.3 336.8L493.3 283.5L495.5 283.8Z"/><path class="iso-shade" data-shade="3" d="M493.3 336.8L491.5 336.1L491.5 282.8L493.3 283.5ZM491.5 336.1L427.2 299.3L427.2 246.1L491.5 282.8ZM427.2 299.3L426 298.3L426 245.1L427.2 246.1ZM426 298.3L425.7 297.1L425.7 243.9L426 245.1Z"/><path class="iso-top" d="M562.9 249.7L564.1 250.7L564.4 251.9L563.8 253L562.5 254L499.8 283.1L497.8 283.7L495.5 283.8L493.3 283.5L491.5 282.8L427.2 246.1L426 245.1L425.7 243.9L426.2 242.7L427.6 241.8L490.3 212.7L492.3 212.1L494.5 212L496.8 212.2L498.6 213Z"/><path class="iso-line iso-crease" data-tone="lo" d="M564.4 251.9L563.8 253L562.5 254L499.8 283.1L497.8 283.7L495.5 283.8L493.3 283.5L491.5 282.8L427.2 246.1L426 245.1L425.7 243.9"/><path class="iso-line iso-bevel" data-tone="lo" d="M564.4 251.9L562.8 252.8L561.6 253.6L499.1 282.6L497.4 283.1L495.6 283.2L493.8 283L492.3 282.4L428.1 245.7L427.1 244.9L425.7 243.9"/><path class="iso-line" data-tone="faint" d="M564.4 280L563.8 281.2L562.5 282.1L499.8 311.2L497.8 311.8L495.5 312L493.3 311.7L491.5 311L427.2 274.2L426 273.2L425.7 272"/><path class="iso-line iso-edge" data-tone="hi" d="M425.7 243.9L426.2 242.7L427.6 241.8L490.3 212.7L492.3 212.1L494.5 212L496.8 212.2L498.6 213L562.9 249.7L564.1 250.7L564.4 251.9M564.4 305.1L563.8 306.3L562.5 307.2L499.8 336.3L497.8 336.9L495.5 337.1L493.3 336.8L491.5 336.1L427.2 299.3L426 298.3L425.7 297.1M564.4 251.9L564.4 305.1M425.7 243.9L425.7 297.1"/></g><g class="iso-solid"><path class="iso-fill" d="M470.7 222.2L471.9 221L492.8 211.3L495.3 210.8L497.7 211.4L515 221.3L515.9 222.6L515.9 232.6L514.7 233.9L493.8 243.6L491.3 244.1L488.8 243.5L471.6 233.6L470.7 232.3Z"/><path class="iso-shade" data-shade="0" d="M515.9 232.6L514.7 233.9L514.7 223.9L515.9 222.6ZM514.7 233.9L493.8 243.6L493.8 233.5L514.7 223.9Z"/><path class="iso-shade" data-shade="1" d="M493.8 243.6L491.3 244.1L491.3 234L493.8 233.5Z"/><path class="iso-shade" data-shade="2" d="M491.3 244.1L488.8 243.5L488.8 233.4L491.3 234Z"/><path class="iso-shade" data-shade="3" d="M488.8 243.5L471.6 233.6L471.6 223.5L488.8 233.4ZM471.6 233.6L470.7 232.3L470.7 222.2L471.6 223.5Z"/><path class="iso-top" d="M515 221.3L515.9 222.6L514.7 223.9L493.8 233.5L491.3 234L488.8 233.4L471.6 223.5L470.7 222.2L471.9 221L492.8 211.3L495.3 210.8L497.7 211.4Z"/><path class="iso-line iso-crease" data-tone="lo" d="M515.9 222.6L514.7 223.9L493.8 233.5L491.3 234L488.8 233.4L471.6 223.5L470.7 222.2"/><path class="iso-line iso-bevel" data-tone="lo" d="M515.9 222.6L514.2 223.7L493.5 233.3L491.3 233.7L489.2 233.2L472.1 223.4L470.7 222.2"/><path class="iso-line iso-edge" data-tone="hi" d="M470.7 222.2L471.9 221L492.8 211.3L495.3 210.8L497.7 211.4L515 221.3L515.9 222.6M515.9 232.6L514.7 233.9L493.8 243.6L491.3 244.1L488.8 243.5L471.6 233.6L470.7 232.3M515.9 222.6L515.9 232.6M470.7 222.2L470.7 232.3"/></g><g class="iso-solid"><path class="iso-fill" d="M500.5 236.3L501.7 235L522.6 225.3L525.1 224.9L527.5 225.5L544.8 235.3L545.7 236.6L545.7 249.7L544.5 250.9L523.6 260.6L521.1 261.1L518.6 260.5L501.4 250.6L500.5 249.3Z"/><path class="iso-shade" data-shade="0" d="M545.7 249.7L544.5 250.9L544.5 237.9L545.7 236.6ZM544.5 250.9L523.6 260.6L523.6 247.6L544.5 237.9Z"/><path class="iso-shade" data-shade="1" d="M523.6 260.6L521.1 261.1L521.1 248L523.6 247.6Z"/><path class="iso-shade" data-shade="2" d="M521.1 261.1L518.6 260.5L518.6 247.4L521.1 248Z"/><path class="iso-shade" data-shade="3" d="M518.6 260.5L501.4 250.6L501.4 237.6L518.6 247.4ZM501.4 250.6L500.5 249.3L500.5 236.3L501.4 237.6Z"/><path class="iso-top" d="M544.8 235.3L545.7 236.6L544.5 237.9L523.6 247.6L521.1 248L518.6 247.4L501.4 237.6L500.5 236.3L501.7 235L522.6 225.3L525.1 224.9L527.5 225.5Z"/><path class="iso-line iso-crease" data-tone="lo" d="M545.7 236.6L544.5 237.9L523.6 247.6L521.1 248L518.6 247.4L501.4 237.6L500.5 236.3"/><path class="iso-line iso-bevel" data-tone="lo" d="M545.7 236.6L544 237.7L523.3 247.3L521.1 247.7L519 247.2L501.9 237.4L500.5 236.3"/><path class="iso-line iso-edge" data-tone="hi" d="M500.5 236.3L501.7 235L522.6 225.3L525.1 224.9L527.5 225.5L544.8 235.3L545.7 236.6M545.7 249.7L544.5 250.9L523.6 260.6L521.1 261.1L518.6 260.5L501.4 250.6L500.5 249.3M545.7 236.6L545.7 249.7M500.5 236.3L500.5 249.3"/></g><path class="iso-line" data-tone="lit" d="M504.3 232.7L512.1 237.2"/><text class="iso-face-text" data-tone="hi" transform="matrix(0.784 0.449 -0.871 0.404 433.885 244.991)" font-size="6.8" text-anchor="start">04 2 ESTÁGIOS</text><g class="iso-dots" data-tone="mid"><circle cx="494.1" cy="215.6" r="0.9"/><circle cx="556.9" cy="251.5" r="0.9"/></g>
+    <circle cx="495.0" cy="276.0" r="42" fill="transparent" class="iso-hit" />
+  </g><g class="iso-cloud" data-dx="37.98" data-dy="-18.21"><g class="iso-solid"><path class="iso-fill" d="M576.9 297.3L578.5 295.6L592.4 289.2L595.8 288.6L599 289.3L611.6 296.5L612.8 298.3L612.8 310.3L611.2 312L597.3 318.4L593.9 319.1L590.7 318.3L578.1 311.1L576.9 309.3Z"/><path class="iso-shade" data-shade="0" d="M612.8 310.3L611.2 312L611.2 299.9L612.8 298.3ZM611.2 312L597.3 318.4L597.3 306.4L611.2 299.9Z"/><path class="iso-shade" data-shade="1" d="M597.3 318.4L593.9 319.1L593.9 307L597.3 306.4Z"/><path class="iso-shade" data-shade="2" d="M593.9 319.1L590.7 318.3L590.7 306.2L593.9 307Z"/><path class="iso-shade" data-shade="3" d="M590.7 318.3L578.1 311.1L578.1 299L590.7 306.2ZM578.1 311.1L576.9 309.3L576.9 297.3L578.1 299Z"/><path class="iso-top" d="M611.6 296.5L612.8 298.3L611.2 299.9L597.3 306.4L593.9 307L590.7 306.2L578.1 299L576.9 297.3L578.5 295.6L592.4 289.2L595.8 288.6L599 289.3Z"/><path class="iso-line iso-crease" data-tone="lo" d="M612.8 298.3L611.2 299.9L597.3 306.4L593.9 307L590.7 306.2L578.1 299L576.9 297.3"/><path class="iso-line iso-bevel" data-tone="lo" d="M612.8 298.3L610.8 299.8L597 306.1L593.9 306.7L591 306L578.6 298.9L576.9 297.3"/><path class="iso-line iso-edge" data-tone="mid" d="M576.9 297.3L578.5 295.6L592.4 289.2L595.8 288.6L599 289.3L611.6 296.5L612.8 298.3M612.8 310.3L611.2 312L597.3 318.4L593.9 319.1L590.7 318.3L578.1 311.1L576.9 309.3M612.8 298.3L612.8 310.3M576.9 297.3L576.9 309.3"/></g><g class="iso-solid"><path class="iso-fill" d="M589.6 243.4L590.1 242.4L591.3 241.5L593.1 241L595.1 240.8L597.1 241.1L598.8 241.7L599.8 242.6L600.1 243.7L600.1 297.9L599.6 298.9L598.4 299.8L596.6 300.3L594.6 300.5L592.6 300.2L590.9 299.6L589.9 298.7L589.6 297.6Z"/><path class="iso-shade" data-shade="0" d="M598.4 299.8L596.6 300.3L596.6 246.1L598.4 245.6ZM600.1 297.9L599.6 298.9L599.6 244.7L600.1 243.7ZM599.6 298.9L598.4 299.8L598.4 245.6L599.6 244.7Z"/><path class="iso-shade" data-shade="1" d="M596.6 300.3L594.6 300.5L594.6 246.3L596.6 246.1Z"/><path class="iso-shade" data-shade="2" d="M594.6 300.5L592.6 300.2L592.6 246L594.6 246.3Z"/><path class="iso-shade" data-shade="3" d="M592.6 300.2L590.9 299.6L590.9 245.4L592.6 246ZM590.9 299.6L589.9 298.7L589.9 244.4L590.9 245.4ZM589.9 298.7L589.6 297.6L589.6 243.4L589.9 244.4Z"/><path class="iso-top" d="M598.4 245.6L596.6 246.1L594.6 246.3L592.6 246L590.9 245.4L589.9 244.4L589.6 243.4L590.1 242.4L591.3 241.5L593.1 241L595.1 240.8L597.1 241.1L598.8 241.7L599.8 242.6L600.1 243.7L599.6 244.7Z"/><path class="iso-line iso-crease" data-tone="lo" d="M600.1 243.7L599.6 244.7L598.4 245.6L596.6 246.1L594.6 246.3L592.6 246L590.9 245.4L589.9 244.4L589.6 243.4"/><path class="iso-line iso-edge" data-tone="mid" d="M589.6 243.4L590.1 242.4L591.3 241.5L593.1 241L595.1 240.8L597.1 241.1L598.8 241.7L599.8 242.6L600.1 243.7M600.1 297.9L599.6 298.9L598.4 299.8L596.6 300.3L594.6 300.5L592.6 300.2L590.9 299.6L589.9 298.7L589.6 297.6M589.6 243.4L589.6 297.6M600.1 243.7L600.1 297.9"/></g><g class="iso-solid"><path class="iso-fill" d="M585 236.8L586.1 235.1L588.2 233.7L591.1 232.8L594.5 232.4L597.9 232.6L601 233.5L603.3 234.8L604.6 236.4L604.7 238.2L604.7 244.3L603.6 245.9L601.5 247.4L598.6 248.3L595.2 248.7L591.8 248.4L588.7 247.6L586.4 246.3L585.1 244.6L585 242.8Z"/><path class="iso-shade" data-shade="0" d="M601.5 247.4L598.6 248.3L598.6 242.3L601.5 241.3ZM604.7 244.3L603.6 245.9L603.6 239.9L604.7 238.2ZM603.6 245.9L601.5 247.4L601.5 241.3L603.6 239.9Z"/><path class="iso-shade" data-shade="1" d="M598.6 248.3L595.2 248.7L595.2 242.6L598.6 242.3Z"/><path class="iso-shade" data-shade="2" d="M595.2 248.7L591.8 248.4L591.8 242.4L595.2 242.6ZM591.8 248.4L588.7 247.6L588.7 241.6L591.8 242.4Z"/><path class="iso-shade" data-shade="3" d="M588.7 247.6L586.4 246.3L586.4 240.2L588.7 241.6ZM586.4 246.3L585.1 244.6L585.1 238.6L586.4 240.2ZM585.1 244.6L585 242.8L585 236.8L585.1 238.6Z"/><path class="iso-top" d="M601.5 241.3L598.6 242.3L595.2 242.6L591.8 242.4L588.7 241.6L586.4 240.2L585.1 238.6L585 236.8L586.1 235.1L588.2 233.7L591.1 232.8L594.5 232.4L597.9 232.6L601 233.5L603.3 234.8L604.6 236.4L604.7 238.2L603.6 239.9Z"/><path class="iso-line iso-crease" data-tone="lo" d="M604.7 238.2L603.6 239.9L601.5 241.3L598.6 242.3L595.2 242.6L591.8 242.4L588.7 241.6L586.4 240.2L585.1 238.6L585 236.8"/><path class="iso-line iso-bevel" data-tone="lo" d="M604.7 238.2L603.1 239.8L601.1 241.1L598.4 242L595.2 242.3L592 242.1L589.1 241.3L586.9 240.1L585.7 238.5L585 236.8"/><path class="iso-line iso-edge" data-tone="hi" d="M585 236.8L586.1 235.1L588.2 233.7L591.1 232.8L594.5 232.4L597.9 232.6L601 233.5L603.3 234.8L604.6 236.4L604.7 238.2M604.7 244.3L603.6 245.9L601.5 247.4L598.6 248.3L595.2 248.7L591.8 248.4L588.7 247.6L586.4 246.3L585.1 244.6L585 242.8M585 236.8L585 242.8M604.7 238.2L604.7 244.3"/></g><g class="iso-dots" data-tone="hi"><circle cx="594.9" cy="237.2" r="2.3" data-pulse="" style="--pulse-at:0ms"/></g><g class="cloud-waves" aria-hidden="true">
+    <path class="iso-line" data-tone="blue" d="M584.9 227.5 Q594.9 219.5 604.9 227.5" />
+    <path class="iso-line" data-tone="blue" d="M578.9 222.5 Q594.9 210.5 610.9 222.5" />
+  </g><text class="iso-face-text" data-tone="mid" transform="matrix(0.784 0.449 -0.871 0.404 551.997 306.565)" font-size="6.4" text-anchor="start">NUVEM SYNC</text></g><g class="iso-local-link" data-link="5">
+        <g class="iso-solid"><path class="iso-fill" d="M366.3 312.5L367.2 311.7L368.8 311.3L370.5 311.5L371.7 312.2L371.8 313.1L371.8 324.5L371 325.3L369.4 325.6L367.7 325.5L366.5 324.8L366.3 323.9Z"/><path class="iso-shade" data-shade="0" d="M371.8 324.5L371 325.3L371 313.8L371.8 313.1Z"/><path class="iso-shade" data-shade="1" d="M371 325.3L369.4 325.6L369.4 314.2L371 313.8Z"/><path class="iso-shade" data-shade="2" d="M369.4 325.6L367.7 325.5L367.7 314L369.4 314.2Z"/><path class="iso-shade" data-shade="3" d="M367.7 325.5L366.5 324.8L366.5 313.3L367.7 314ZM366.5 324.8L366.3 323.9L366.3 312.5L366.5 313.3Z"/><path class="iso-top" d="M371 313.8L369.4 314.2L367.7 314L366.5 313.3L366.3 312.5L367.2 311.7L368.8 311.3L370.5 311.5L371.7 312.2L371.8 313.1Z"/><path class="iso-line iso-edge" data-tone="lo" d="M366.3 312.5L367.2 311.7L368.8 311.3L370.5 311.5L371.7 312.2L371.8 313.1M371.8 324.5L371 325.3L369.4 325.6L367.7 325.5L366.5 324.8L366.3 323.9M366.3 312.5L366.3 323.9M371.8 313.1L371.8 324.5"/></g><g class="iso-solid"><path class="iso-fill" d="M349.1 302.6L350 301.8L351.5 301.4L353.2 301.6L354.4 302.3L354.6 303.2L354.6 314.6L353.7 315.4L352.1 315.8L350.4 315.6L349.3 314.9L349.1 314Z"/><path class="iso-shade" data-shade="0" d="M354.6 314.6L353.7 315.4L353.7 304L354.6 303.2Z"/><path class="iso-shade" data-shade="1" d="M353.7 315.4L352.1 315.8L352.1 304.3L353.7 304Z"/><path class="iso-shade" data-shade="2" d="M352.1 315.8L350.4 315.6L350.4 304.1L352.1 304.3Z"/><path class="iso-shade" data-shade="3" d="M350.4 315.6L349.3 314.9L349.3 303.5L350.4 304.1ZM349.3 314.9L349.1 314L349.1 302.6L349.3 303.5Z"/><path class="iso-top" d="M353.7 304L352.1 304.3L350.4 304.1L349.3 303.5L349.1 302.6L350 301.8L351.5 301.4L353.2 301.6L354.4 302.3L354.6 303.2Z"/><path class="iso-line iso-edge" data-tone="lo" d="M349.1 302.6L350 301.8L351.5 301.4L353.2 301.6L354.4 302.3L354.6 303.2M354.6 314.6L353.7 315.4L352.1 315.8L350.4 315.6L349.3 314.9L349.1 314M349.1 302.6L349.1 314M354.6 303.2L354.6 314.6"/></g>
+        <g class="iso-wire" data-tone="green"><path class="iso-line" data-tone="green" data-flow="" d="M369.1 312.8L351.8 302.9"/><circle class="iso-wire-end" cx="369.1" cy="312.8" r="2.4"/><circle class="iso-wire-end" cx="351.8" cy="302.9" r="2.4"/></g>
+        <circle r="3.8" class="iso-packet local-packet" data-path="M369.1 312.8L351.8 302.9" cx="369.1" cy="312.8" />
+      </g><g class="iso-local-link" data-link="4">
+        <g class="iso-solid"><path class="iso-fill" d="M454.8 305.1L455.7 304.4L457.3 304L459 304.2L460.2 304.9L460.3 305.7L460.3 319.2L459.5 320L457.9 320.3L456.2 320.2L455 319.5L454.8 318.6Z"/><path class="iso-shade" data-shade="0" d="M460.3 319.2L459.5 320L459.5 306.5L460.3 305.7Z"/><path class="iso-shade" data-shade="1" d="M459.5 320L457.9 320.3L457.9 306.9L459.5 306.5Z"/><path class="iso-shade" data-shade="2" d="M457.9 320.3L456.2 320.2L456.2 306.7L457.9 306.9Z"/><path class="iso-shade" data-shade="3" d="M456.2 320.2L455 319.5L455 306L456.2 306.7ZM455 319.5L454.8 318.6L454.8 305.1L455 306Z"/><path class="iso-top" d="M459.5 306.5L457.9 306.9L456.2 306.7L455 306L454.8 305.1L455.7 304.4L457.3 304L459 304.2L460.2 304.9L460.3 305.7Z"/><path class="iso-line iso-edge" data-tone="lo" d="M454.8 305.1L455.7 304.4L457.3 304L459 304.2L460.2 304.9L460.3 305.7M460.3 319.2L459.5 320L457.9 320.3L456.2 320.2L455 319.5L454.8 318.6M454.8 305.1L454.8 318.6M460.3 305.7L460.3 319.2"/></g><g class="iso-solid"><path class="iso-fill" d="M435.7 314L436.5 313.2L438.1 312.9L439.8 313.1L441 313.7L441.2 314.6L441.2 328.1L440.3 328.9L438.7 329.2L437 329L435.9 328.4L435.7 327.5Z"/><path class="iso-shade" data-shade="0" d="M441.2 328.1L440.3 328.9L440.3 315.4L441.2 314.6Z"/><path class="iso-shade" data-shade="1" d="M440.3 328.9L438.7 329.2L438.7 315.8L440.3 315.4Z"/><path class="iso-shade" data-shade="2" d="M438.7 329.2L437 329L437 315.6L438.7 315.8Z"/><path class="iso-shade" data-shade="3" d="M437 329L435.9 328.4L435.9 314.9L437 315.6ZM435.9 328.4L435.7 327.5L435.7 314L435.9 314.9Z"/><path class="iso-top" d="M440.3 315.4L438.7 315.8L437 315.6L435.9 314.9L435.7 314L436.5 313.2L438.1 312.9L439.8 313.1L441 313.7L441.2 314.6Z"/><path class="iso-line iso-edge" data-tone="lo" d="M435.7 314L436.5 313.2L438.1 312.9L439.8 313.1L441 313.7L441.2 314.6M441.2 328.1L440.3 328.9L438.7 329.2L437 329L435.9 328.4L435.7 327.5M435.7 314L435.7 327.5M441.2 314.6L441.2 328.1"/></g>
+        <g class="iso-wire" data-tone="green"><path class="iso-line" data-tone="green" data-flow="" d="M457.6 305.4L438.4 314.3"/><circle class="iso-wire-end" cx="457.6" cy="305.4" r="2.4"/><circle class="iso-wire-end" cx="438.4" cy="314.3" r="2.4"/></g>
+        <circle r="3.8" class="iso-packet local-packet" data-path="M457.6 305.4L438.4 314.3" cx="457.6" cy="305.4" />
+      </g><g class="iso-stage it" data-stage="5" data-dx="2.80" data-dy="-12.71" tabindex="0" role="button" aria-pressed="false" aria-label="5. OMR HITL Δfill < 25%" style="cursor:pointer">
+    <g class="iso-solid"><path class="iso-fill" d="M338.4 340.5L338.7 338L341.3 335.9L397 310L401.4 308.9L406.2 309L410.3 310.4L471.4 345.4L473.6 347.6L473.6 350.6L473.4 353.1L470.8 355.2L415 381L410.7 382.2L405.8 382.1L401.8 380.7L340.6 345.7L338.4 343.5Z"/><path class="iso-shade" data-shade="0" d="M473.6 350.6L473.4 353.1L473.4 350.1L473.6 347.6ZM473.4 353.1L470.8 355.2L470.8 352.2L473.4 350.1ZM470.8 355.2L415 381L415 378L470.8 352.2Z"/><path class="iso-shade" data-shade="1" d="M415 381L410.7 382.2L410.7 379.2L415 378Z"/><path class="iso-shade" data-shade="2" d="M410.7 382.2L405.8 382.1L405.8 379L410.7 379.2Z"/><path class="iso-shade" data-shade="3" d="M405.8 382.1L401.8 380.7L401.8 377.7L405.8 379ZM401.8 380.7L340.6 345.7L340.6 342.7L401.8 377.7ZM340.6 345.7L338.4 343.5L338.4 340.5L340.6 342.7Z"/><path class="iso-top" d="M471.4 345.4L473.6 347.6L473.4 350.1L470.8 352.2L415 378L410.7 379.2L405.8 379L401.8 377.7L340.6 342.7L338.4 340.5L338.7 338L341.3 335.9L397 310L401.4 308.9L406.2 309L410.3 310.4Z"/><path class="iso-line iso-crease" data-tone="faint" d="M473.6 347.6L473.4 350.1L470.8 352.2L415 378L410.7 379.2L405.8 379L401.8 377.7L340.6 342.7L338.4 340.5"/><path class="iso-line iso-bevel" data-tone="faint" d="M473.6 347.6L473.1 350L470.5 352.1L414.8 377.9L410.6 379L406 378.9L402 377.5L340.9 342.6L338.4 340.5"/><path class="iso-line iso-edge" data-tone="lo" d="M338.4 340.5L338.7 338L341.3 335.9L397 310L401.4 308.9L406.2 309L410.3 310.4L471.4 345.4L473.6 347.6M473.6 350.6L473.4 353.1L470.8 355.2L415 381L410.7 382.2L405.8 382.1L401.8 380.7L340.6 345.7L338.4 343.5M473.6 347.6L473.6 350.6M338.4 340.5L338.4 343.5"/></g><g class="iso-solid"><path class="iso-fill" d="M341.7 302.1L342.3 301L343.7 300.1L399.4 274.2L401.4 273.6L403.6 273.4L405.8 273.7L407.7 274.4L468.8 309.4L470 310.4L470.3 311.6L470.3 348.8L469.8 349.9L468.4 350.8L412.7 376.7L410.7 377.3L408.4 377.5L406.2 377.2L404.4 376.5L343.2 341.5L342.1 340.5L341.7 339.3Z"/><path class="iso-shade" data-shade="0" d="M470.3 348.8L469.8 349.9L469.8 312.7L470.3 311.6ZM469.8 349.9L468.4 350.8L468.4 313.7L469.8 312.7ZM468.4 350.8L412.7 376.7L412.7 339.5L468.4 313.7ZM412.7 376.7L410.7 377.3L410.7 340.1L412.7 339.5Z"/><path class="iso-shade" data-shade="1" d="M410.7 377.3L408.4 377.5L408.4 340.3L410.7 340.1Z"/><path class="iso-shade" data-shade="2" d="M408.4 377.5L406.2 377.2L406.2 340L408.4 340.3Z"/><path class="iso-shade" data-shade="3" d="M406.2 377.2L404.4 376.5L404.4 339.3L406.2 340ZM404.4 376.5L343.2 341.5L343.2 304.3L404.4 339.3ZM343.2 341.5L342.1 340.5L342.1 303.3L343.2 304.3ZM342.1 340.5L341.7 339.3L341.7 302.1L342.1 303.3Z"/><path class="iso-top" d="M468.8 309.4L470 310.4L470.3 311.6L469.8 312.7L468.4 313.7L412.7 339.5L410.7 340.1L408.4 340.3L406.2 340L404.4 339.3L343.2 304.3L342.1 303.3L341.7 302.1L342.3 301L343.7 300.1L399.4 274.2L401.4 273.6L403.6 273.4L405.8 273.7L407.7 274.4Z"/><path class="iso-line iso-crease" data-tone="lo" d="M470.3 311.6L469.8 312.7L468.4 313.7L412.7 339.5L410.7 340.1L408.4 340.3L406.2 340L404.4 339.3L343.2 304.3L342.1 303.3L341.7 302.1"/><path class="iso-line iso-bevel" data-tone="lo" d="M470.3 311.6L468.7 312.5L467.5 313.3L412 339L410.3 339.6L408.5 339.7L406.7 339.5L405.2 338.9L344.2 304L343.2 303.1L341.7 302.1"/><path class="iso-line" data-tone="faint" d="M470.3 331.7L469.8 332.8L468.4 333.8L412.7 359.6L410.7 360.2L408.4 360.4L406.2 360.1L404.4 359.4L343.2 324.4L342.1 323.4L341.7 322.2"/><path class="iso-line iso-edge" data-tone="hi" d="M341.7 302.1L342.3 301L343.7 300.1L399.4 274.2L401.4 273.6L403.6 273.4L405.8 273.7L407.7 274.4L468.8 309.4L470 310.4L470.3 311.6M470.3 348.8L469.8 349.9L468.4 350.8L412.7 376.7L410.7 377.3L408.4 377.5L406.2 377.2L404.4 376.5L343.2 341.5L342.1 340.5L341.7 339.3M470.3 311.6L470.3 348.8M341.7 302.1L341.7 339.3"/></g><path class="iso-line" data-tone="mid" d="M449.6 310.9L409.5 329.5L362.5 302.6L402.5 284Z"/><g class="iso-solid"><path class="iso-fill" d="M390.3 285.9L391 285.1L396.3 282.6L398 282.3L399.6 282.7L440.4 306L441 306.9L441 312.9L440.2 313.8L435 316.2L433.3 316.5L431.6 316.1L390.9 292.8L390.3 291.9Z"/><path class="iso-shade" data-shade="0" d="M441 312.9L440.2 313.8L440.2 307.7L441 306.9ZM440.2 313.8L435 316.2L435 310.2L440.2 307.7Z"/><path class="iso-shade" data-shade="1" d="M435 316.2L433.3 316.5L433.3 310.5L435 310.2Z"/><path class="iso-shade" data-shade="2" d="M433.3 316.5L431.6 316.1L431.6 310.1L433.3 310.5Z"/><path class="iso-shade" data-shade="3" d="M431.6 316.1L390.9 292.8L390.9 286.8L431.6 310.1ZM390.9 292.8L390.3 291.9L390.3 285.9L390.9 286.8Z"/><path class="iso-top" d="M440.4 306L441 306.9L440.2 307.7L435 310.2L433.3 310.5L431.6 310.1L390.9 286.8L390.3 285.9L391 285.1L396.3 282.6L398 282.3L399.6 282.7Z"/><path class="iso-line iso-crease" data-tone="lo" d="M441 306.9L440.2 307.7L435 310.2L433.3 310.5L431.6 310.1L390.9 286.8L390.3 285.9"/><path class="iso-line iso-edge" data-tone="hi" d="M390.3 285.9L391 285.1L396.3 282.6L398 282.3L399.6 282.7L440.4 306L441 306.9M441 312.9L440.2 313.8L435 316.2L433.3 316.5L431.6 316.1L390.9 292.8L390.3 291.9M441 306.9L441 312.9M390.3 285.9L390.3 291.9"/></g><g class="iso-dots" data-tone="mid"><circle cx="384.8" cy="295.4" r="1.1" data-pulse="" style="--pulse-at:0ms"/><circle cx="393.4" cy="300.3" r="1.1" data-pulse="" style="--pulse-at:137ms"/><circle cx="402" cy="305.3" r="1.1" data-pulse="" style="--pulse-at:274ms"/><circle cx="410.7" cy="310.2" r="1.1" data-pulse="" style="--pulse-at:411ms"/><circle cx="419.3" cy="315.1" r="1.1" data-pulse="" style="--pulse-at:548ms"/><circle cx="375.2" cy="299.9" r="1.1" data-pulse="" style="--pulse-at:685ms"/><circle cx="383.8" cy="304.8" r="1.1" data-pulse="" style="--pulse-at:822ms"/><circle cx="392.4" cy="309.7" r="1.1" data-pulse="" style="--pulse-at:959ms"/><circle cx="401.1" cy="314.7" r="1.1" data-pulse="" style="--pulse-at:1096ms"/><circle cx="409.7" cy="319.6" r="1.1" data-pulse="" style="--pulse-at:1233ms"/></g><text class="iso-face-text" data-tone="hi" transform="matrix(0.784 0.449 -0.871 0.404 349.937 303.241)" font-size="6.8" text-anchor="start">05 OMR &lt;25%</text><g class="iso-dots" data-tone="mid"><circle cx="403.2" cy="277.1" r="0.9"/><circle cx="462.8" cy="311.2" r="0.9"/></g>
+    <circle cx="406.0" cy="327.0" r="42" fill="transparent" class="iso-hit" />
+  </g></svg>
+          </div>
+
+          <aside class="inspector-card" aria-live="polite" aria-label="Inspetor técnico do módulo selecionado">
+            <div>
+              <div class="stage-pills" role="group" aria-label="Selecionar estágio da arquitetura">
+                <button type="button" class="stage-pill" data-stage-btn="1">01 · Sala</button>
+                <button type="button" class="stage-pill" data-stage-btn="2" aria-current="step">02 · WAL</button>
+                <button type="button" class="stage-pill" data-stage-btn="3">03 · Zero-PII</button>
+                <button type="button" class="stage-pill" data-stage-btn="4">04 · 2 Estágios</button>
+                <button type="button" class="stage-pill" data-stage-btn="5">05 · OMR</button>
+                <button type="button" class="stage-pill" data-stage-btn="6">06 · CNE 2026</button>
+              </div>
+              <div style="margin-top:18px;">
+                <div class="inspector-kicker" id="insp-kicker">MÓDULO 02 · NÚCLEO DE PERSISTÊNCIA</div>
+                <h3 class="inspector-title" id="insp-title">2. SQLite WAL 6,4 ms</h3>
+                <p class="inspector-desc" id="insp-desc">
+                  Gravação local concorrente em modo Write-Ahead Logging dentro do servidor da escola. Resiste a quedas de energia e sincroniza via <code>notification_outbox</code> sem perder chamadas ou notas.
+                </p>
+              </div>
+            </div>
+
+            <div class="inspector-meta">
+              <div><span>Contrato / Métrica</span><strong id="insp-metric">6,4 ms · WAL + VACUUM INTO</strong></div>
+              <div><span>Comportamento Offline</span><strong id="insp-offline">100% operacional na LAN</strong></div>
+              <div><span>Garantia Regulatória</span><strong id="insp-reg">AES-256-GCM + SHA-256</strong></div>
+            </div>
+          </aside>
         </div>
       </div>
     </section>
 
     <section id="conformidade" class="band">
       <div class="container">
-        <div class="sec-tag">Governança &amp; Marco Legal Brasileiro</div>
-        <h2 class="sec-title">Conformidade Nativa por Arquitetura</h2>
-        <p class="sec-sub">Mais do que recursos técnicos, o Áquila Pro incorpora diretamente as exigências regulatórias de 2025–2026 para instituições de ensino.</p>
-        <div class="grid-3">
-          <div class="card card-top-amber">
-            <h3>Resolução CNE/CP nº 1/2026</h3>
-            <p>Todo conteúdo gerado por IA nasce rotulado como <em>“Rascunho IA — Aguardando Validação Docente”</em>, preservando a autoridade pedagógica do professor em avaliações e pareceres.</p>
-          </div>
-          <div class="card card-top-sky">
-            <h3>LGPD Art. 14 &amp; ECA Digital</h3>
-            <p>Arquitetura desenhada para que nenhum CPF, nome real, foto ou registro escolar identificável de crianças e adolescentes trafegue para nuvens externas de IA.</p>
-          </div>
-          <div class="card card-top-emerald">
-            <h3>Enunciado CD/ANPD nº 01/2023</h3>
-            <p>Implantação em campo com <strong>zero coleta biométrica</strong> no piloto escolar, priorizando fluxo administrativo e pedagógico idempotente e auditável.</p>
-          </div>
+        <div class="sec-header">
+          <span class="sec-kicker">Governança e marco regulatório</span>
+          <h2 class="sec-title">Conformidade brasileira embutida na arquitetura</h2>
+          <p class="sec-desc">Seis portais integrados em ciclo fechado com travas nativas para proteção de crianças, autoridade docente e rastreabilidade institucional.</p>
         </div>
-        <div class="compliance-box">
-          <strong>Estágio Atual Verificado:</strong> MVP funcional em estágio <strong>TRL 5–6</strong>, validado internamente em suíte E2E nos 6 portais com base sintética e pronto para implantação piloto controlada de 30 dias em escolas parceiras.
+
+        <div class="grid-3">
+          <article class="card card-top-amber">
+            <h3>Resolução CNE/CP nº 1/2026</h3>
+            <p>Proíbe notas ou decisões automáticas sem revisão humana. Todo rascunho de IA recebe o selo <strong>“Rascunho IA — Aguardando Validação Docente”</strong> antes de ir ao diário.</p>
+          </article>
+          <article class="card card-top-sky">
+            <h3>LGPD Art. 14 &amp; ECA Digital</h3>
+            <p>Política estrita de Zero PII externa: CPFs, fotos e registros escolares identificáveis não trafegam para modelos de nuvem pública.</p>
+          </article>
+          <article class="card card-top-emerald">
+            <h3>Enunciado CD/ANPD nº 01/2023</h3>
+            <p>Piloto escolar em Quarentena Biométrica E0 com zero reconhecimento facial ativo, operando por Chamada Nominal (3 cliques) ou Crachá QR.</p>
+          </article>
+          <article class="card card-top-sky">
+            <h3>Lei nº 15.231/2025 (LDB)</h3>
+            <p>Alerta precoce aos 20% de infrequência — dez pontos percentuais antes do teto de 30% — com separação entre nota interna e resumo familiar.</p>
+          </article>
+          <article class="card card-top-emerald">
+            <h3>Segurança LAN &amp; Backups GFS</h3>
+            <p>WebSocket LAN (porta 9000) com assinatura HMAC-SHA256, recuperação de desastres em &lt;500 ms (AES-256-GCM) e proteção térmica acima de 75°C.</p>
+          </article>
+          <article class="card card-top-amber">
+            <h3>Secretaria &amp; Verificação SHA-256</h3>
+            <p>Boletins e declarações com Token único + hash SHA-256 e grade horária anti-conflito (sem prometer certificação ICP-Brasil).</p>
+          </article>
+        </div>
+
+        <div class="trl-banner">
+          <strong>Maturidade verificada (TRL 5–6):</strong> MVP funcional validado internamente nos 6 portais em base sintética (<code>Colégio Horizonte Demo</code>) com suíte E2E e pronto para implantação piloto controlada de 30 dias em escolas parceiras.
         </div>
       </div>
     </section>
 
-    <section id="piloto" class="band band-alt">
+    <section id="piloto" class="band band-paper">
       <div class="container">
-        <div class="sec-tag">Implantação Sem Atrito</div>
-        <h2 class="sec-title">Playbook de Piloto Escolar de 30 Dias</h2>
-        <p class="sec-sub">Roda em equipamentos que a escola já possui (Windows 10/11 com 8 GB RAM, impressora A4 padrão e câmera para leitura OMR), sem custo de infraestrutura adicional.</p>
+        <div class="sec-header">
+          <span class="sec-kicker">Implantação sem compra de hardware</span>
+          <h2 class="sec-title">Playbook do Piloto Escolar de 30 Dias</h2>
+          <p class="sec-desc">Desenhado para rodar nos equipamentos que a escola já utiliza hoje: computador Windows 10/11 com 8 GB de RAM, impressora A4 padrão e câmera 720p ou celular para leitura OMR.</p>
+        </div>
+
         <div class="grid-2">
-          <div class="card">
-            <h3>Rito de Entrada &amp; Suporte</h3>
+          <article class="card">
+            <h3>Rito de entrada e SLA operacional</h3>
             <ul class="clean">
-              <li>Reunião executiva de alinhamento com a direção (20 minutos).</li>
-              <li>Treinamento docente objetivo na “Regra dos 3 cliques” (15 minutos).</li>
-              <li>SLA de engenharia para incidentes críticos P0 em menos de 15 minutos.</li>
+              <li>Reunião executiva de alinhamento com a Direção em <strong>20 minutos</strong>.</li>
+              <li>Capacitação docente prática na Regra dos 3 Cliques em <strong>15 minutos</strong>.</li>
+              <li>SLA de engenharia para incidentes críticos P0 em <strong>menos de 15 minutos</strong>.</li>
+              <li>Hardware mínimo: Windows 10/11 (64-bit), 8 GB RAM, 2 GB livres em SSD e impressora A4 300 DPI.</li>
             </ul>
-          </div>
-          <div class="card">
-            <h3>Critérios Objetivos de Sucesso (Dia 30)</h3>
+          </article>
+          <article class="card">
+            <h3>Critérios objetivos de aprovação (Dia 30)</h3>
             <ul class="clean">
-              <li>Adesão docente igual ou superior a <strong>90%</strong> das aulas no cockpit.</li>
-              <li><strong>100%</strong> de integridade dos diários locais em SQLite WAL e reconciliação.</li>
-              <li>Índice de satisfação (NPS) docente igual ou superior a <strong>8,5 / 10</strong>.</li>
+              <li>Adesão docente igual ou superior a <strong>90%</strong> das aulas registradas no cockpit.</li>
+              <li><strong>100%</strong> de integridade dos diários no SQLite WAL local e reconciliação em nuvem.</li>
+              <li>Satisfação docente (NPS) igual ou superior a <strong>8,5 / 10</strong> sem aumento de carga burocrática.</li>
+              <li>Zero coleta biométrica em campo durante todo o ciclo experimental (Nível E0).</li>
             </ul>
+          </article>
+        </div>
+
+        <div class="cta-box">
+          <div>
+            <h3>Pronto para testar em uma turma piloto sem custo de infraestrutura?</h3>
+            <p>Agende uma demonstração guiada de 20 minutos ou solicite o protocolo completo do piloto de 30 dias para sua escola ou rede.</p>
           </div>
+          <div class="cta-actions">
+            <a href="mailto:andrejrciencias@gmail.com?subject=Demonstracao%2020%20min%20Aquila%20Pro" class="btn btn-primary">Agendar demo de 20 min</a>
+            <a href="mailto:andrejrciencias@gmail.com?subject=Piloto%2030%20Dias%20Aquila%20Pro" class="btn btn-secondary-dark">Solicitar piloto de 30 dias</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="band">
+      <div class="container">
+        <div class="sec-header">
+          <span class="sec-kicker">Perguntas frequentes</span>
+          <h2 class="sec-title">Respostas diretas sobre operação offline, IA e LGPD</h2>
+          <p class="sec-desc">Esclarecimentos técnicos e jurídicos para mantenedores, diretores, coordenadores e famílias.</p>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-ans-1" id="faq-btn-1">
+              <span>O Áquila Pro funciona sem internet durante as aulas?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-ans-1" role="region" aria-labelledby="faq-btn-1">
+              Sim. O Áquila Pro opera em arquitetura Edge-First e Offline-First com banco SQLite local em modo WAL (tempo de resposta medido em 6,4 ms). Chamadas em 3 cliques, lançamentos de notas e geração de provas funcionam dentro da escola mesmo sem internet, sincronizando de forma idempotente quando a conexão retorna.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-2" id="faq-btn-2">
+              <span>O sistema utiliza reconhecimento facial ou coleta biométrica de alunos no piloto?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-ans-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              Não. Em estrita observância ao Enunciado CD/ANPD nº 01/2023 e à LGPD Art. 14, o piloto escolar opera em Quarentena Biométrica E0, com zero coleta biométrica ou reconhecimento facial ativo. O registro padrão ocorre por Chamada Nominal em 3 cliques ou Crachá QR.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-3" id="faq-btn-3">
+              <span>A inteligência artificial do Áquila Pro atribui notas ou reprova estudantes automaticamente?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-ans-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              Não. Conforme a Resolução CNE/CP nº 1/2026, nenhuma nota, parecer ou decisão pedagógica é atribuída sem validação humana. Todo material ou sugestão de IA nasce rotulado como “Rascunho IA — Aguardando Validação Docente” e exige aprovação explícita do professor.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-4" id="faq-btn-4">
+              <span>Como funciona a correção OMR Human-in-the-Loop para gabaritos impressos?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-ans-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              Provas impressas em papel A4 comum recebem leitura óptica via câmera 720p ou app Áquila Scanner. Quando a diferença de preenchimento entre alternativas fica abaixo do limiar de ambiguidade (Δfill &lt; 25%), o cartão não é corrigido automaticamente e entra em PENDING_TEACHER_REVIEW para arbitragem docente em um clique.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-5" id="faq-btn-5">
+              <span>Quais equipamentos a escola precisa comprar para rodar o piloto de 30 dias?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-ans-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              Nenhum equipamento novo é exigido para iniciar. O núcleo roda em computadores Windows 10 ou 11 (64-bit) com 8 GB de RAM e 2 GB livres em SSD, usando impressora A4 padrão (300 DPI) e câmera de notebook ou smartphone para digitalização OMR.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-6" id="faq-btn-6">
+              <span>Como o Áquila Pro antecipa o risco de infrequência previsto na Lei nº 15.231/2025?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-ans-6" role="region" aria-labelledby="faq-btn-6" hidden>
+              A Coordenação Pedagógica recebe alerta precoce quando um estudante atinge 20% de faltas, dez pontos percentuais antes do teto legal de 30% previsto na LDB Art. 12, VIII, 'a' (Lei nº 15.231/2025). No Dia 0 de implantação, a regra “Sem dados ≠ 0%” evita falsos positivos.
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-ans-7" id="faq-btn-7">
+              <span>Os documentos escolares usam assinatura ICP-Brasil ou diagnóstico médico automatizado?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer" id="faq-ans-7" role="region" aria-labelledby="faq-btn-7" hidden>
+              Não. Boletins e declarações utilizam verificação por Token único e hash criptográfico SHA-256 com trilha imutável, sem prometer certificação ICP-Brasil. Da mesma forma, o Radar Pedagógico monitora indicadores estritamente educacionais e não realiza qualquer diagnóstico clínico.
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -301,18 +1141,307 @@
       <div>
         <div class="foot-title">Áquila Pro v2.2.0 — IA Educacional Soberana</div>
         <p class="foot-note">
-          Proponente &amp; Liderança: <strong>André Ricardo Pinheiro da Silva Junior</strong><br />
-          Base Operacional: <strong>Formosa — Goiás</strong> • Candidatura ao Ecossistema Goiano de IA &amp; Inovação Educacional
+          Proponente e Liderança Técnica: <strong>André Ricardo Pinheiro da Silva Junior</strong><br />
+          Base Operacional: <strong>Formosa — Goiás</strong> · Ecossistema Goiano de Inovação Educacional<br />
+          Demos simuladas exclusivamente com dados sintéticos de <strong>Colégio Horizonte Demo</strong>.
         </p>
       </div>
       <div>
-        <div class="foot-title">Contato Institucional</div>
+        <div class="foot-title">Contato Institucional e Piloto</div>
         <p class="foot-note">
-          E-mail: <a href="mailto:andrejrciencias@gmail.com" style="color:#38bdf8;text-decoration:none;">andrejrciencias@gmail.com</a><br />
-          Governança: CNE/CP nº 1/2026 • LGPD Art. 14 • Lei nº 15.231/2025
+          E-mail direto: <a href="mailto:andrejrciencias@gmail.com">andrejrciencias@gmail.com</a><br />
+          Endereço canônico: <a href="https://andrejrunb.github.io/">https://andrejrunb.github.io/</a><br />
+          Conformidade: CNE/CP nº 1/2026 · LGPD Art. 14 · Enunciado CD/ANPD nº 01/2023 · Lei nº 15.231/2025
         </p>
       </div>
     </div>
   </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script>
+    (function () {
+      const STAGE_DATA = {
+        1: {
+          kicker: "MÓDULO 01 · COCKPIT EM SALA DE AULA",
+          title: "1. Sala Offline 3 Cliques",
+          desc: "O professor abre o diário já preenchido como Presente e marca somente ausências ou justificativas. O motor de idempotência protege contra duplo clique e grava sem exigir sinal Wi-Fi.",
+          metric: "< 10s por chamada · 3 cliques",
+          offline: "Gravação instantânea em disco",
+          reg: "Idempotência + Sem dados ≠ 0%"
+        },
+        2: {
+          kicker: "MÓDULO 02 · NÚCLEO DE PERSISTÊNCIA",
+          title: "2. SQLite WAL 6,4 ms",
+          desc: "Banco local aquila.db em modo Write-Ahead Logging dentro da própria escola. Resiste a quedas de energia, gera snapshots AES-256-GCM (< 500 ms) e enfileira sincronizações em notification_outbox.",
+          metric: "6,4 ms · WAL + VACUUM INTO",
+          offline: "100% operacional na LAN (porta 9000)",
+          reg: "AES-256-GCM + SHA-256"
+        },
+        3: {
+          kicker: "MÓDULO 03 · PRIVACIDADE E QUARENTENA",
+          title: "3. Quarentena Zero-PII/E0",
+          desc: "Camada de contenção que impede saída de CPF, fotos ou dados pessoais de estudantes para nuvens externas. O piloto escolar opera sem biometria facial ativa, via Chamada Nominal ou Crachá QR.",
+          metric: "0 bytes de PII externa · Nível E0",
+          offline: "Isolamento total por escola",
+          reg: "LGPD Art. 14 · ANPD nº 01/2023"
+        },
+        4: {
+          kicker: "MÓDULO 04 · AUDITORIA DE IA",
+          title: "4. Revisão Contrastiva 2 Estágios",
+          desc: "Estágio 1 aplica gate determinístico local (schema, anti-PII e selo obrigatório). Estágio 2 aciona modelo auditor distinto do produtor antes de qualquer material chegar ao professor.",
+          metric: "Gate local 0 tokens + Auditoria",
+          offline: "Fallback determinístico local",
+          reg: "Produtor ≠ Revisor · Anti-cola"
+        },
+        5: {
+          kicker: "MÓDULO 05 · VISÃO ÓPTICA ESCOLAR",
+          title: "5. OMR HITL Δfill < 25%",
+          desc: "Leitura óptica de cartões-resposta impressos em A4 comum. Se a diferença de marcação entre alternativas for inferior a 25%, o gabarito é retido em PENDING_TEACHER_REVIEW para conferência humana.",
+          metric: "Limiar Δfill < 25% bloqueia erro",
+          offline: "Processamento local sem nuvem",
+          reg: "Arbitragem docente em 1 clique"
+        },
+        6: {
+          kicker: "MÓDULO 06 · AUTORIDADE HUMANA",
+          title: "6. Validação Docente CNE 2026",
+          desc: "Nenhuma nota, boletim ou parecer é fechado automaticamente por IA. Todo conteúdo nasce com o selo Rascunho IA — Aguardando Validação Docente e grava autoria na trilha zero_bypass_audits.",
+          metric: "Aprovação explícita do docente",
+          offline: "Assinatura Token + SHA-256",
+          reg: "Resolução CNE/CP nº 1/2026"
+        }
+      };
+
+      // 1. 5-Persona Tabs (ARIA + Keyboard Left/Right)
+      const tabButtons = Array.from(document.querySelectorAll(".persona-tab"));
+      const tabPanels = Array.from(document.querySelectorAll(".persona-panel"));
+
+      function activatePersona(personaId) {
+        tabButtons.forEach((btn) => {
+          const isMatch = btn.dataset.persona === personaId;
+          btn.setAttribute("aria-selected", isMatch ? "true" : "false");
+          btn.tabIndex = isMatch ? 0 : -1;
+        });
+        tabPanels.forEach((panel) => {
+          const isMatch = panel.id === "panel-" + personaId;
+          panel.hidden = !isMatch;
+        });
+      }
+
+      tabButtons.forEach((btn, idx) => {
+        btn.addEventListener("click", () => activatePersona(btn.dataset.persona));
+        btn.addEventListener("keydown", (e) => {
+          if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+            e.preventDefault();
+            const next = e.key === "ArrowRight"
+              ? tabButtons[(idx + 1) % tabButtons.length]
+              : tabButtons[(idx - 1 + tabButtons.length) % tabButtons.length];
+            activatePersona(next.dataset.persona);
+            next.focus();
+          }
+        });
+      });
+
+      // 2. Interactive Isometric Machine
+      const plate = document.getElementById("iso-plate");
+      const readoutEl = document.getElementById("plate-readout");
+      const telemetryEl = document.getElementById("machine-telemetry");
+      const telemetryText = document.getElementById("telemetry-text");
+      const btnExplode = document.getElementById("btn-explode");
+      const btnOffline = document.getElementById("btn-offline");
+      const stageNodes = Array.from(document.querySelectorAll(".iso-stage"));
+      const stagePills = Array.from(document.querySelectorAll(".stage-pill"));
+      const cloudNode = document.querySelector(".iso-cloud");
+
+      const inspKicker = document.getElementById("insp-kicker");
+      const inspTitle = document.getElementById("insp-title");
+      const inspDesc = document.getElementById("insp-desc");
+      const inspMetric = document.getElementById("insp-metric");
+      const inspOffline = document.getElementById("insp-offline");
+      const inspReg = document.getElementById("insp-reg");
+
+      let activeStage = 2;
+      let isExploded = false;
+      let isOffline = false;
+
+      function updateReadout() {
+        const modeTxt = isExploded ? "EXPLODIDO" : "MONTADO";
+        const netTxt = isOffline ? "OFFLINE ATIVO" : "6,4 MS";
+        readoutEl.textContent = "MOD." + String(activeStage).padStart(2, "0") + " · " + netTxt + " · " + modeTxt;
+        if (isOffline) {
+          telemetryEl.classList.add("is-offline");
+          telemetryText.textContent = "Internet caída — Nuvem pausada | Fluxo local SQLite WAL segue em 6,4 ms";
+        } else {
+          telemetryEl.classList.remove("is-offline");
+          telemetryText.textContent = isExploded
+            ? "Camadas expandidas — Barramento local 6,4 ms visível"
+            : "Fluxo Local 6,4 ms · Link Nuvem em espera";
+        }
+      }
+
+      function selectStage(stageId) {
+        activeStage = Number(stageId);
+        const data = STAGE_DATA[activeStage];
+        if (!data) return;
+
+        stageNodes.forEach((node) => {
+          const match = Number(node.dataset.stage) === activeStage;
+          if (match) node.setAttribute("data-on", "");
+          else node.removeAttribute("data-on");
+          node.setAttribute("aria-pressed", match ? "true" : "false");
+        });
+
+        stagePills.forEach((pill) => {
+          const match = Number(pill.dataset.stageBtn) === activeStage;
+          if (match) pill.setAttribute("aria-current", "step");
+          else pill.removeAttribute("aria-current");
+        });
+
+        inspKicker.textContent = data.kicker;
+        inspTitle.textContent = data.title;
+        inspDesc.textContent = data.desc;
+        inspMetric.textContent = data.metric;
+        inspOffline.textContent = data.offline;
+        inspReg.textContent = data.reg;
+        updateReadout();
+      }
+
+      stageNodes.forEach((node) => {
+        node.addEventListener("click", () => selectStage(node.dataset.stage));
+        node.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            selectStage(node.dataset.stage);
+          }
+        });
+      });
+
+      stagePills.forEach((pill) => {
+        pill.addEventListener("click", () => selectStage(pill.dataset.stageBtn));
+      });
+
+      function applyExplode() {
+        btnExplode.setAttribute("aria-pressed", isExploded ? "true" : "false");
+        btnExplode.querySelector("span").textContent = isExploded ? "Reunir Camadas" : "Explodir Camadas";
+        const targets = [...stageNodes, ...(cloudNode ? [cloudNode] : [])];
+        targets.forEach((el) => {
+          const dx = isExploded ? el.dataset.dx : "0";
+          const dy = isExploded ? el.dataset.dy : "0";
+          el.style.transform = isExploded ? "translate(" + dx + "px, " + dy + "px)" : "translate(0px, 0px)";
+        });
+        updateReadout();
+      }
+
+      btnExplode.addEventListener("click", () => {
+        isExploded = !isExploded;
+        applyExplode();
+      });
+
+      btnOffline.addEventListener("click", () => {
+        isOffline = !isOffline;
+        btnOffline.setAttribute("aria-pressed", isOffline ? "true" : "false");
+        btnOffline.querySelector("span").textContent = isOffline ? "Restaurar Internet" : "Simular Queda de Internet";
+        plate.classList.toggle("is-offline", isOffline);
+        updateReadout();
+      });
+
+      // Animate data packets along SVG bus paths (pauses offscreen and under reduced motion)
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+      const packets = Array.from(document.querySelectorAll(".iso-packet")).map((el, i) => {
+        const match = (el.dataset.path || "").match(/^M([\d.-]+) ([\d.-]+)L([\d.-]+) ([\d.-]+)$/);
+        return {
+          el,
+          isCloud: el.classList.contains("cloud-packet"),
+          x1: match ? parseFloat(match[1]) : 0,
+          y1: match ? parseFloat(match[2]) : 0,
+          x2: match ? parseFloat(match[3]) : 0,
+          y2: match ? parseFloat(match[4]) : 0,
+          phase: (i * 0.22) % 1
+        };
+      });
+
+      let machineVisible = true;
+      if ("IntersectionObserver" in window && plate) {
+        new IntersectionObserver((entries) => {
+          machineVisible = entries[entries.length - 1].isIntersecting;
+        }, { rootMargin: "120px 0px" }).observe(plate);
+      }
+
+      let lastTs = 0;
+      let simClock = 0;
+      function tickPackets(ts) {
+        const dt = lastTs ? Math.min((ts - lastTs) / 1000, 1 / 30) : 1 / 60;
+        lastTs = ts;
+        if (machineVisible && !reduceMotion.matches) {
+          simClock += dt * 0.55;
+          for (const p of packets) {
+            if (p.isCloud && isOffline) continue;
+            const t = (simClock + p.phase) % 1;
+            p.el.setAttribute("cx", (p.x1 + (p.x2 - p.x1) * t).toFixed(1));
+            p.el.setAttribute("cy", (p.y1 + (p.y2 - p.y1) * t).toFixed(1));
+          }
+        }
+        requestAnimationFrame(tickPackets);
+      }
+      if (!reduceMotion.matches && packets.length) {
+        requestAnimationFrame(tickPackets);
+      }
+
+      // 3. FAQ Accordion
+      const faqTriggers = Array.from(document.querySelectorAll(".faq-trigger"));
+      faqTriggers.forEach((trigger) => {
+        trigger.addEventListener("click", () => {
+          const expanded = trigger.getAttribute("aria-expanded") === "true";
+          const targetId = trigger.getAttribute("aria-controls");
+          const panel = document.getElementById(targetId);
+          trigger.setAttribute("aria-expanded", expanded ? "false" : "true");
+          if (panel) panel.hidden = expanded;
+        });
+      });
+
+      // 4. Progressive Enhancement GSAP 3 + ScrollTrigger
+      window.addEventListener("DOMContentLoaded", () => {
+        if (reduceMotion.matches || typeof window.gsap === "undefined") return;
+        const g = window.gsap;
+        if (typeof window.ScrollTrigger !== "undefined") {
+          g.registerPlugin(window.ScrollTrigger);
+        }
+
+        // Subtle orchestrated hero entrance (elements stay visible even if script fails)
+        g.from(".hero-tag, .hero h1, .hero p.lead, .hero-actions, .kpi-cell", {
+          y: 16,
+          duration: 0.55,
+          stagger: 0.06,
+          ease: "power2.out",
+          clearProps: "transform"
+        });
+        g.from(".cockpit-card", {
+          y: 20,
+          duration: 0.65,
+          delay: 0.15,
+          ease: "power2.out",
+          clearProps: "transform"
+        });
+
+        if (typeof window.ScrollTrigger !== "undefined") {
+          g.utils.toArray("section.band .sec-header, section.band .card, .cta-box").forEach((el) => {
+            g.from(el, {
+              opacity: 0.25,
+              y: 14,
+              duration: 0.42,
+              ease: "power2.out",
+              clearProps: "opacity,transform",
+              scrollTrigger: {
+                trigger: el,
+                start: "top 96%",
+                once: true
+              }
+            });
+          });
+          window.addEventListener("load", () => window.ScrollTrigger.refresh());
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
